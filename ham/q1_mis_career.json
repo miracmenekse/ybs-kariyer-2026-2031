@@ -1,0 +1,2978 @@
+{
+  "queries": [
+    "management information systems career AI transformation",
+    "information systems graduates future skills AI"
+  ],
+  "start_year": 2023,
+  "end_year": 2026,
+  "per_source_hits": {
+    "open_alex": 30,
+    "semantic_scholar": 0,
+    "arxiv": 30,
+    "crossref": 30,
+    "dblp": 0
+  },
+  "unique_papers": 78,
+  "duplicates_merged": 12,
+  "papers_dropped_by_min_score": 0,
+  "papers": [
+    {
+      "title": "Masa Depan Pekerjaan: Mengapa Keahlian Sistem Informasi Manajemen Sangat Diperlukan?",
+      "authors": [
+        "Nuriani Nuriani",
+        "Rayyan Firdaus"
+      ],
+      "year": 2024,
+      "abstract": "In this digital era, Management Information System (MIS) has become an integral part of human life, including in the world of work. The rapid development of technology changes many aspects of work, requiring individuals to have skills that are in accordance with the demands of the times. One of the skills that are indispensable in the future is Management Information System (MIS) skills. SIM combines information and communication technology (ICT) with business processes and human resources to provide management with accurate and timely information to support decision making, business operations, and internal and external communications. This article discusses about SIM skills are indispensable in the future because SIM can help organizations improve efficiency and effectiveness. SIM graduates have extensive career opportunities in various fields, such as information systems analysts, information systems architects, information systems consultants, information systems managers, and data scientists.",
+      "url": "https://doi.org/10.54066/jmbe-itb.v2i3.1974",
+      "venue": "JURNAL MANAJEMEN DAN BISNIS EKONOMI",
+      "citation_count": 8,
+      "publication_date": "2024-06-06",
+      "source": "open_alex",
+      "doi": "10.54066/jmbe-itb.v2i3.1974",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W4402424032",
+          "doi": "https://doi.org/10.54066/jmbe-itb.v2i3.1974",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": true,
+          "oa_status": "hybrid",
+          "authors": [
+            {
+              "raw_name": "Nuriani Nuriani",
+              "display_name": "Nuriani Nuriani",
+              "id": "https://openalex.org/A5068086446",
+              "orcid": null
+            },
+            {
+              "raw_name": "Rayyan Firdaus",
+              "display_name": "Rayyan Firdaus",
+              "id": "https://openalex.org/A5079164261",
+              "orcid": null
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "http://dx.doi.org/10.54066/jmbe-itb.v2i3.1974",
+              "pdf_url": null,
+              "is_oa": true,
+              "license": "cc-by-nc-nd",
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S4387287802"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 7,
+      "is_survey": false
+    },
+    {
+      "title": "How MBA Graduates with AI-based Strategic and Research Skills are only Relevant to the Future Business World",
+      "authors": [
+        "P. S. Aithal"
+      ],
+      "year": 2026,
+      "abstract": "<jats:p>Purpose: This exploratory research case study aims to examine how AI-based strategic and research skills can enhance the future relevance of MBA graduates in an increasingly AI-driven business environment. The study investigates the role of these competencies in improving employability, executive readiness, research productivity, innovation capability, and entrepreneurial success. It also proposes a comprehensive framework for transforming traditional MBA education into a future-oriented, AI-enabled management learning model.\nMethodology: This exploratory research case study utilizes data gathered from various credible sources, including academic databases, Google Scholar, institutional websites, and AI-enabled GPT platforms. The collected information is systematically examined and interpreted using appropriate analytical frameworks aligned with the objectives of the study. This approach facilitates a comprehensive evaluation of the research problem and supports the development of meaningful insights and conclusions.\nResults/Analysis: The analysis indicates that MBA graduates equipped with AI-based strategic and research skills are likely to achieve higher employability, stronger executive readiness, greater research productivity, and enhanced entrepreneurial capabilities. The study reveals that competencies such as AI-assisted decision-making, predictive analytics, strategic intelligence, innovation management, and AI-enabled research significantly improve future career relevance in an AI-driven business environment. The findings further suggest that transforming MBA curricula through AI-integrated learning, research-oriented education, and industry-linked innovation can create future-ready management professionals.\nOriginality/Value: This research offers a novel perspective by integrating AI-based strategic skills and AI-based research skills into a unified MBA competency framework for future employability, executive readiness, and entrepreneurship. The study contributes original value by proposing AI-enabled curriculum transformation, publication-oriented learning, and the Reverse Placement Model as innovative approaches for developing future-ready MBA graduates in an AI-driven business world.\nType of Paper: Exploratory Research Analysis.</jats:p>",
+      "url": "https://doi.org/10.64818/pijmess.3107.4626.0056",
+      "venue": "Poornaprajna International Journal of Management Education &amp; Social Science (PIJMESS)",
+      "citation_count": 0,
+      "publication_date": "2026-07-20",
+      "source": "crossref",
+      "doi": "10.64818/pijmess.3107.4626.0056",
+      "arxiv_id": null,
+      "crossref_metadata": {
+        "type": "journal-article",
+        "is_review_of": []
+      },
+      "found_in": [
+        "crossref"
+      ],
+      "relevance_score": 7,
+      "is_survey": false
+    },
+    {
+      "title": "MANAGEMENT INFORMATION SYSTEMS: CHARACTERISTICS AND ROLE IN MODERN ORGANIZATIONAL TRANSFORMATION",
+      "authors": [
+        "Arfania Zuhru Fila",
+        "Mansur Chadi Mursid",
+        "Siti Aminah Caniago"
+      ],
+      "year": 2025,
+      "abstract": "Management Information Systems (MIS) are a crucial element in supporting the transformation of modern organizations in the digital era. This article discusses the main characteristics of MIS, which consist of people, data, hardware, software, and business procedures. These five elements interact in an integrated manner to support operational efficiency and more effective decision-making. As technologies such as artificial intelligence (AI), big data, cloud computing, and the Internet of Things (IoT) develop, MIS has evolved into an intelligent system that is adaptive and responsive to market dynamics. This transformation allows organizations to manage data in real time, accelerate innovation, and increase competitiveness. However, the implementation of MIS is not free from various challenges, such as high investment costs, resistance to change from employees, and complex data security issues. Therefore, organizational support through the development of digital skills, strengthening technology infrastructure, and effective change management strategies is crucial to the success of MIS implementation. Through a comprehensive literature review, this article emphasizes that MIS is not only an operational tool but also a key driver in building a more innovative, adaptive, and competitive organization.",
+      "url": "https://doi.org/10.52362/jisamar.v9i2.1860",
+      "venue": "Journal of Information System Applied Management Accounting and Research",
+      "citation_count": 21,
+      "publication_date": "2025-05-08",
+      "source": "open_alex",
+      "doi": "10.52362/jisamar.v9i2.1860",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W4410269719",
+          "doi": "https://doi.org/10.52362/jisamar.v9i2.1860",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": true,
+          "oa_status": "diamond",
+          "authors": [
+            {
+              "raw_name": "Arfania Zuhru Fila",
+              "display_name": "Arfania Zuhru Fila",
+              "id": "https://openalex.org/A5117508028",
+              "orcid": null
+            },
+            {
+              "raw_name": "Mansur Chadi Mursid",
+              "display_name": "Mansur Chadi Mursid",
+              "id": "https://openalex.org/A5046092580",
+              "orcid": "https://orcid.org/0000-0003-2627-9516"
+            },
+            {
+              "raw_name": "Siti Aminah Caniago",
+              "display_name": "Siti Aminah Caniago",
+              "id": "https://openalex.org/A5000342090",
+              "orcid": null
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://doi.org/10.52362/jisamar.v9i2.1860",
+              "pdf_url": "https://journal.stmikjayakarta.ac.id/index.php/jisamar/article/download/1860/1123/",
+              "is_oa": true,
+              "license": "cc-by",
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S4210179646"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 5,
+      "is_survey": false
+    },
+    {
+      "title": "AI career paths and skills for Information Systems graduates",
+      "authors": [],
+      "year": 2025,
+      "abstract": "The objective of this study is to identify artificial intelligence (AI) skills in the industry that are easily accessible for the information systems (IS) graduates to upskill. Data were collected from three sources: (a) AI learning paths, courses, and certifications available on major public cloud platforms including Microsoft Azure, Amazon AWS, and Google GCP; (b) AI job listings at leading job websites including LinkedIn, Indeed, and others; and (c) career recommendations obtained using two generative AI tools from Google including Google Career Explorer and Gemini. The data from these sources were reviewed by the author to extract AI skills that are adjacent to a typical IS curriculum. Term-frequency and bigramfrequency analyses of the terms in job titles and job descriptions were performed to better delineate potential AI skill paths and skills. The results indicate that undergraduate IS majors do have adequate foundational skills and education to pursue AI upskilling such as an AI certification, or an AI major or minor. This study is expected to be of practical use to IS graduates in their career upskilling, and to IS curriculum committees for designing and offering AI courses and concentrations .",
+      "url": "https://doi.org/10.48009/4_iis_2025_118",
+      "venue": "Issues in Information Systems",
+      "citation_count": 0,
+      "publication_date": "2025-01-01",
+      "source": "open_alex",
+      "doi": "10.48009/4_iis_2025_118",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W4414196750",
+          "doi": "https://doi.org/10.48009/4_iis_2025_118",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": true,
+          "oa_status": "diamond",
+          "authors": [],
+          "locations": [
+            {
+              "landing_page_url": "https://doi.org/10.48009/4_iis_2025_118",
+              "pdf_url": "https://doi.org/10.48009/4_iis_2025_118",
+              "is_oa": true,
+              "license": "cc-by-nc-nd",
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S4210199647"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex",
+        "crossref"
+      ],
+      "crossref_metadata": {
+        "type": "journal-article",
+        "is_review_of": []
+      },
+      "relevance_score": 5,
+      "is_survey": false
+    },
+    {
+      "title": "AI-DRIVEN INNOVATION: FUTURE-PROOFING IT CAREERS",
+      "authors": [
+        "Sai Machindra Kumkar"
+      ],
+      "year": 2026,
+      "abstract": "Purpose: This research examines the transformative impact of Artificial Intelligence (AI) on Information Technology (IT) careers, analyzing emerging opportunities, evolving skill requirements, and strategic approaches for IT professionals to remain competitive in an AI driven landscape. The study aims to identify critical competencies and career pathways that will define the future IT workforce while addressing the challenges of automation and technological disruption. Methodology: A mixed-methods approach was employed, combining quantitative survey data from 50 IT professionals and students with qualitative interviews of 10 industry experts across software development, data science, and cybersecurity domains. Secondary research included the analysis of job market trends from leading employment platforms, academic literature on AI integration, and case studies of organizations implementing AI-driven transformation initiatives. Data were collected over three months and analysed using thematic analysis and statistical correlation methods to identify skill evolution patterns and emerging job categories. Major Findings: The research reveals that 68% of traditional IT roles are evolving rather than being eliminated, with AI creating hybrid positions requiring both technical and AI literacy skills. Key emerging roles include AI Ethics Specialists, Machine Learning Operations Engineers, and Prompt Engineers. Critical future-proof skills identified include adaptability, continuous learning, human–AI collaboration, and domain-specific AI application knowledge. The study found that professionals investing in AI upskilling experience 40% faster career progression. However, 73% of current IT curricula lack adequate AI integration, leading to a significant skills gap. The findings highlight the urgent need for academic and professional institutions to incorporate AI-centric learning to prepare the workforce for a rapidly transforming digital environment.",
+      "url": "https://doi.org/10.5281/zenodo.22113287",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "citation_count": 0,
+      "publication_date": "2026-06-30",
+      "source": "open_alex",
+      "doi": "10.5281/zenodo.22113287",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W7204269299",
+          "doi": "https://doi.org/10.5281/zenodo.22113287",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": true,
+          "oa_status": "green",
+          "authors": [
+            {
+              "raw_name": "Sai Machindra Kumkar",
+              "display_name": "Sai Machindra Kumkar",
+              "id": "https://openalex.org/A5148270111",
+              "orcid": null
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://doi.org/10.5281/zenodo.22113287",
+              "pdf_url": null,
+              "is_oa": true,
+              "license": "cc-by",
+              "version": null,
+              "source_id": "https://openalex.org/S4306400562"
+            },
+            {
+              "landing_page_url": "https://doi.org/10.5281/zenodo.22113288",
+              "pdf_url": null,
+              "is_oa": true,
+              "license": "cc-by",
+              "version": null,
+              "source_id": "https://openalex.org/S4306400562"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 5,
+      "is_survey": false
+    },
+    {
+      "title": "CAREERS AND SKILLS IN THE ENTERPRISE BLOCKCHAIN INDUSTRY FOR INFORMATION SYSTEMS GRADUATES",
+      "authors": [],
+      "year": 2023,
+      "abstract": "",
+      "url": "https://doi.org/10.48009/2_iis_2023_108",
+      "venue": "Issues In Information Systems",
+      "citation_count": 0,
+      "publication_date": "2023",
+      "source": "crossref",
+      "doi": "10.48009/2_iis_2023_108",
+      "arxiv_id": null,
+      "crossref_metadata": {
+        "type": "journal-article",
+        "is_review_of": []
+      },
+      "found_in": [
+        "crossref"
+      ],
+      "relevance_score": 5,
+      "is_survey": false
+    },
+    {
+      "title": "Essential Professional Skills and Competencies for Future Information Technology Graduates: Meeting IT Industry Demands",
+      "authors": [
+        "Dimanthinie De Silva",
+        "Henk Huijser",
+        "Sam Cunningham",
+        "Nona Press"
+      ],
+      "year": 2024,
+      "abstract": "As per the World Economic Forum, there are now two significant obstacles faced by organizations: the challenge of attracting suitable talents and the presence of a skills gap among recruited personnel. Over the next five years, industries across all sectors anticipate that 44% of employee skills will be impacted by technological improvements and business technology adoption. Therefore, it is crucial that graduates entering the workforce possess the necessary skills and competencies for the future. Prior research indicates that there are clearly identifiable skill sets for Information Technology (IT) professionals, and it is evident that the number of skills is consistently increasing over time. Therefore, it is vital for graduates, industry, and IT academics to comprehend the actual need for the skills and competencies of IT professionals. This knowledge will enable them to better equip their graduates with the necessary skills to meet the demands of the real-world business environment. This study examines the industry's expected skills and competencies for IT graduates. To determine the industry-required professional skills and competencies, IT job advertisements posted on online job portals were used and analyzed using Reflexive thematic analysis (RTA). Overall, 222 job advertisements were collected and analyzed, resulting in the identification of 136 distinctive skills. The findings reveal that professional skills may evolve over time, especially when future job advertisements are analyzed. Additionally, the IT industry recognizes that academic achievement should not be the sole criterion for selecting a competent IT professional. Instead, professional skills and competencies are considered equally important. The identified skills were classified into four competencies: 1) strategic thinking and cognitive agility, 2) workplace agility and performance excellence, 3) adaptive resilience, and 4) technical proficiency. This indicates that future IT professionals must possess the capacity to adapt to the constantly evolving needs for professional skills and competencies in the IT industry and swiftly acquire new skills as needed by the IT industry in the future.",
+      "url": "https://doi.org/10.1109/emctech63049.2024.10741786",
+      "venue": "International Conference on Engineering Management of Communication and Technology (EMCTECH)",
+      "citation_count": 12,
+      "publication_date": "2024-10-16",
+      "source": "open_alex",
+      "doi": "10.1109/emctech63049.2024.10741786",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W4404102002",
+          "doi": "https://doi.org/10.1109/emctech63049.2024.10741786",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": true,
+          "oa_status": "green",
+          "authors": [
+            {
+              "raw_name": "Dimanthinie De Silva",
+              "display_name": "Dimanthinie De Silva",
+              "id": "https://openalex.org/A5084432594",
+              "orcid": "https://orcid.org/0000-0002-7951-7330"
+            },
+            {
+              "raw_name": "Henk Huijser",
+              "display_name": "Henk Huijser",
+              "id": "https://openalex.org/A5084050047",
+              "orcid": "https://orcid.org/0000-0001-9699-4940"
+            },
+            {
+              "raw_name": "Sam Cunningham",
+              "display_name": "Sam Cunningham",
+              "id": "https://openalex.org/A5042367301",
+              "orcid": "https://orcid.org/0000-0002-3110-5281"
+            },
+            {
+              "raw_name": "Nona Press",
+              "display_name": "Nona Press",
+              "id": "https://openalex.org/A5073097624",
+              "orcid": "https://orcid.org/0000-0003-0364-3063"
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://eprints.qut.edu.au/253697/1/EMCTECH_De_Silva.pdf",
+              "pdf_url": "https://eprints.qut.edu.au/253697/1/EMCTECH_De_Silva.pdf",
+              "is_oa": true,
+              "license": "cc-by-nc",
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S4306402607"
+            },
+            {
+              "landing_page_url": "https://doi.org/10.1109/emctech63049.2024.10741786",
+              "pdf_url": null,
+              "is_oa": false,
+              "license": null,
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S7407087231"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex",
+        "crossref"
+      ],
+      "crossref_metadata": {
+        "type": "proceedings-article",
+        "is_review_of": []
+      },
+      "relevance_score": 4,
+      "is_survey": false
+    },
+    {
+      "title": "Integrating artificial intelligence and machine learning into management information systems: A strategic transformation in decision-making",
+      "authors": [
+        "UVS Kumar",
+        "K Sampath Kumar"
+      ],
+      "year": 2025,
+      "abstract": "Artificial Intelligence (AI) and Machine Learning (ML) are swiftly reshaping the domain of Management Information Systems (MIS), altering the ways organizations gather, analyze, and apply data for strategic decision-making. This paper examines the evolving incorporation of AI and ML technologies within MIS frameworks, their influence on managerial choices, operational effectiveness, forecasting analytics, and competitive positioning. Based on recent studies, practical implementations, and leadership perspectives, the article offers guidance for managers and IT executives seeking to upgrade their MIS architecture for the age of smart enterprise solutions.",
+      "url": "https://doi.org/10.33545/26648792.2025.v7.i1m.396",
+      "venue": "International Journal of Research in Management",
+      "citation_count": 5,
+      "publication_date": "2025-01-01",
+      "source": "open_alex",
+      "doi": "10.33545/26648792.2025.v7.i1m.396",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W4411311774",
+          "doi": "https://doi.org/10.33545/26648792.2025.v7.i1m.396",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": true,
+          "oa_status": "bronze",
+          "authors": [
+            {
+              "raw_name": "UVS Kumar",
+              "display_name": "UVS Kumar",
+              "id": null,
+              "orcid": null
+            },
+            {
+              "raw_name": "K Sampath Kumar",
+              "display_name": "K Sampath Kumar",
+              "id": "https://openalex.org/A5113905735",
+              "orcid": null
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://doi.org/10.33545/26648792.2025.v7.i1m.396",
+              "pdf_url": "https://www.managementpaper.net/archives/2025/vol7issue1/PartM/7-1-178-822.pdf",
+              "is_oa": true,
+              "license": null,
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S4387287170"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 4,
+      "is_survey": false
+    },
+    {
+      "title": "Invited Paper Survey of Technology and Skills in Demand: The 2024 Update",
+      "authors": [
+        "Jeff Cummings",
+        "Kevin Matthews",
+        "Thomas Janicki"
+      ],
+      "year": 2025,
+      "abstract": "Information Systems (IS) and Information Technology (IT) fields face a unique challenge because of the constant changes in the underlying technologies that need to be taught. The rapid overturn of content leads us to need a variety of strategies to maintain an up-to-date curriculum for our programs. This research continues a seventeen-year data collection project that aims to help IS and IT faculty identify trends in employer needs regarding the skills they expect from new hires upon graduation. This research marks the seventh deployment of a survey to IS/IT workers. We provide a summary of over 350 responses from IS/IT professionals. This iteration of the survey includes additional questions and insights about salaries and certifications. Noteworthy findings from this round of data collection include the surge of Artificial Intelligence (AI) as the most important platform for the near future. There is a need for educators to evaluate how to incorporate AI into our courses while still ensuring that students are gaining knowledge about the various topics AI is touching.",
+      "url": "https://doi.org/10.62273/uwzq2269",
+      "venue": "Journal of Information Systems Education",
+      "citation_count": 1,
+      "publication_date": "2025-01-01",
+      "source": "open_alex",
+      "doi": "10.62273/uwzq2269",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W4410532934",
+          "doi": "https://doi.org/10.62273/uwzq2269",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": true,
+          "oa_status": "bronze",
+          "authors": [
+            {
+              "raw_name": "Jeff Cummings",
+              "display_name": "Jeff Cummings",
+              "id": null,
+              "orcid": null
+            },
+            {
+              "raw_name": "Kevin Matthews",
+              "display_name": "Kevin Matthews",
+              "id": "https://openalex.org/A5144409225",
+              "orcid": null
+            },
+            {
+              "raw_name": "Thomas Janicki",
+              "display_name": "Thomas N. Janicki",
+              "id": "https://openalex.org/A5085605452",
+              "orcid": null
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://doi.org/10.62273/uwzq2269",
+              "pdf_url": "https://jise.org/Volume36/n2/JISE2025v36n2pp195-208.pdf",
+              "is_oa": true,
+              "license": null,
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S5407008305"
+            },
+            {
+              "landing_page_url": "https://aisel.aisnet.org/jise/vol36/iss2/8",
+              "pdf_url": "https://aisel.aisnet.org/context/jise/article/2089/viewcontent/JISE2025v36n2pp195_208.pdf",
+              "is_oa": true,
+              "license": null,
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S7407122630"
+            },
+            {
+              "landing_page_url": "https://aisel.aisnet.org/jise/vol34/iss2/10",
+              "pdf_url": null,
+              "is_oa": false,
+              "license": null,
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S7407122630"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 4,
+      "is_survey": false
+    },
+    {
+      "title": "The Impact of Artificial Intelligence on Management Information System: Opportunities, Challenges, and Future Perspectives",
+      "authors": [
+        "Deshpande, Mugdha S.",
+        "Hankare, Pooja Manoj",
+        "Kambale, Suraj balu"
+      ],
+      "year": 2026,
+      "abstract": "AI (artificial intelligence) is one of the key mechanisms of business organization. It is converting the method in which administrations fold, develop, analyse data in making results. Management Information Systems (MIS) ease the executives in retrieving the accurate material at the suitable time to idea actions, screen recital and achieve the tructural goals. The practice of AI in Management Information Systems (MIS) has made these classifications more actual and beneficial in the day-to-day commercial actions. This paper is about the impact of AI on Management Information Systems (MIS). How data analysis, decision-making, forecasting, automation easier with Management Information Systems (MIS). The AI-driven organizations can also be hired to analyse the massive volumes of statistics. The AI based techniques find patterns, predict the future trends and give valuable insights to the managers to make conclusions. Nevertheless, the use of AI in Management Information Systems (MIS) may also have some negative aspects like data privacy, cybersecurity, costs of implementation, training ofemployees, and wrong or biased results. Organizations should thus use AI correctly and with the assistance of individuals. The paper highlights the necessity of arresting a balance between technology and human experience to achieve better organization results. The paper concludes that AI can be used to enhance Management Information Systems (MIS) with Trends, Challenges and Opportunities.",
+      "url": "https://doi.org/10.5281/zenodo.25233697",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "citation_count": 0,
+      "publication_date": "2026-10-30",
+      "source": "open_alex",
+      "doi": "10.5281/zenodo.25233697",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W7252396343",
+          "doi": "https://doi.org/10.5281/zenodo.25233697",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": true,
+          "oa_status": "green",
+          "authors": [
+            {
+              "raw_name": "Deshpande, Mugdha S.",
+              "display_name": "Mugdha Shrikant Deshpande",
+              "id": "https://openalex.org/A5161080296",
+              "orcid": null
+            },
+            {
+              "raw_name": "Hankare, Pooja Manoj",
+              "display_name": "Pooja Manoj Hankare",
+              "id": "https://openalex.org/A5169260935",
+              "orcid": null
+            },
+            {
+              "raw_name": "Kambale, Suraj balu",
+              "display_name": "Suraj balu Kambale",
+              "id": "https://openalex.org/A5169275010",
+              "orcid": null
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://doi.org/10.5281/zenodo.25233698",
+              "pdf_url": "https://zenodo.org/records/25233698/files/030507.pdf",
+              "is_oa": true,
+              "license": "cc-by-sa",
+              "version": null,
+              "source_id": "https://openalex.org/S4306400562"
+            },
+            {
+              "landing_page_url": "https://doi.org/10.5281/zenodo.25233697",
+              "pdf_url": null,
+              "is_oa": true,
+              "license": "cc-by-sa",
+              "version": null,
+              "source_id": "https://openalex.org/S4306400562"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 4,
+      "is_survey": false
+    },
+    {
+      "title": "Transformative Impacts of AI in Future Trends in Management Information Systems Beyond AI",
+      "authors": [],
+      "year": 2025,
+      "abstract": "The dynamic momentum of the Management Information Systems (MIS) trajectory is providing a look into future developments that have the potential to completely transform organizational management (Farooq et al., 2025c, 2025a). The smooth integration of machine learning (ML) and artificial intelligence (AI) algorithms inside MIS frameworks is one prominent trend (Farooq et al., 2024; León-Romero et al., 2024). Through the analysis of large datasets, the extraction of insights, and the remarkably accurate prediction of future events, these technologies improve decision-making processes (Jayasuriya & Sims, 2023). Businesses are depending more and more on data driven initiatives, therefore AI-powered MIS is essential for promoting competitiveness and agility.",
+      "url": "https://doi.org/10.4018/979-8-3373-0513-4.ch007",
+      "venue": "Advances in computational intelligence and robotics book series",
+      "citation_count": 0,
+      "publication_date": "2025-06-12",
+      "source": "open_alex",
+      "doi": "10.4018/979-8-3373-0513-4.ch007",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W4411234703",
+          "doi": "https://doi.org/10.4018/979-8-3373-0513-4.ch007",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": false,
+          "oa_status": "closed",
+          "authors": [],
+          "locations": [
+            {
+              "landing_page_url": "https://doi.org/10.4018/979-8-3373-0513-4.ch007",
+              "pdf_url": null,
+              "is_oa": false,
+              "license": null,
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S4210180746"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 4,
+      "is_survey": false
+    },
+    {
+      "title": "Peran Artificial Intelligence Dalam Transformasi Sistem Informasi Manajemen Untuk Meningkatkan Kualitas Pengambilan Keputusan Organisasi",
+      "authors": [
+        "Vonna, Nadila",
+        "Firdaus, Rayyan",
+        "Nabila, Yasmin"
+      ],
+      "year": 2026,
+      "abstract": "Artificial Intelligence (AI) plays an important role in transforming Management Information Systems (MIS) to improve organizational decision-making. This study aims to analyze the role of AI in MIS transformation using a library research approach. The findings show that AI improves the speed, accuracy, and objectivity of decision-making through real-time data analysis. However, its implementation still faces challenges related to data quality, human resource readiness, and information security. Therefore, appropriate implementation strategies are needed to enhance organizational effectiveness and performance.",
+      "url": "https://openalex.org/W7234335218",
+      "venue": "Scientific Journal for Nation Building",
+      "citation_count": 0,
+      "publication_date": "2026-08-31",
+      "source": "open_alex",
+      "doi": null,
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W7234335218",
+          "doi": null,
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": true,
+          "oa_status": "hybrid",
+          "authors": [
+            {
+              "raw_name": "Vonna, Nadila",
+              "display_name": "Nadila Vonna",
+              "id": "https://openalex.org/A5155783419",
+              "orcid": null
+            },
+            {
+              "raw_name": "Firdaus, Rayyan",
+              "display_name": "Rayyan Firdaus",
+              "id": "https://openalex.org/A5079164261",
+              "orcid": null
+            },
+            {
+              "raw_name": "Nabila, Yasmin",
+              "display_name": "Yasmin Nabila",
+              "id": "https://openalex.org/A5154435867",
+              "orcid": null
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://ejournal.ynam.or.id/index.php/jn/article/view/153",
+              "pdf_url": "https://ejournal.ynam.or.id/index.php/jn/article/download/153/140",
+              "is_oa": true,
+              "license": "cc-by",
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S7407053942"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 4,
+      "is_survey": false
+    },
+    {
+      "title": "Digital Transformation and Artificial Intelligence in Management Information Systems: Opportunities and Challenges in the Society 5.0 Era",
+      "authors": [
+        "Dr Yulius Eka Agung SAk ST MSI CAP"
+      ],
+      "year": 2026,
+      "abstract": "This article examines the integration of Artificial Intelligence (AI) and digital transformation within Management Information Systems (MIS) in the Society 5.0 era. Through a qualitative approach and systematic literature review, this research evaluates how modern information technology enhances operational efficiency and strategic decision-making. The results indicate that AI adoption accelerates business process automation by up to 40%, yet it introduces new challenges regarding cybersecurity and human resource readiness. The conclusion of this study emphasizes the need for an adaptive framework that balances technological innovation with the mitigation of data security risks.",
+      "url": "https://doi.org/10.5281/zenodo.24655837",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "citation_count": 0,
+      "publication_date": "2026-09-30",
+      "source": "open_alex",
+      "doi": "10.5281/zenodo.24655837",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W7240942702",
+          "doi": "https://doi.org/10.5281/zenodo.24655837",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": true,
+          "oa_status": "green",
+          "authors": [
+            {
+              "raw_name": "Dr Yulius Eka Agung SAk ST MSI CAP",
+              "display_name": "Yulius Eka Agung SAk ST MSI CAP",
+              "id": "https://openalex.org/A5165042322",
+              "orcid": null
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://doi.org/10.5281/zenodo.24655837",
+              "pdf_url": "https://zenodo.org/records/24655838/files/artikel-6abce8c6.pdf",
+              "is_oa": true,
+              "license": "cc-by",
+              "version": null,
+              "source_id": "https://openalex.org/S4306400562"
+            },
+            {
+              "landing_page_url": "https://doi.org/10.5281/zenodo.24655838",
+              "pdf_url": null,
+              "is_oa": true,
+              "license": "cc-by",
+              "version": null,
+              "source_id": "https://openalex.org/S4306400562"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 4,
+      "is_survey": false
+    },
+    {
+      "title": "ARTIFICIAL INTELLIGENCE IN MANAGEMENT INFORMATION SYSTEMS: CONCEPTUAL FRAMEWORK AND STRATEGIC TRANSFORMATION",
+      "authors": [
+        "ASLANYÜREK, CANAN",
+        "ASLANYÜREK, MURAT"
+      ],
+      "year": 2025,
+      "abstract": "",
+      "url": "https://openalex.org/W7238704082",
+      "venue": "Kırklareli University - AVESIS",
+      "citation_count": 0,
+      "publication_date": "2025-01-01",
+      "source": "open_alex",
+      "doi": null,
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W7238704082",
+          "doi": null,
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": false,
+          "oa_status": "closed",
+          "authors": [
+            {
+              "raw_name": "ASLANYÜREK, CANAN",
+              "display_name": "Canan Aslanyürek",
+              "id": "https://openalex.org/A5032443722",
+              "orcid": "https://orcid.org/0000-0001-7513-9953"
+            },
+            {
+              "raw_name": "ASLANYÜREK, MURAT",
+              "display_name": "Murat Aslanyürek",
+              "id": "https://openalex.org/A5060821571",
+              "orcid": "https://orcid.org/0000-0002-3296-4395"
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://avesis.klu.edu.tr/publication/details/c6676feb-8e62-48be-8153-535cd1999901/oai",
+              "pdf_url": null,
+              "is_oa": false,
+              "license": null,
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S7407153844"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 4,
+      "is_survey": false
+    },
+    {
+      "title": "ทักษะแห่งอนาคตสำหรับตำแหน่งงานอุบัติใหม่ด้านเทคโนโลยีสารสนเทศ ในยุคปัญญาประดิษฐ์: การทบทวนวรรณกรรมอย่างเป็นระบบและ การสังเคราะห์กรอบทักษะ",
+      "authors": [
+        "Pongveaha, Pongsit",
+        "Maneerat, Paralee"
+      ],
+      "year": 2026,
+      "abstract": "The proliferation of artificial intelligence (AI) as a general-purpose technology is accelerating the transformation of workforce skills and giving rise to emerging occupations in information technology (IT). However, the existing literature remains fragmented into two disconnected streams: one focused on developing single-construct skill measures and the other focused on classifying emerging IT occupations. This fragmentation has resulted in a lack of an integrative framework that systematically links skills to occupations. This study aims to synthesize and propose a future skills framework for emerging IT occupations in the AI era. A Systematic Literature Review (SLR) was conducted following the PRISMA 2020 reporting guidelines. Five academic databases were searched for publications between 2020 and 2026. A total of 20 studies were selected for synthesis after quality appraisal using the MMAT, CASP, and AACODS tools. The data were analyzed using framework synthesis combined with thematic synthesis. Content validity was assessed using the Item-Objective Congruence (IOC) index by five experts from academic and industrial sectors. The findings yielded a five-component future skills framework: (X1) technological literacy and adaptability; (X2) AI and data skills; (X3) responsibility, ethics, and safe AI governance; (X4) analytical and creative thinking; and (X5) leadership, learning, adaptability, and collaboration with AI. Each component was systematically mapped to a group of emerging IT occupations, with an average IOC index of 0.87. The synthesized framework helps reduce conceptual fragmentation in the literature and provides a foundation for confirmatory factor analysis in the subsequent phase.",
+      "url": "https://openalex.org/W7252661858",
+      "venue": "Sripatum Chonburi Interdisciplinary Journal (ISCJ)",
+      "citation_count": 0,
+      "publication_date": "2026-12-15",
+      "source": "open_alex",
+      "doi": null,
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W7252661858",
+          "doi": null,
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": true,
+          "oa_status": "diamond",
+          "authors": [
+            {
+              "raw_name": "Pongveaha, Pongsit",
+              "display_name": "Pongsit Pongveaha",
+              "id": "https://openalex.org/A5169343580",
+              "orcid": null
+            },
+            {
+              "raw_name": "Maneerat, Paralee",
+              "display_name": "Paralee Maneerat",
+              "id": "https://openalex.org/A5057876490",
+              "orcid": null
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://so04.tci-thaijo.org/index.php/ISCJ/article/view/291762",
+              "pdf_url": "https://so04.tci-thaijo.org/index.php/ISCJ/article/download/291762/194311",
+              "is_oa": true,
+              "license": null,
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S7407067137"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 4,
+      "is_survey": false
+    },
+    {
+      "title": "Addressing Bias in Generative AI: Challenges and Research Opportunities in Information Management",
+      "authors": [
+        "Xiahua Wei",
+        "Naveen Kumar",
+        "Han Zhang"
+      ],
+      "year": 2025,
+      "abstract": "Generative AI technologies, particularly Large Language Models (LLMs), have transformed information management systems but introduced substantial biases that can compromise their effectiveness in informing business decision-making. This challenge presents information management scholars with a unique opportunity to advance the field by identifying and addressing these biases across extensive applications of LLMs. Building on the discussion on bias sources and current methods for detecting and mitigating bias, this paper seeks to identify gaps and opportunities for future research. By incorporating ethical considerations, policy implications, and sociotechnical perspectives, we focus on developing a framework that covers major stakeholders of Generative AI systems, proposing key research questions, and inspiring discussion. Our goal is to provide actionable pathways for researchers to address bias in LLM applications, thereby advancing research in information management that ultimately informs business practices. Our forward-looking framework and research agenda advocate interdisciplinary approaches, innovative methods, dynamic perspectives, and rigorous evaluation to ensure fairness and transparency in Generative AI-driven information systems. We expect this study to serve as a call to action for information management scholars to tackle this critical issue, guiding the improvement of fairness and effectiveness in LLM-based systems for business practice.",
+      "url": "http://arxiv.org/abs/2502.10407v1",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2025-01-22",
+      "source": "arxiv",
+      "doi": "10.1016/j.im.2025.104103",
+      "arxiv_id": "2502.10407",
+      "found_in": [
+        "arxiv"
+      ],
+      "relevance_score": 4,
+      "is_survey": false
+    },
+    {
+      "title": "Multi-Agent AI Architecture for Regulated Insurers: A generic AI framework under Solvency II and the AI Act in Austria and Germany",
+      "authors": [
+        "Walter Kurz"
+      ],
+      "year": 2026,
+      "abstract": "This paper proposes a formal multi-agent architecture for implementing enterprise AI in regulated insurance firms, integrating economic theory with institutional design. The framework synthesises three core theoretical perspectives: Arrow's risk pooling theory to formalise risk transformation under uncertainty, Nash equilibrium to model strategic interactions between decision agents, and Principal-Agent theory to address incentive alignment under information asymmetry. The insurer is modelled as a constrained optimisation entity operating under solvency, legal, ESG, and operational boundaries, with specific focus on the regulatory contexts of Austria and Germany. The architecture decomposes the firm into multiple specialised agents, each representing distinct functional domains such as capital management, underwriting, claims processing, compliance, fraud detection, and client interaction. Human-in-the-loop agents are integrated through a tiered access control system, ensuring differentiated data visibility and decision influence based on user roles. An orchestrator agent supervises inter-agent coordination, enforcing regulatory admissibility and institutional coherence under frameworks such as Solvency II, the AI Act, and the Insurance Distribution Directive. Protocol integration is based on asynchronous execution and dual-layer communication infrastructures, specifically the Model Context Protocol (MCP) and Agent-to-Agent (A2A) messaging. This structure enables the systematic design of compliant, auditable multi-agent systems aligned with the institutional logic of financial firms in Austria and Germany.",
+      "url": "http://arxiv.org/abs/2609.27636v2",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2026-09-23",
+      "source": "arxiv",
+      "doi": "10.5281/zenodo.21901259",
+      "arxiv_id": "2609.27636",
+      "found_in": [
+        "arxiv"
+      ],
+      "relevance_score": 4,
+      "is_survey": false
+    },
+    {
+      "title": "From AI User to AI Citizen",
+      "authors": [
+        "Lisa Eveson"
+      ],
+      "year": null,
+      "abstract": "<jats:p>\n                    <jats:bold>Experimental Workshop</jats:bold>\n                  </jats:p>\n                  <jats:p>As artificial intelligence transforms learning, work and professional practice, universities must equip students to engage with AI critically, creatively and responsibly. This experimental workshop explores an emerging AI Skills Model developed through student consultation, institutional collaboration and wider sector engagement.</jats:p>\n                  <jats:p>Rather than presenting a finished framework, the workshop invites participants to test, challenge and contribute to its development. Using four AI engagement personas, participants will explore how students currently use AI, the capabilities they need and how universities can prepare future-ready graduates to become responsible AI citizens.</jats:p>\n                  <jats:p>\n                    <jats:bold>Workshop Structure (60 minutes)</jats:bold>\n                  </jats:p>\n                  <jats:p>Following a short introduction, participants will work in small groups to explore four AI engagement personas through structured activities. Each activity will examine the persona's relevance, strengths and limitations, identifying opportunities to develop AI capabilities across different educational contexts.</jats:p>\n                  <jats:p>\n                    <jats:bold>Activity 1: Factfinder</jats:bold>\n                  </jats:p>\n                  <jats:p>\n                    <jats:bold>Factfinder</jats:bold>\n                    uses AI to explore, understand and expand knowledge. Participants consider how students use AI to:\n                  </jats:p>\n                  <jats:p>\n                    <jats:list list-type=\"bullet\">\n                      <jats:list-item>\n                        <jats:p>Understand concepts and unfamiliar topics.</jats:p>\n                      </jats:list-item>\n                      <jats:list-item>\n                        <jats:p>Explore different perspectives.</jats:p>\n                      </jats:list-item>\n                      <jats:list-item>\n                        <jats:p>Support independent learning.</jats:p>\n                      </jats:list-item>\n                    </jats:list>\n                  </jats:p>\n                  <jats:p>\n                    <jats:bold>Participants consider:</jats:bold>\n                  </jats:p>\n                  <jats:p>\n                    <jats:list list-type=\"bullet\">\n                      <jats:list-item>\n                        <jats:p>Does this persona reflect current student behaviours?</jats:p>\n                      </jats:list-item>\n                      <jats:list-item>\n                        <jats:p>What capabilities are needed beyond information retrieval?</jats:p>\n                      </jats:list-item>\n                      <jats:list-item>\n                        <jats:p>How can institutions encourage deeper understanding?</jats:p>\n                      </jats:list-item>\n                      <jats:list-item>\n                        <jats:p>What information literacy and evaluation skills are essential?</jats:p>\n                      </jats:list-item>\n                    </jats:list>\n                  </jats:p>\n                  <jats:p>\n                    <jats:bold>Outcome:</jats:bold>\n                    Recommendations to refine the persona and identify capabilities supporting informed AI use and effective learning.\n                  </jats:p>\n                  <jats:p>\n                    <jats:bold>Activity 2: Accelerator</jats:bold>\n                  </jats:p>\n                  <jats:p>\n                    <jats:bold>Accelerator</jats:bold>\n                    uses AI to improve efficiency and complete tasks. Participants explore how students use AI to:\n                  </jats:p>\n                  <jats:p>\n                    <jats:list list-type=\"bullet\">\n                      <jats:list-item>\n                        <jats:p>Improve productivity and manage workloads.</jats:p>\n                      </jats:list-item>\n                      <jats:list-item>\n                        <jats:p>Organise information.</jats:p>\n                      </jats:list-item>\n                      <jats:list-item>\n                        <jats:p>Support employability and professional practice.</jats:p>\n                      </jats:list-item>\n                    </jats:list>\n                  </jats:p>\n                  <jats:p>\n                    <jats:bold>Participants consider:</jats:bold>\n                  </jats:p>\n                  <jats:p>\n                    <jats:list list-type=\"bullet\">\n                      <jats:list-item>\n                        <jats:p>When does productive use become over-reliance?</jats:p>\n                      </jats:list-item>\n                      <jats:list-item>\n                        <jats:p>What distinguishes effective use from inappropriate shortcuts?</jats:p>\n                      </jats:list-item>\n                      <jats:list-item>\n                        <jats:p>How can responsible efficiency be encouraged?</jats:p>\n                      </jats:list-item>\n                      <jats:list-item>\n                        <jats:p>What AI capabilities will graduates need in the workplace?</jats:p>\n                      </jats:list-item>\n                    </jats:list>\n                  </jats:p>\n                  <jats:p>\n                    <jats:bold>Outcome:</jats:bold>\n                    Recommendations to refine the persona and identify capabilities for effective and responsible AI use.\n                  </jats:p>\n                  <jats:p>\n                    <jats:bold>Activity 3: Co-Creator</jats:bold>\n                  </jats:p>\n                  <jats:p>\n                    <jats:bold>Co-Creator</jats:bold>\n                    uses AI to support creativity, innovation and problem-solving. Participants explore how students use AI to:\n                  </jats:p>\n                  <jats:p>\n                    <jats:list list-type=\"bullet\">\n                      <jats:list-item>\n                        <jats:p>Generate and develop ideas.</jats:p>\n                      </jats:list-item>\n                      <jats:list-item>\n                        <jats:p>Create content.</jats:p>\n                      </jats:list-item>\n                      <jats:list-item>\n                        <jats:p>Explore creative approaches and solve problems.</jats:p>\n                      </jats:list-item>\n                    </jats:list>\n                  </jats:p>\n                  <jats:p>\n                    <jats:bold>Participants consider:</jats:bold>\n                  </jats:p>\n                  <jats:p>\n                    <jats:list list-type=\"bullet\">\n                      <jats:list-item>\n                        <jats:p>What distinguishes meaningful co-creation from simple content generation?</jats:p>\n                      </jats:list-item>\n                      <jats:list-item>\n                        <jats:p>How can creativity be enhanced without creating dependency?</jats:p>\n                      </jats:list-item>\n                      <jats:list-item>\n                        <jats:p>What opportunities and risks emerge from human-AI collaboration?</jats:p>\n                      </jats:list-item>\n                      <jats:list-item>\n                        <jats:p>How might expectations differ across disciplines?</jats:p>\n                      </jats:list-item>\n                    </jats:list>\n                  </jats:p>\n                  <jats:p>\n                    <jats:bold>Outcome:</jats:bold>\n                    Recommendations to refine the persona and support creativity, innovation and effective AI collaboration.\n                  </jats:p>\n                  <jats:p>\n                    <jats:bold>Activity 4: Critical Friend</jats:bold>\n                  </jats:p>\n                  <jats:p>\n                    <jats:bold>Critical Friend</jats:bold>\n                    uses AI to question, critique, evaluate and refine ideas. Participants explore how students use AI to:\n                  </jats:p>\n                  <jats:p>\n                    <jats:list list-type=\"bullet\">\n                      <jats:list-item>\n                        <jats:p>Challenge AI-generated outputs.</jats:p>\n                      </jats:list-item>\n                      <jats:list-item>\n                        <jats:p>Identify bias and misinformation.</jats:p>\n                      </jats:list-item>\n                      <jats:list-item>\n                        <jats:p>Evaluate evidence and make ethical judgements.</jats:p>\n                      </jats:list-item>\n                    </jats:list>\n                  </jats:p>\n                  <jats:p>\n                    <jats:bold>Participants consider:</jats:bold>\n                  </jats:p>\n                  <jats:p>\n                    <jats:list list-type=\"bullet\">\n                      <jats:list-item>\n                        <jats:p>Is critical engagement sufficiently represented in education?</jats:p>\n                      </jats:list-item>\n                      <jats:list-item>\n                        <jats:p>Which ethical and evaluative capabilities are most important?</jats:p>\n                      </jats:list-item>\n                      <jats:list-item>\n                        <jats:p>How can students become responsible AI citizens?</jats:p>\n                      </jats:list-item>\n                      <jats:list-item>\n                        <jats:p>What role should institutions play?</jats:p>\n                      </jats:list-item>\n                    </jats:list>\n                  </jats:p>\n                  <jats:p>\n                    <jats:bold>Outcome:</jats:bold>\n                    Recommendations to refine the persona and identify capabilities for critical, ethical and responsible AI engagement.\n                  </jats:p>\n                  <jats:p>\n                    <jats:bold>Participant Contributions and Ethics</jats:bold>\n                  </jats:p>\n                  <jats:p>Participants will share observations, critiques and suggestions throughout. Contributions may inform future refinement of the AI Skills Model. Participants will be informed how feedback may be used, with consent sought before any outputs are used beyond the workshop, including in publications or presentations.</jats:p>\n                  <jats:p>\n                    <jats:bold>Takeaways</jats:bold>\n                  </jats:p>\n                  <jats:p>Participants will:</jats:p>\n                  <jats:p>\n                    <jats:list list-type=\"bullet\">\n                      <jats:list-item>\n                        <jats:p>Explore the strengths and limitations of persona-based approaches.</jats:p>\n                      </jats:list-item>\n                      <jats:list-item>\n                        <jats:p>Reflect on student AI engagement within their institutions.</jats:p>\n                      </jats:list-item>\n                      <jats:list-item>\n                        <jats:p>Generate practical ideas for developing AI literacy, creativity and critical thinking.</jats:p>\n                      </jats:list-item>\n                      <jats:list-item>\n                        <jats:p>Contribute to an emerging AI Skills Model.</jats:p>\n                      </jats:list-item>\n                      <jats:list-item>\n                        <jats:p>Identify adaptable approaches to AI capability development.</jats:p>\n                      </jats:list-item>\n                      <jats:list-item>\n                        <jats:p>Join a wider sector conversation about preparing responsible, confident and critical AI citizens.</jats:p>\n                      </jats:list-item>\n                    </jats:list>\n                  </jats:p>\n                  <jats:p>\n                    <jats:bold>Presenter:</jats:bold>\n                    Lisa Eveson, Student and Library Services, Teesside University.\n                  </jats:p>",
+      "url": "https://doi.org/10.14293/ffl27.000060.v1",
+      "venue": "From AI User to AI Citizen",
+      "citation_count": 0,
+      "publication_date": null,
+      "source": "crossref",
+      "doi": "10.14293/ffl27.000060.v1",
+      "arxiv_id": null,
+      "crossref_metadata": {
+        "type": "proceedings-article",
+        "is_review_of": []
+      },
+      "found_in": [
+        "crossref"
+      ],
+      "relevance_score": 4,
+      "is_survey": false
+    },
+    {
+      "title": "Supporting English Graduates Transition to Work",
+      "authors": [
+        "Emma Lennox"
+      ],
+      "year": 2025,
+      "abstract": "<jats:p>In an era of accelerating automation, human-centered skills such as critical thinking, communication, and adaptability - hallmarks of an English degree - are becoming increasingly vital in the workplace. And yet English degree enrolment numbers, and value perception in a capitalist society, are both decreasing. This study examines experiences of English graduates, as they transition from a higher education non-specialised degree to the workplace. It uses the Sustainable Careers Ecosystem Theory (SCET) to highlight challenges faced, relevance of acquired skills, and support needed during this transitional period. Employing a constructivist grounded theory approach, the research uses qualitative semi-structured interviews with 21 English graduates. Data was thematically analysed and three core themes constructed: (1) who is responsible for English graduate employability, highlighting key stakeholders including universities, careers services, future employers, and individual students; (2) the importance of  identifying a next step and embracing flexibility rather than pursuing a narrow predefined career goal; and (3) the retrospective appreciation of skills acquired through studying English. This research addresses a gap in the literature by examining the experiences of non-specialist course alumni, focusing on the sustainability of English studies and the relevance of academic skills to the current labour market. It expands the use of the SCET to non-specialist subjects, highlighting its application in diverse sectors. Findings highlight the need for enhanced collaboration between universities, careers services, and employers to support English graduates' transition into the workplace, addressing options available and articulation of skillset. This research contributes to ongoing discourse on non-specialist degree value in contemporary job markets, influencing educational policy and career guidance practices, highlighting the importance of the SCET.</jats:p>",
+      "url": "https://doi.org/10.52398/gjsd.2025.v5.i2.pp29-45",
+      "venue": "GILE Journal of Skills Development",
+      "citation_count": 0,
+      "publication_date": "2025-09-24",
+      "source": "crossref",
+      "doi": "10.52398/gjsd.2025.v5.i2.pp29-45",
+      "arxiv_id": null,
+      "crossref_metadata": {
+        "type": "journal-article",
+        "is_review_of": []
+      },
+      "found_in": [
+        "crossref"
+      ],
+      "relevance_score": 4,
+      "is_survey": false
+    },
+    {
+      "title": "The AI Shake Up: Governance, Graduates, and New Zealand’s Digital Future",
+      "authors": [
+        "Matt Ensor"
+      ],
+      "year": null,
+      "abstract": "<jats:p>The evolving capabilities of artificial intelligence (AI), particularly generative AI models, are reshaping graduate employment, organizational governance, and New Zealand’s digital future. Recent evaluations demonstrate that leading AI systems, such as GPT-4.0 and Claude Opus 4.1, now perform on par with human industry experts across tasks typical of graduate roles in engineering, law, finance, and healthcare. This rapid technological advancement contrasts with slower real-world adoption and highlights a structural shift in the labor market. Empirical data from the US and UK reveal a significant decline in graduate job listings, especially in technology-related fields, linked more to broader economic trends than AI alone. However, AI-driven automation disproportionately affects entry-level roles in finance, ICT, marketing, and customer service, while professions requiring complex judgment and human interaction, such as engineering and healthcare, remain more resilient. AI’s augmentation potential enhances productivity most effectively within diverse teams combining varying expertise levels, emphasizing the importance of collaborative skills alongside AI literacy. For graduates, foundational knowledge, learning agility, and demonstrable AI competencies—including problem-solving, critical thinking, and ethical use—are increasingly vital. Universities face challenges in aligning curricula with rapidly evolving AI capabilities and addressing inequities in AI access and literacy. Employers must balance AI integration with sustainable workforce development, maintaining investment in human capability and governance frameworks that assess AI’s workforce impact. Effective board-level oversight treating AI as both a technological and talent issue is critical to organizational resilience. Ultimately, AI’s impact on employment and governance depends on human choices in adoption and regulation rather than technological determinism.</jats:p>",
+      "url": "https://doi.org/10.52843/cassyni.3t6kwz",
+      "venue": "",
+      "citation_count": 0,
+      "publication_date": null,
+      "source": "crossref",
+      "doi": "10.52843/cassyni.3t6kwz",
+      "arxiv_id": null,
+      "crossref_metadata": {
+        "type": "posted-content",
+        "is_review_of": []
+      },
+      "found_in": [
+        "crossref"
+      ],
+      "relevance_score": 4,
+      "is_survey": false
+    },
+    {
+      "title": "Enhancing Organizational Efficiency through the Integration of Artificial Intelligence in Management Information Systems",
+      "authors": [
+        "Bhima Bhima",
+        "Achani Rahmania Az Zahra",
+        "Tio Nurtino"
+      ],
+      "year": 2023,
+      "abstract": "This research delves into AI's role in enhancing Management Information Systems for organizational efficiency. It employs cross-sector case studies to showcase AI's potential in automating tasks, offering predictive insights from historical data, and bolstering decision-making. While AI promises substantial benefits, it also poses technical and ethical challenges during implementation. AI integration emerges as a game-changer, liberating organizations from mundane tasks through automation. Predictive analytics empowers firms to foresee trends, fostering a competitive edge in decision-making. Yet, obstacles include algorithm compatibility with existing systems and the demand for heightened technical proficiency. Ethical considerations loom large, demanding robust privacy and fairness guidelines in AI data usage. This research underscores the importance of employee AI training and multidisciplinary teams for tackling technical hurdles. Ethical principles should permeate AI development and utilization. The study recommends a three-fold strategy: First, prioritize employee AI training for seamless adoption. Second, establish cross-disciplinary teams to navigate technical complexities. Third, embed ethics in every AI facet to maintain trust. In conclusion, a holistic approach allows organizations to seamlessly integrate AI into Management Information Systems, yielding operational efficiencies, superior decision-making, and a competitive edge in a dynamic business landscape.",
+      "url": "https://doi.org/10.33050/atm.v7i3.2146",
+      "venue": "Aptisi Transactions on Management (ATM)",
+      "citation_count": 179,
+      "publication_date": "2023-09-28",
+      "source": "open_alex",
+      "doi": "10.33050/atm.v7i3.2146",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W4387301121",
+          "doi": "https://doi.org/10.33050/atm.v7i3.2146",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": true,
+          "oa_status": "diamond",
+          "authors": [
+            {
+              "raw_name": "Bhima Bhima",
+              "display_name": "Bhima Bhima",
+              "id": "https://openalex.org/A5065528231",
+              "orcid": null
+            },
+            {
+              "raw_name": "Achani Rahmania Az Zahra",
+              "display_name": "Achani Rahmania Az Zahra",
+              "id": "https://openalex.org/A5103266705",
+              "orcid": "https://orcid.org/0009-0008-8183-3528"
+            },
+            {
+              "raw_name": "Tio Nurtino",
+              "display_name": "Tio Nurtino",
+              "id": "https://openalex.org/A5002705415",
+              "orcid": "https://orcid.org/0009-0002-6365-6405"
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://doi.org/10.33050/atm.v7i3.2146",
+              "pdf_url": "https://ijc.ilearning.co/index.php/ATM/article/download/2146/780",
+              "is_oa": true,
+              "license": "cc-by-sa",
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S4210212165"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 3,
+      "is_survey": false
+    },
+    {
+      "title": "Application of artificial intelligence in higher education institutions for developing soft skills of future specialists in the sphere of information technology",
+      "authors": [
+        "N V Shumeiko",
+        "K P Osadcha"
+      ],
+      "year": 2024,
+      "abstract": "This paper aims to delineate the significant role of artificial intelligence (AI) in developing the soft skills of future information technology (IT) professionals. To achieve this goal, the authors give some relevant considerations concerning using AI in teaching humanitarian subjects and explore the use of AI to develop soft skills essential for future IT professionals. First, the analysis of the survey results confirms that students are not aware that using AI in education is very helpful. That is why many students (51.8%) do not use them at all. Therefore, we have an intention to give the examples of the use of AI tools for educational purposes to equip students, first of all, with understanding of soft skills value, and, secondly, let them complete the tasks that contribute to the development and improvement of their soft skills. Second, we defined that the soft skills (communication, negotiation, problem-solving, finding a common language with colleagues and clients, public speaking, and intercultural) are essential for conducting professional communication with colleagues in the sphere of IT to satisfy the demands of the IT industry in the modern-day world. Third, the paper contributes scientifically to investigating the integration of AI technologies in the university-level educational landscape. Integrating AI in higher education institutions offers a promising route for developing or boosting the soft skills necessary for future specialists in the field of IT. Drawing on a comprehensive review of literature focusing on the use of AI technologies in the contemporary world and considering the empirical data from the online survey, the study investigates the opportunities of AI tools to foster soft skills required to achieve the active collaboration of IT employees for companies.",
+      "url": "https://doi.org/10.1088/1742-6596/2871/1/012027",
+      "venue": "Journal of Physics Conference Series",
+      "citation_count": 42,
+      "publication_date": "2024-10-01",
+      "source": "open_alex",
+      "doi": "10.1088/1742-6596/2871/1/012027",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W4403690185",
+          "doi": "https://doi.org/10.1088/1742-6596/2871/1/012027",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": true,
+          "oa_status": "diamond",
+          "authors": [
+            {
+              "raw_name": "N V Shumeiko",
+              "display_name": "Natalia Shumeiko",
+              "id": "https://openalex.org/A5064986833",
+              "orcid": "https://orcid.org/0000-0002-7859-7519"
+            },
+            {
+              "raw_name": "K P Osadcha",
+              "display_name": "Kateryna Osadcha",
+              "id": "https://openalex.org/A5022800179",
+              "orcid": "https://orcid.org/0000-0003-0653-6423"
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://doi.org/10.1088/1742-6596/2871/1/012027",
+              "pdf_url": null,
+              "is_oa": true,
+              "license": "cc-by",
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S4210187594"
+            },
+            {
+              "landing_page_url": "https://nva.sikt.no/registration/0198cc4f7371-48e0fe3f-c330-4b16-af7f-932626de9431",
+              "pdf_url": null,
+              "is_oa": true,
+              "license": "cc-by",
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S7407153562"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 3,
+      "is_survey": false
+    },
+    {
+      "title": "Impact of Artificial Intelligence on Fashion Education for Future Jobs",
+      "authors": [
+        "Japjee Kaur Kohli"
+      ],
+      "year": 2024,
+      "abstract": "In the twenty-first century, artificial intelligence (AI) will change the way organizations conduct their daily operations. In addition, cutting-edge digital technologies like AI, Internet of things, augmented reality/virtual reality, cloud computing, robotics and big data will have a significant impact on the nature of future jobs. This revolutionary influence may be seen in the fashion industry across a wide variety of specialities, including design, sampling, production, quality and inspection, packaging and labelling, marketing, advertising and sales. This transformation also highlights the necessity for upgrading the fashion curriculum to include the essential and desired skills and competencies to enable students to apply such digital technology for future jobs. The purpose of this study is to examine the future skill and competence needs that will need to be linked with the curriculum of the Bachelor’s degree in Fashion Design programme for the use of AI in the fashion sector. The present research employs qualitative approaches. Skills for future jobs are identified through the literature and verified by employers. The findings reveal that skills and competencies imparted through the current curriculum are insufficient to work in the digital world, and a relook into the curriculum is required to produce an AI-savvy workforce.",
+      "url": "https://doi.org/10.1177/23476311241284860",
+      "venue": "Higher Education for the Future",
+      "citation_count": 30,
+      "publication_date": "2024-10-17",
+      "source": "open_alex",
+      "doi": "10.1177/23476311241284860",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W4403518884",
+          "doi": "https://doi.org/10.1177/23476311241284860",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": true,
+          "oa_status": "bronze",
+          "authors": [
+            {
+              "raw_name": "Japjee Kaur Kohli",
+              "display_name": "Japjee Kaur",
+              "id": "https://openalex.org/A5023482465",
+              "orcid": "https://orcid.org/0000-0001-5548-5779"
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://doi.org/10.1177/23476311241284860",
+              "pdf_url": "https://journals.sagepub.com/doi/pdf/10.1177/23476311241284860?download=true",
+              "is_oa": true,
+              "license": null,
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S4210222324"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 3,
+      "is_survey": false
+    },
+    {
+      "title": "Influence of artificial intelligence on transformational leadership",
+      "authors": [
+        "Anisha Estherita",
+        "Vasantha Shanmugam"
+      ],
+      "year": 2024,
+      "abstract": "Artificial Intelligence (AI) recently plays a major role in the working world. AI in few years will be inevitable in all the businesses and services. AI also plays a virtuous role in supporting Human Resource Management. Most people fear that AI will cause them unemployment, but truly, AI has the capacity to build more jobs in the near future as AI will not remove workers from their jobs, but it will reduce monotony and frees up employees to perform more complex tasks. Transformational leadership are always ready for a positive and innovative change in the organization. By leveraging Artificial Intelligence technologies, leaders can become more transformational, foster a culture of innovation, and drive successful organizational transformations. This article aims at analyzing how artificial intelligence plays a role in enhancing transformational leadership. This paper aims at providing a comprehensive review of how artificial intelligence impacts transformational leadership. The results of the study concluded that AI technologies can help leaders to become more transformational thereby empowering their employees and become a reason for successful organizational changes. This article also helps in gaining new insights into how AI can play a role in enhancing transformational leadership in an organization.",
+      "url": "https://doi.org/10.1063/5.0211330",
+      "venue": "AIP conference proceedings",
+      "citation_count": 19,
+      "publication_date": "2024-01-01",
+      "source": "open_alex",
+      "doi": "10.1063/5.0211330",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W4399280489",
+          "doi": "https://doi.org/10.1063/5.0211330",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": false,
+          "oa_status": "closed",
+          "authors": [
+            {
+              "raw_name": "Anisha Estherita",
+              "display_name": "Anisha Estherita",
+              "id": "https://openalex.org/A5098992707",
+              "orcid": null
+            },
+            {
+              "raw_name": "Vasantha Shanmugam",
+              "display_name": "S. Vasantha",
+              "id": "https://openalex.org/A5073221243",
+              "orcid": null
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://doi.org/10.1063/5.0211330",
+              "pdf_url": null,
+              "is_oa": false,
+              "license": null,
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S2764696622"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 3,
+      "is_survey": false
+    },
+    {
+      "title": "PERAN ARTIFICIAL INTELLEGENCE DALAM SISTEM INFORMASI MANAJEMEN",
+      "authors": [
+        "Nurkholis, Ahmad",
+        "Heidiani Ikasari, Ines"
+      ],
+      "year": 2023,
+      "abstract": "Abstract This research examines the implementation of artificial intelligence (AI) in the context of management information systems (MIS). The main objective of this research is to describe how AI can be used in management information systems to increase efficiency, productivity, and make better decisions. Artificial intelligence is a branch of computer science related to the development of computers or machines that can imitate human expertise in carrying out certain tasks. . In the context of management information systems, AI can be used to automate business processes, analyze large amounts of information quickly and accurately, and provide valuable predictions and advice for decision making. This research relates to a comprehensive analysis of the literature on the application of AI in MIS. The results show that AI can be applied to various aspects of SIM, including information collection and analysis, inventory management, supply chain management, customer service personalization, and strategic decision making. The advantages of using AI in SIM include increasing process speed and accuracy, saving budgets, improving quality decision making, as well as improving user experience. However, there are also challenges that need to be overcome, such as adequate availability of information, security and privacy of information, and sufficient description of methods for integrating AI into existing SIMs. In this research, several steps that can be taken to implement AI in SIMs are proposed. efficiently. This includes selecting AI methods that match business needs, gathering and sterilizing relevant information, developing appropriate AI models, engaging users in the development and use of AI systems, and measuring and managing AI performance continuously. Overall, this research shares a better description of the capabilities of implementing AI in SIM as well as sharing instant guidance for organizations looking to adopt this technology. It is hoped that by using AI in SIM, organizations can achieve greater efficiency, better productivity and smarter decision making.",
+      "url": "https://openalex.org/W7215141984",
+      "venue": "AI dan SPK : Jurnal Artificial Intelligent dan Sistem Penunjang Keputusan",
+      "citation_count": 18,
+      "publication_date": "2023-06-30",
+      "source": "open_alex",
+      "doi": null,
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W7215141984",
+          "doi": null,
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": true,
+          "oa_status": "diamond",
+          "authors": [
+            {
+              "raw_name": "Nurkholis, Ahmad",
+              "display_name": "Ahmad Nurkholis",
+              "id": "https://openalex.org/A5153730612",
+              "orcid": null
+            },
+            {
+              "raw_name": "Heidiani Ikasari, Ines",
+              "display_name": "Ines Heidiani Ikasari",
+              "id": "https://openalex.org/A5154171602",
+              "orcid": null
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://jurnalmahasiswa.com/index.php/aidanspk/article/view/136",
+              "pdf_url": "https://jurnalmahasiswa.com/index.php/aidanspk/article/download/136/151",
+              "is_oa": true,
+              "license": null,
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S7407067591"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 3,
+      "is_survey": false
+    },
+    {
+      "title": "Competitive intelligence in an AI world: Practitioners’ thoughts on technological advances and the educational needs of their successors",
+      "authors": [
+        "Shelly Freyn",
+        "Fred Hoffman"
+      ],
+      "year": 2023,
+      "abstract": "Information Age trends have caused the competitive intelligence (CI) industry to flourish while changing the way CI is conducted. Universities educating CI analysts are interested in knowing what knowledge and skills are necessary for future practitioners. In 2022, Harvard Business Review addressed this topic’s relevancy, noting increases in CI departments and growing demand for analysts to sift through unconfirmed information. This study addresses the question of what skill sets are needed for future CI analysts and how do instructors prepare them for an evolving and dynamic future in CI? Over 130 CI practitioners were surveyed about recommended skills and curriculum for the next generation. Results confirmed CI’s technology evolution (e.g., faster turnarounds, greater client expectations). While tech-savvy skills are essential, soft skills consistently ranked as top requirements. Findings are applicable to other disciplines that analyze data for business strategy.",
+      "url": "https://doi.org/10.37380/jisib.v12i3.893",
+      "venue": "Journal of Intelligence Studies in Business",
+      "citation_count": 17,
+      "publication_date": "2023-03-09",
+      "source": "open_alex",
+      "doi": "10.37380/jisib.v12i3.893",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W4323847218",
+          "doi": "https://doi.org/10.37380/jisib.v12i3.893",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": true,
+          "oa_status": "diamond",
+          "authors": [
+            {
+              "raw_name": "Shelly Freyn",
+              "display_name": "Shelly L. Freyn",
+              "id": "https://openalex.org/A5058405964",
+              "orcid": "https://orcid.org/0000-0003-4506-6807"
+            },
+            {
+              "raw_name": "Fred Hoffman",
+              "display_name": "Fred P. Hoffman",
+              "id": "https://openalex.org/A5057167729",
+              "orcid": "https://orcid.org/0000-0003-0876-3013"
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://doi.org/10.37380/jisib.v12i3.893",
+              "pdf_url": "https://ojs.hh.se/index.php/JISIB/article/download/893/291",
+              "is_oa": true,
+              "license": "cc-by-nc-nd",
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S4210229491"
+            },
+            {
+              "landing_page_url": "http://ojs.hh.se/index.php/JISIB/article/view/893",
+              "pdf_url": null,
+              "is_oa": true,
+              "license": "cc-by",
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S4210229491"
+            },
+            {
+              "landing_page_url": "https://hdl.handle.net/10829/30906",
+              "pdf_url": null,
+              "is_oa": true,
+              "license": "cc-by-nc-nd",
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S4306402501"
+            },
+            {
+              "landing_page_url": "https://doaj.org/article/c358ad60806c41ebbb9b168e276b52f1",
+              "pdf_url": null,
+              "is_oa": false,
+              "license": null,
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S4306401280"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 3,
+      "is_survey": false
+    },
+    {
+      "title": "HARNESSING THE POWER OF ARTIFICIAL INTELLIGENCE TO IMPROVE MANAGEMENT INFORMATION SYSTEMS",
+      "authors": [
+        "Abdullah Rashed Alrumi"
+      ],
+      "year": 2024,
+      "abstract": "Artificial Intelligence (AI) and its applications have gained immense popularity in the recent months, especially due to the popularity of ChatGPT. This systematic review paper examines the potential of Artificial Intelligence to improve the functioning and effectiveness of Management Information Systems (MIS). The paper reviews current literature and research on the use of AI in MIS and its potential to improve performance, accuracy, and decision making. It examines the challenges associated with the implementation of AI in MIS, such as the need for welldefined algorithms, the ability to integrate with existing systems, and the potential for introducing bias. Additionally, the paper considers the implications of AI on data security and privacy, as well as its potential to reduce costs and increase efficiency. The paper concludes by discussing how AI can be used to create and sustain competitive advantages in the MIS space. The paper provides an overview of the potential benefits and challenges of using AI in MIS, and the potential for AI to revolutionize the way businesses use and manage their information systems.",
+      "url": "https://doi.org/10.24874/ijqr18.01-08",
+      "venue": "International Journal for Quality Research",
+      "citation_count": 10,
+      "publication_date": "2024-02-10",
+      "source": "open_alex",
+      "doi": "10.24874/ijqr18.01-08",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W4391735666",
+          "doi": "https://doi.org/10.24874/ijqr18.01-08",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": true,
+          "oa_status": "diamond",
+          "authors": [
+            {
+              "raw_name": "Abdullah Rashed Alrumi",
+              "display_name": "Abdullah Rashed Alrumi",
+              "id": "https://openalex.org/A5093908629",
+              "orcid": null
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "http://doi.org/10.24874/ijqr18.01-08",
+              "pdf_url": "https://doi.org/10.24874/ijqr18.01-08",
+              "is_oa": true,
+              "license": null,
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S4210179092"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 3,
+      "is_survey": false
+    },
+    {
+      "title": "Transformative Impact of Artificial Intelligence on Management Information Systems",
+      "authors": [
+        "Muhammad Ramzan",
+        "Muhammad Farooq",
+        "Hina Adeeb"
+      ],
+      "year": 2025,
+      "abstract": "",
+      "url": "https://doi.org/10.4018/979-8-3373-0513-4",
+      "venue": "Advances in computational intelligence and robotics book series",
+      "citation_count": 2,
+      "publication_date": "2025-06-12",
+      "source": "open_alex",
+      "doi": "10.4018/979-8-3373-0513-4",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W4411235533",
+          "doi": "https://doi.org/10.4018/979-8-3373-0513-4",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": false,
+          "oa_status": "closed",
+          "authors": [
+            {
+              "raw_name": "Muhammad Ramzan",
+              "display_name": "Muhammad Ramzan",
+              "id": "https://openalex.org/A5059496118",
+              "orcid": "https://orcid.org/0000-0003-1770-8905"
+            },
+            {
+              "raw_name": "Muhammad Farooq",
+              "display_name": "Muhammad Farooq",
+              "id": "https://openalex.org/A5010152324",
+              "orcid": "https://orcid.org/0000-0002-5371-0351"
+            },
+            {
+              "raw_name": "Hina Adeeb",
+              "display_name": "Hina Adeeb",
+              "id": "https://openalex.org/A5063818054",
+              "orcid": null
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://doi.org/10.4018/979-8-3373-0513-4",
+              "pdf_url": null,
+              "is_oa": false,
+              "license": null,
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S4210180746"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 3,
+      "is_survey": false
+    },
+    {
+      "title": "Intelligent APIs: AI-Powered Ecosystem for Nonprofit Digital Transformation",
+      "authors": [
+        "Penta Rao Marapatla"
+      ],
+      "year": 2025,
+      "abstract": "<jats:p>This article presents a comprehensive technical framework for integrating AI-driven analytics and API ecosystems in nonprofit organizations. The implementation combines advanced donor analytics with multi-platform data synchronization, enabling organizations to effectively leverage social media interactions, advertising metrics, and donor behavior patterns. The system architecture incorporates sophisticated machine learning models for predictive analytics, a distributed computing infrastructure for data processing, and robust API integrations across multiple platforms. Through token-based authentication systems and automated workflow management, the framework ensures secure and efficient data handling while maintaining scalability. The implementation significantly improves donor retention, operational efficiency, and engagement metrics, providing nonprofits with powerful tools for data-driven decision-making.</jats:p>",
+      "url": "https://doi.org/10.52783/jisem.v10i60s.13174",
+      "venue": "Journal of Information Systems Engineering and Management",
+      "citation_count": 2,
+      "publication_date": "2025-09-30",
+      "source": "crossref",
+      "doi": "10.52783/jisem.v10i60s.13174",
+      "arxiv_id": null,
+      "crossref_metadata": {
+        "type": "journal-article",
+        "is_review_of": []
+      },
+      "found_in": [
+        "crossref"
+      ],
+      "relevance_score": 3,
+      "is_survey": false
+    },
+    {
+      "title": "Charting the Transformation of Enterprise Information Management: AI Explainability and Transparency in EIM Practice",
+      "authors": [
+        "Lufan Zhang",
+        "Paul Scifleet"
+      ],
+      "year": 2024,
+      "abstract": "",
+      "url": "https://doi.org/10.5220/0012951100003838",
+      "venue": "Proceedings of the 16th International Joint Conference on Knowledge Discovery, Knowledge Engineering and Knowledge Management",
+      "citation_count": 1,
+      "publication_date": "2024",
+      "source": "crossref",
+      "doi": "10.5220/0012951100003838",
+      "arxiv_id": null,
+      "crossref_metadata": {
+        "type": "proceedings-article",
+        "is_review_of": []
+      },
+      "found_in": [
+        "crossref"
+      ],
+      "relevance_score": 3,
+      "is_survey": false
+    },
+    {
+      "title": "Decolonizing African Curricula through AI-Enhanced Pedagogy: Reclaiming Indigenous Knowledge and Future Skills in Postcolonial Education Systems",
+      "authors": [
+        "Emmanuel Dumbuya"
+      ],
+      "year": null,
+      "abstract": "<jats:p>This paper explores the intersection between artificial intelligence (AI) and curriculum decolonization in sub-Saharan Africa, arguing for a transformative educational paradigm that integrates indigenous knowledge systems with AI-enhanced learning. As African nations grapple with postcolonial curriculum models rooted in Eurocentric frameworks, the emergence of AI offers an unprecedented opportunity to reimagine pedagogical tools that honor cultural identity while preparing learners for the demands of a digital future. Through a critical review of literature and analysis of current curriculum practices, this study proposes an Afrocentric-AI curriculum model grounded in contextual relevance, epistemic justice, and future-ready competencies. The implications for curriculum reform, teacher training, and educational policy are discussed, with practical recommendations for implementation.</jats:p>",
+      "url": "https://doi.org/10.2139/ssrn.5337798",
+      "venue": "",
+      "citation_count": 1,
+      "publication_date": null,
+      "source": "crossref",
+      "doi": "10.2139/ssrn.5337798",
+      "arxiv_id": null,
+      "crossref_metadata": {
+        "type": "posted-content",
+        "is_review_of": []
+      },
+      "found_in": [
+        "crossref"
+      ],
+      "relevance_score": 3,
+      "is_survey": false
+    },
+    {
+      "title": "Artificial Intelligence as a Factor in the Transformation of Human Resource Management Systems in Enterprises",
+      "authors": [
+        "Igor Nikolaevich Dyshlovoy",
+        "Nikita Nikolaevich Koryazhkin"
+      ],
+      "year": 2026,
+      "abstract": "The purpose of the study is to systematize the theoretical and methodological foundations of the transformation of human resource management systems in enterprises under the conditions of artificial intelligence development and to develop a model of this transformation. The article examines the evolution of human resource management concepts, the directions of artificial intelligence impact on personnel functions of enterprises, the principles and approaches to the integration of technologies into the personnel management system, and proposes a transformation model based on artificial intelligence. The scientific novelty of the study lies in the comprehensive theoretical and methodological conceptualization of artificial intelligence as a systemic factor in the transformation of human resource management in enterprises. As a result, the stages of evolution of human resource management concepts have been systematized, the key directions of artificial intelligence impact on personnel management functions have been identified, the principles and methodological approaches to the integration of technologies into personnel processes have been defined, and a transformation model has been developed covering all stages — from diagnostics to scaling.",
+      "url": "https://doi.org/10.24923/2222-243x.2026-60.26",
+      "venue": "KANT",
+      "citation_count": 0,
+      "publication_date": "2026-09-20",
+      "source": "open_alex",
+      "doi": "10.24923/2222-243x.2026-60.26",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W7218577041",
+          "doi": "https://doi.org/10.24923/2222-243x.2026-60.26",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": true,
+          "oa_status": "hybrid",
+          "authors": [
+            {
+              "raw_name": "Igor Nikolaevich Dyshlovoy",
+              "display_name": "Igor Nikolaevich Dyshlovoy",
+              "id": "https://openalex.org/A5061352300",
+              "orcid": null
+            },
+            {
+              "raw_name": "Nikita Nikolaevich Koryazhkin",
+              "display_name": "Nikita Nikolaevich Koryazhkin",
+              "id": "https://openalex.org/A5156375147",
+              "orcid": null
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://doi.org/10.24923/2222-243x.2026-60.26",
+              "pdf_url": "https://stavrolit.ru/upload/iblock/96c/1klxlaxkqej3sikc78hygz008w5w3h1v/KANT_3(60)_2026_182-187.pdf",
+              "is_oa": true,
+              "license": "cc-by",
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S4210199956"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 3,
+      "is_survey": false
+    },
+    {
+      "title": "Искусственный интеллект как фактор трансформации системы управления человеческими ресурсами предприятий",
+      "authors": [
+        "Дышловой И. Н.",
+        "Коряжкин Н. Н."
+      ],
+      "year": 2026,
+      "abstract": "The purpose of the study is to systematize the theoretical and methodological foundations of the transformation of human resource management systems in enterprises under the conditions of artificial intelligence development and to develop a model of this transformation. The article examines the evolution of human resource management concepts, the directions of artificial intelligence impact on personnel functions of enterprises, the principles and approaches to the integration of technologies into the personnel management system, and proposes a transformation model based on artificial intelligence. The scientific novelty of the study lies in the comprehensive theoretical and methodological conceptualization of artificial intelligence as a systemic factor in the transformation of human resource management in enterprises. As a result, the stages of evolution of human resource management concepts have been systematized, the key directions of artificial intelligence impact on personnel management functions have been identified, the principles and methodological approaches to the integration of technologies into personnel processes have been defined, and a transformation model has been developed covering all stages — from diagnostics to scaling.",
+      "url": "https://openalex.org/W7224683780",
+      "venue": "KANT",
+      "citation_count": 0,
+      "publication_date": "2026-01-01",
+      "source": "open_alex",
+      "doi": null,
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W7224683780",
+          "doi": null,
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": true,
+          "oa_status": "green",
+          "authors": [
+            {
+              "raw_name": "Дышловой И. Н.",
+              "display_name": "Дышловой И. Н.",
+              "id": "https://openalex.org/A5160130829",
+              "orcid": null
+            },
+            {
+              "raw_name": "Коряжкин Н. Н.",
+              "display_name": "Коряжкин Н. Н.",
+              "id": "https://openalex.org/A5160127655",
+              "orcid": null
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://cyberleninka.ru/article/n/iskusstvennyy-intellekt-kak-faktor-transformatsii-sistemy-upravleniya-chelovecheskimi-resursami-predpriyatiy",
+              "pdf_url": "https://cyberleninka.ru/article/n/iskusstvennyy-intellekt-kak-faktor-transformatsii-sistemy-upravleniya-chelovecheskimi-resursami-predpriyatiy/pdf",
+              "is_oa": true,
+              "license": "cc-by",
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S4210199956"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 3,
+      "is_survey": false
+    },
+    {
+      "title": "Emerging Challenges in Intelligent Management Information Systems: Proceedings of 28th European Conference on Artificial Intelligence ECAI 2025 - IMIS Workshop, Volume 1",
+      "authors": [
+        "Marcin Hernes",
+        "Ewa Walaszczyk",
+        "Artur Rot"
+      ],
+      "year": 2026,
+      "abstract": "",
+      "url": "https://doi.org/10.1007/978-3-032-13869-9",
+      "venue": "Lecture notes in networks and systems",
+      "citation_count": 0,
+      "publication_date": "2026-01-01",
+      "source": "open_alex",
+      "doi": "10.1007/978-3-032-13869-9",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W7117991454",
+          "doi": "https://doi.org/10.1007/978-3-032-13869-9",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": false,
+          "oa_status": "closed",
+          "authors": [
+            {
+              "raw_name": "Marcin Hernes",
+              "display_name": "Marcin Hernes",
+              "id": "https://openalex.org/A5049086555",
+              "orcid": "https://orcid.org/0000-0002-3832-8154"
+            },
+            {
+              "raw_name": "Ewa Walaszczyk",
+              "display_name": "Ewa Walaszczyk",
+              "id": "https://openalex.org/A5016593268",
+              "orcid": "https://orcid.org/0000-0002-9119-2727"
+            },
+            {
+              "raw_name": "Artur Rot",
+              "display_name": "Artur Rot",
+              "id": "https://openalex.org/A5059029128",
+              "orcid": "https://orcid.org/0000-0002-7281-8253"
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://doi.org/10.1007/978-3-032-13869-9",
+              "pdf_url": null,
+              "is_oa": false,
+              "license": null,
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S4210169156"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 3,
+      "is_survey": false
+    },
+    {
+      "title": "Futurology",
+      "authors": [
+        "Matt Lucas"
+      ],
+      "year": 2023,
+      "abstract": "Matt Lucas, Senior Product Manager at IBM, and Isabel Fischer, Associate Professor of Information Systems at Warwick Business School, consider the skills required to thrive in an AI-enabled world.",
+      "url": "https://doi.org/10.1093/itnow/bwad121",
+      "venue": "ITNOW",
+      "citation_count": 0,
+      "publication_date": "2023-11-23",
+      "source": "open_alex",
+      "doi": "10.1093/itnow/bwad121",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W4388936374",
+          "doi": "https://doi.org/10.1093/itnow/bwad121",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": false,
+          "oa_status": "closed",
+          "authors": [
+            {
+              "raw_name": "Matt Lucas",
+              "display_name": "Matt Lucas",
+              "id": "https://openalex.org/A5075219624",
+              "orcid": "https://orcid.org/0009-0009-3262-2123"
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://doi.org/10.1093/itnow/bwad121",
+              "pdf_url": null,
+              "is_oa": false,
+              "license": null,
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S136315749"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 3,
+      "is_survey": false
+    },
+    {
+      "title": "Learning AI System Skills to lead Organisation Systems",
+      "authors": [
+        "Karlapudi Thriveni Kumari"
+      ],
+      "year": 2026,
+      "abstract": "Purpose: The present study aims to identify and clarify the key skills related to Artificial Intelligence (AI) systems that organisations must learn to effectively implement AI technology for both current needs and future development. Design/Methodology/Approach: This study reviews literature on learning AI skills and on studies illustrating AI systems. It is organised into two main themes: the application of AI system skills across different sectors, and the impact of AI systems on the future of organisations. Findings: This paper is focused on the new skills and technology of AI systems that are adopted by different organisations to advance the next step in technology. Also, the study focused on the future of these AI systems and the impact of implementing these skills in their organisations. Originality: This paper is a view on AI systems’ skills to be learned for the development of organisations in future technology.",
+      "url": "https://doi.org/10.55578/hrdm.2604.006",
+      "venue": "Advances in Human Resource Development and Management",
+      "citation_count": 0,
+      "publication_date": "2026-04-22",
+      "source": "open_alex",
+      "doi": "10.55578/hrdm.2604.006",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W7155189073",
+          "doi": "https://doi.org/10.55578/hrdm.2604.006",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": true,
+          "oa_status": "bronze",
+          "authors": [
+            {
+              "raw_name": "Karlapudi Thriveni Kumari",
+              "display_name": "Karlapudi Thriveni Kumari",
+              "id": "https://openalex.org/A5037750245",
+              "orcid": "https://orcid.org/0000-0002-7290-0230"
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://doi.org/10.55578/hrdm.2604.006",
+              "pdf_url": "http://www.nexuspress.org/journal/AHRDM/article/2453/view/1",
+              "is_oa": true,
+              "license": null,
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S5407050943"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 3,
+      "is_survey": false
+    },
+    {
+      "title": "Foundations of GenIR",
+      "authors": [
+        "Qingyao Ai",
+        "Jingtao Zhan",
+        "Yiqun Liu"
+      ],
+      "year": 2025,
+      "abstract": "The chapter discusses the foundational impact of modern generative AI models on information access (IA) systems. In contrast to traditional AI, the large-scale training and superior data modeling of generative AI models enable them to produce high-quality, human-like responses, which brings brand new opportunities for the development of IA paradigms. In this chapter, we identify and introduce two of them in details, i.e., information generation and information synthesis. Information generation allows AI to create tailored content addressing user needs directly, enhancing user experience with immediate, relevant outputs. Information synthesis leverages the ability of generative AI to integrate and reorganize existing information, providing grounded responses and mitigating issues like model hallucination, which is particularly valuable in scenarios requiring precision and external knowledge. This chapter delves into the foundational aspects of generative models, including architecture, scaling, and training, and discusses their applications in multi-modal scenarios. Additionally, it examines the retrieval-augmented generation paradigm and other methods for corpus modeling and understanding, demonstrating how generative AI can enhance information access systems. It also summarizes potential challenges and fruitful directions for future studies.",
+      "url": "http://arxiv.org/abs/2501.02842v1",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2025-01-06",
+      "source": "arxiv",
+      "doi": null,
+      "arxiv_id": "2501.02842",
+      "found_in": [
+        "arxiv"
+      ],
+      "relevance_score": 3,
+      "is_survey": false
+    },
+    {
+      "title": "What Should AI-Based Knowledge Systems Actually Capture? Rethinking Michael Polanyi's and Ikujiro Nonaka's & Hirotaka Takeuchi's concept of Tacit Knowledge as a Prerequisite for System Design and Usage",
+      "authors": [
+        "Malte Rolf Teichmann",
+        "Norbert Gronau",
+        "Virginie Lettkemann"
+      ],
+      "year": 2026,
+      "abstract": "AI-based knowledge systems and large language models are increasingly expected to elicit, preserve, and transfer the Tacit Knowledge (TK) of experienced employees, for instance to counter knowledge loss in complex socio-technical production environments. Some authors even attribute Tacit Knowledge to AI systems themselves. However, such claims rest on an unresolved conceptual question. What exactly constitutes the concept of TK, and which parts of it can be externalized by AI at all? Research on AI and TK management frequently builds on the SECI model by Nonaka & Takeuchi, which assumes that TK can be converted into explicit knowledge. This assumption contrasts with Polanyis original understanding of TK as a process that resists complete formalization. This paper employs a critical comparison of both explanation approaches as a prerequisite for building and using AI-bKS. On this basis, unresolved theoretical gaps in explaining the concept of TK are derived, and a research agenda for the future design and usage of AI-bKS is outlined.",
+      "url": "http://arxiv.org/abs/2612.01839v1",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2026-12-01",
+      "source": "arxiv",
+      "doi": null,
+      "arxiv_id": "2612.01839",
+      "found_in": [
+        "arxiv"
+      ],
+      "relevance_score": 3,
+      "is_survey": false
+    },
+    {
+      "title": "Improving GenIR Systems Based on User Feedback",
+      "authors": [
+        "Qingyao Ai",
+        "Zhicheng Dou",
+        "Min Zhang"
+      ],
+      "year": 2025,
+      "abstract": "In this chapter, we discuss how to improve the GenIR systems based on user feedback. Before describing the approaches, it is necessary to be aware that the concept of \"user\" has been extended in the interactions with the GenIR systems. Different types of feedback information and strategies are also provided. Then the alignment techniques are highlighted in terms of objectives and methods. Following this, various ways of learning from user feedback in GenIR are presented, including continual learning, learning and ranking in the conversational context, and prompt learning. Through this comprehensive exploration, it becomes evident that innovative techniques are being proposed beyond traditional methods of utilizing user feedback, and contribute significantly to the evolution of GenIR in the new era. We also summarize some challenging topics and future directions that require further investigation.",
+      "url": "http://arxiv.org/abs/2501.02838v1",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2025-01-06",
+      "source": "arxiv",
+      "doi": null,
+      "arxiv_id": "2501.02838",
+      "found_in": [
+        "arxiv"
+      ],
+      "relevance_score": 3,
+      "is_survey": false
+    },
+    {
+      "title": "Destroy Your Own Career with AI: Disruptive Pedagogy and Professional Identity Transformation in Management Education",
+      "authors": [
+        "Russell Purvis",
+        "Dirk Roskam"
+      ],
+      "year": null,
+      "abstract": "",
+      "url": "https://doi.org/10.2139/ssrn.5723729",
+      "venue": "",
+      "citation_count": 0,
+      "publication_date": null,
+      "source": "crossref",
+      "doi": "10.2139/ssrn.5723729",
+      "arxiv_id": null,
+      "crossref_metadata": {
+        "type": "posted-content",
+        "is_review_of": []
+      },
+      "found_in": [
+        "crossref"
+      ],
+      "relevance_score": 3,
+      "is_survey": false
+    },
+    {
+      "title": "Digital Transformation of Finance: AI-Powered Real-Time Financial Management in SAP S/4HANA Cloud",
+      "authors": [
+        "Surendra Annanki"
+      ],
+      "year": 2025,
+      "abstract": "<jats:p>This scholarly article examines the transformative impact of SAP S/4HANA Finance &amp; Controlling Cloud on corporate financial management. The article explores how this technology platform is revolutionizing traditional finance functions through artificial intelligence, real-time processing, integrated data models, and cloud-based deployment. Key innovations discussed include the Universal Journal architecture for cross-functional data integration, intelligent automation of routine financial processes, event-driven financial reporting for continuous accounting, and advanced analytics for improved decision-making. The article further examines how cloud-first strategies enhance user experience through personalized interfaces and collaborative capabilities while enabling more agile innovation cycles. Finally, the article addresses emerging trends in sustainability integration and revenue management, highlighting how financial systems are evolving to support ESG reporting, carbon accounting, and complex revenue recognition requirements in compliance with global standards.</jats:p>",
+      "url": "https://doi.org/10.52783/jisem.v10i60s.13070",
+      "venue": "Journal of Information Systems Engineering and Management",
+      "citation_count": 0,
+      "publication_date": "2025-09-30",
+      "source": "crossref",
+      "doi": "10.52783/jisem.v10i60s.13070",
+      "arxiv_id": null,
+      "crossref_metadata": {
+        "type": "journal-article",
+        "is_review_of": []
+      },
+      "found_in": [
+        "crossref"
+      ],
+      "relevance_score": 3,
+      "is_survey": false
+    },
+    {
+      "title": "AI Driven Digital Transformation and Intelligent Information Systems: Assessing their Impact on Business Performance",
+      "authors": [],
+      "year": 2026,
+      "abstract": "",
+      "url": "https://doi.org/10.66669/cineforum.v66is4.1540",
+      "venue": "",
+      "citation_count": 0,
+      "publication_date": "2026",
+      "source": "crossref",
+      "doi": "10.66669/cineforum.v66is4.1540",
+      "arxiv_id": null,
+      "crossref_metadata": {
+        "type": "edited-book",
+        "is_review_of": []
+      },
+      "found_in": [
+        "crossref"
+      ],
+      "relevance_score": 3,
+      "is_survey": false
+    },
+    {
+      "title": "Navigating the Future: Essential Skills for Fashion Graduates in the Era of AI",
+      "authors": [
+        "Amy Dorie"
+      ],
+      "year": 2026,
+      "abstract": "",
+      "url": "https://doi.org/10.31274/itaa.21900",
+      "venue": "Gateway to a Brighter Future",
+      "citation_count": 0,
+      "publication_date": "2026-01-01",
+      "source": "crossref",
+      "doi": "10.31274/itaa.21900",
+      "arxiv_id": null,
+      "crossref_metadata": {
+        "type": "proceedings-article",
+        "is_review_of": []
+      },
+      "found_in": [
+        "crossref"
+      ],
+      "relevance_score": 3,
+      "is_survey": false
+    },
+    {
+      "title": "Do medical graduates have the required information literacy skills to meet GMC graduate requirements?",
+      "authors": [
+        "Bethia Evans"
+      ],
+      "year": null,
+      "abstract": "",
+      "url": "https://doi.org/10.26226/m.64494d2d0abdb100122ce4fe",
+      "venue": "",
+      "citation_count": 0,
+      "publication_date": null,
+      "source": "crossref",
+      "doi": "10.26226/m.64494d2d0abdb100122ce4fe",
+      "arxiv_id": null,
+      "crossref_metadata": {
+        "type": "posted-content",
+        "is_review_of": []
+      },
+      "found_in": [
+        "crossref"
+      ],
+      "relevance_score": 3,
+      "is_survey": false
+    },
+    {
+      "title": "Aligning Socio-Technical Systems: Rethinking AI Adoption and Digital Transformation in SMEs",
+      "authors": [
+        "Albert Amanollahnejad",
+        "Samuel Fosso-Wamba",
+        "Muhammad Salman Shabbir",
+        "Ashkan Pakseresht"
+      ],
+      "year": 2026,
+      "abstract": "",
+      "url": "https://doi.org/10.1080/10580530.2025.2612175",
+      "venue": "Information Systems Management",
+      "citation_count": 38,
+      "publication_date": "2026-04-03",
+      "source": "crossref",
+      "doi": "10.1080/10580530.2025.2612175",
+      "arxiv_id": null,
+      "crossref_metadata": {
+        "type": "journal-article",
+        "is_review_of": []
+      },
+      "found_in": [
+        "crossref"
+      ],
+      "relevance_score": 2,
+      "is_survey": false
+    },
+    {
+      "title": "Future of Information Professions: Adapting to the AGI Era",
+      "authors": [
+        "Yanyi Wu"
+      ],
+      "year": 2024,
+      "abstract": "This paper explores the impact of artificial general intelligence (AGI) on the information professions, and analyzes the current challenges, necessary adaptations and future implications. Through literature review, case studies and analysis of emerging trends, this paper explores how AGI redefines core competencies, roles and educational requirements in this field. It highlights that information professionals need to develop new skill sets, including AGI literacy, ethical reasoning and human-AGI collaboration abilities. What’s more, this paper also emphasizes the importance of updating education curricula and continuous professional development to meet the needs of an AGI-driven information environment. The paper concludes by presenting potential future scenarios and their implications for the information profession, underscoring the need to balance technological advancement with ethical considerations and human-centric values.",
+      "url": "https://doi.org/10.3103/s0147688224700199",
+      "venue": "Scientific and Technical Information Processing",
+      "citation_count": 11,
+      "publication_date": "2024-09-01",
+      "source": "open_alex",
+      "doi": "10.3103/s0147688224700199",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W4404165095",
+          "doi": "https://doi.org/10.3103/s0147688224700199",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": false,
+          "oa_status": "closed",
+          "authors": [
+            {
+              "raw_name": "Yanyi Wu",
+              "display_name": "Yanyi Wu",
+              "id": "https://openalex.org/A5066440897",
+              "orcid": "https://orcid.org/0009-0002-2948-0493"
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://doi.org/10.3103/s0147688224700199",
+              "pdf_url": null,
+              "is_oa": false,
+              "license": null,
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S189109583"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 2,
+      "is_survey": false
+    },
+    {
+      "title": "AI-Driven Digital Transformation in Banking: A New Perspective on Operational Efficiency and Risk Management",
+      "authors": [],
+      "year": 2024,
+      "abstract": "",
+      "url": "https://doi.org/10.23977/infse.2024.050111",
+      "venue": "Information Systems and Economics",
+      "citation_count": 5,
+      "publication_date": "2024",
+      "source": "crossref",
+      "doi": "10.23977/infse.2024.050111",
+      "arxiv_id": null,
+      "crossref_metadata": {
+        "type": "journal-article",
+        "is_review_of": []
+      },
+      "found_in": [
+        "crossref"
+      ],
+      "relevance_score": 2,
+      "is_survey": false
+    },
+    {
+      "title": "A Formação Superior Em Ciência Da Informação Face Aos Desafios Da Inteligência Artificial",
+      "authors": [
+        "Fernanda Ribeiro"
+      ],
+      "year": 2024,
+      "abstract": "The rapid technological evolution that has characterized recent times and particularly the accelerated development of Artificial Intelligence (AI) that we have witnessed recently, marked by the emergence of new versions of ChatGPT, increasingly sophisticated and efficient, necessarily imply that we make a reflection on the future of Information Science and the academic training that universities are providing in this subject area. The future, which is already present, demands from us a critical, intervening and socially responsible attitude to respond to the challenges that arise in the different contexts where the information professionals we are training work.",
+      "url": "https://doi.org/10.21747/21836671/pag2024a4",
+      "venue": "Páginas a&b Arquivos & Bibliotecas",
+      "citation_count": 4,
+      "publication_date": "2024-01-01",
+      "source": "open_alex",
+      "doi": "10.21747/21836671/pag2024a4",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W4393386228",
+          "doi": "https://doi.org/10.21747/21836671/pag2024a4",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": true,
+          "oa_status": "diamond",
+          "authors": [
+            {
+              "raw_name": "Fernanda Ribeiro",
+              "display_name": "Fernanda Ribeiro",
+              "id": "https://openalex.org/A5021365935",
+              "orcid": "https://orcid.org/0000-0002-5641-9199"
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://doi.org/10.21747/21836671/pag2024a4",
+              "pdf_url": "https://ojs.letras.up.pt/index.php/paginasaeb/article/download/14006/12513/50463",
+              "is_oa": true,
+              "license": "cc-by-nc",
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S2737816071"
+            },
+            {
+              "landing_page_url": "https://ojs.letras.up.pt/index.php/paginasaeb/article/view/14006",
+              "pdf_url": null,
+              "is_oa": true,
+              "license": "cc-by-nc",
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S2737816071"
+            },
+            {
+              "landing_page_url": "https://ojs.letras.up.pt/index.php/paginasaeb/article/view/14006",
+              "pdf_url": "https://ojs.letras.up.pt/index.php/paginasaeb/article/download/14006/12513",
+              "is_oa": true,
+              "license": "other-oa",
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S4306402433"
+            },
+            {
+              "landing_page_url": "https://hdl.handle.net/10216/158391",
+              "pdf_url": null,
+              "is_oa": true,
+              "license": "other-oa",
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S4306402433"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 2,
+      "is_survey": false
+    },
+    {
+      "title": "Enterprise AI Transformation Case Studies on Successful Implementation and ROI",
+      "authors": [
+        "M.D. Dheerajkumar"
+      ],
+      "year": 2025,
+      "abstract": "<jats:p>Enterprise artificial intelligence (AI) transformation has gained significant traction, with organizations leveraging AI-driven solutions to enhance operational efficiency, decision-making, and overall business value. This paper explores case studies of successful AI implementations across various industries, highlighting key factors that contribute to success, including strategic planning, technology adoption, and change management. The study also assesses the return on investment (ROI) realized by enterprises post-AI deployment, examining cost savings, revenue growth, and productivity improvements. By analyzing real-world examples, this paper provides valuable insights into best practices and lessons learned for enterprises looking to embark on AI transformation initiatives.</jats:p>",
+      "url": "https://doi.org/10.52783/jisem.v10i29s.4539",
+      "venue": "Journal of Information Systems Engineering and Management",
+      "citation_count": 2,
+      "publication_date": "2025-03-27",
+      "source": "crossref",
+      "doi": "10.52783/jisem.v10i29s.4539",
+      "arxiv_id": null,
+      "crossref_metadata": {
+        "type": "journal-article",
+        "is_review_of": []
+      },
+      "found_in": [
+        "crossref"
+      ],
+      "relevance_score": 2,
+      "is_survey": false
+    },
+    {
+      "title": "Agentic Memory Management Is the Next Frontier of Information Retrieval",
+      "authors": [
+        "Qingyao Ai"
+      ],
+      "year": 2026,
+      "abstract": "Information retrieval has long been focusing on connecting people with information they need to complete their tasks. Recently, the meaning of this has changed dramatically as more and more AI agents now consume, retain, and act on information on a user's behalf. Consequently, information management now also takes place \\emph{inside} the agent in the form of memory management. In this perspective paper, we argue that \\emph{agentic memory management} (AMM), which studies the structure, analysis, organization, storage, searching, retrieval, and \\emph{use} of information in an intelligent agent's memory, is a natural extension of IR research and an area in which the IR community can make distinctive contributions. Specifically, we first present a system-level framework for AMM and introduce a computational taxonomy of memory objects as \\emph{constants}, \\emph{functions}, and \\emph{operators}, each with distinct retrieval semantics. Then, we compare AMM with established IR research and identify their difference and connections. Last but not least, we outline a research agenda covering benchmarks, candidate principles of memory utility, optimization procedures that mix parametric and non-parametric updates, and more. We hope this paper could attract more people, both inside and outside the IR communities, to think more about AMM problems and research from IR perspectives.",
+      "url": "http://arxiv.org/abs/2610.32464v1",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2026-10-23",
+      "source": "arxiv",
+      "doi": null,
+      "arxiv_id": "2610.32464",
+      "found_in": [
+        "arxiv"
+      ],
+      "relevance_score": 2,
+      "is_survey": false
+    },
+    {
+      "title": "AI-Driven Mobility Management for High-Speed Railway Communications: Compressed Measurements and Proactive Handover",
+      "authors": [
+        "Wen Li",
+        "Wei Chen",
+        "Shiyue Wang",
+        "Yuanyuan Zhang",
+        "Michail Matthaiou",
+        "Bo Ai"
+      ],
+      "year": 2024,
+      "abstract": "High-speed railway (HSR) communications are pivotal for ensuring rail safety, operations, maintenance, and delivering passenger information services. The high speed of trains creates rapidly time-varying wireless channels, increases the signaling overhead, and reduces the system throughput, making it difficult to meet the growing and stringent needs of HSR applications. In this article, we explore artificial intelligence (AI)-based beam-level and cell-level mobility management suitable for HSR communications. Particularly, we propose a compressed spatial multi-beam measurements scheme via compressive sensing for beam-level mobility management in HSR communications. In comparison to traditional down-sampling spatial beam measurements, this method leads to improved spatial-temporal beam prediction accuracy with the same measurement overhead. Moreover, we propose a novel AI-based proactive handover scheme to predict handover events and reduce radio link failure (RLF) rates in HSR communications. Compared with the traditional event A3-based handover mechanism, the proposed approach significantly reduces the RLF rates which saves 50% beam measurement overhead.",
+      "url": "http://arxiv.org/abs/2407.04336v3",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2024-07-05",
+      "source": "arxiv",
+      "doi": null,
+      "arxiv_id": "2407.04336",
+      "found_in": [
+        "arxiv"
+      ],
+      "relevance_score": 2,
+      "is_survey": false
+    },
+    {
+      "title": "IoT-Driven Smart Management in Broiler Farming: Simulation of Remote Sensing and Control Systems",
+      "authors": [
+        "Sandra Coello Suarez",
+        "V. Sanchez Padilla",
+        "Ronald Ponguillo-Intriago",
+        "Albert Espinal"
+      ],
+      "year": 2025,
+      "abstract": "Parameter monitoring and control systems are crucial in the industry as they enable automation processes that improve productivity and resource optimization. These improvements also help to manage environmental factors and the complex interactions between multiple inputs and outputs required for production management. This paper proposes an automation system for broiler management based on a simulation scenario that involves sensor networks and embedded systems. The aim is to create a transmission network for monitoring and controlling broiler temperature and feeding using the Internet of Things (IoT), complemented by a dashboard and a cloud-based service database to track improvements in broiler management. We look forward this work will serve as a guide for stakeholders and entrepreneurs in the animal production industry, fostering sustainable development through simple and cost-effective automation solutions. The goal is for them to scale and integrate these recommendations into their existing operations, leading to more efficient decision-making at the management level.",
+      "url": "http://arxiv.org/abs/2510.23356v1",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2025-10-27",
+      "source": "arxiv",
+      "doi": "10.1109/TEMSCONLATAM65810.2025.11238529",
+      "arxiv_id": "2510.23356",
+      "found_in": [
+        "arxiv"
+      ],
+      "relevance_score": 2,
+      "is_survey": false
+    },
+    {
+      "title": "Legal Zero-Days: A Novel Risk Vector for Advanced AI Systems",
+      "authors": [
+        "Greg Sadler",
+        "Nathan Sherburn"
+      ],
+      "year": 2025,
+      "abstract": "We introduce the concept of \"Legal Zero-Days\" as a novel risk vector for advanced AI systems. Legal Zero-Days are previously undiscovered vulnerabilities in legal frameworks that, when exploited, can cause immediate and significant societal disruption without requiring litigation or other processes before impact. We present a risk model for identifying and evaluating these vulnerabilities, demonstrating their potential to bypass safeguards or impede government responses to AI incidents. Using the 2017 Australian dual citizenship crisis as a case study, we illustrate how seemingly minor legal oversights can lead to large-scale governance disruption. We develop a methodology for creating \"legal puzzles\" as evaluation instruments for assessing AI systems' capabilities to discover such vulnerabilities. Our findings suggest that while current AI models may not reliably find impactful Legal Zero-Days, future systems may develop this capability, presenting both risks and opportunities for improving legal robustness. This work contributes to the broader effort to identify and mitigate previously unrecognized risks from frontier AI systems.",
+      "url": "http://arxiv.org/abs/2508.10050v1",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2025-08-12",
+      "source": "arxiv",
+      "doi": "10.1007/s43681-026-01189-x",
+      "arxiv_id": "2508.10050",
+      "found_in": [
+        "arxiv"
+      ],
+      "relevance_score": 2,
+      "is_survey": false
+    },
+    {
+      "title": "The Three Axes of Success: A Three-Dimensional Framework for Career Decision-Making",
+      "authors": [
+        "Meng-Chi Chen"
+      ],
+      "year": 2026,
+      "abstract": "Career decision-making is a socio-technical problem: individuals exercise bounded agency while navigating labor market institutions, organizational incentive structures, and information asymmetries that shape feasible trajectories. Existing frameworks optimize along single dimensions - financial returns, work-life balance, or mission alignment - without explicit models for inter-dimensional tradeoffs or temporal dynamics. We propose The Three Axes of Success, a normative decision framework decomposing career trajectories into Wealth (career capital accumulation and economic optionality), Autonomy (control over task selection, temporal allocation, and strategic direction), and Meaning (counterfactual social impact scaled by problem importance and personal replaceability). We formalize coupling dynamics between axes: the adjacent possible mechanism by which skill frontiers enable mission discovery, creating nonlinear Wealth -> Meaning transitions; autonomy prerequisites where insufficient career capital triggers control traps; and dual-career household constraints that yield Pareto-suboptimal Nash equilibria under independent optimization. We operationalize each axis through measurable proxies, analyze prototypical career archetypes - industrial R&D, academia, entrepreneurship - as points in (W, A, M)-space, and derive sequential versus simultaneous optimization strategies under uncertainty. The framework converts implicit career anxiety into explicit multi-objective optimization problems with satisficing thresholds, structuring the human-system interaction between individual deliberation and institutional constraints. This provides the first unified decision-theoretic treatment of career success, integrating insights from human capital theory, self-determination theory, and effective altruism into a coherent architecture for rational career design.",
+      "url": "http://arxiv.org/abs/2601.17023v1",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2026-01-16",
+      "source": "arxiv",
+      "doi": null,
+      "arxiv_id": "2601.17023",
+      "found_in": [
+        "arxiv"
+      ],
+      "relevance_score": 2,
+      "is_survey": false
+    },
+    {
+      "title": "Agent Skills for Large Language Models: Architecture, Acquisition, Security, and the Path Forward",
+      "authors": [
+        "Renjun Xu",
+        "Yang Yan"
+      ],
+      "year": 2026,
+      "abstract": "The transition from monolithic language models to modular, skill-equipped agents marks a defining shift in how large language models (LLMs) are deployed in practice. Rather than encoding all procedural knowledge within model weights, agent skills -- composable packages of instructions, code, and resources that agents load on demand -- enable dynamic capability extension without retraining. It is formalized in a paradigm of progressive disclosure, portable skill definitions, and integration with the Model Context Protocol (MCP). This survey provides a comprehensive treatment of the agent skills landscape, as it has rapidly evolved during the last few months. We organize the field along four axes: (i) architectural foundations, examining the SKILL$.$md specification, progressive context loading, and the complementary roles of skills and MCP; (ii) skill acquisition, covering reinforcement learning with skill libraries, autonomous skill discovery (SEAgent), and compositional skill synthesis; (iii) deployment at scale, including the computer-use agent (CUA) stack, GUI grounding advances, and benchmark progress on OSWorld and SWE-bench; and (iv) security, where recent empirical analyses reveal that 26.1% of community-contributed skills contain vulnerabilities, motivating our proposed Skill Trust and Lifecycle Governance Framework -- a four-tier, gate-based permission model that maps skill provenance to graduated deployment capabilities. We identify seven open challenges -- from cross-platform skill portability to capability-based permission models -- and propose a research agenda for realizing trustworthy, self-improving skill ecosystems. Unlike prior surveys that broadly cover LLM agents or tool use, this work focuses specifically on the emerging skill abstraction layer and its implications for the next generation of agentic systems. Project repo: https://github.com/scienceaix/agentskills",
+      "url": "http://arxiv.org/abs/2602.12430v4",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2026-02-12",
+      "source": "arxiv",
+      "doi": null,
+      "arxiv_id": "2602.12430",
+      "found_in": [
+        "arxiv"
+      ],
+      "relevance_score": 2,
+      "is_survey": false
+    },
+    {
+      "title": "Designing AI Systems that Augment Human Performed vs. Demonstrated Critical Thinking",
+      "authors": [
+        "Katelyn Xiaoying Mei",
+        "Nic Weber"
+      ],
+      "year": 2025,
+      "abstract": "The recent rapid advancement of LLM-based AI systems has accelerated our search and production of information. While the advantages brought by these systems seemingly improve the performance or efficiency of human activities, they do not necessarily enhance human capabilities. Recent research has started to examine the impact of generative AI on individuals' cognitive abilities, especially critical thinking. Based on definitions of critical thinking across psychology and education, this position paper proposes the distinction between demonstrated and performed critical thinking in the era of generative AI and discusses the implication of this distinction in research and development of AI systems that aim to augment human critical thinking.",
+      "url": "http://arxiv.org/abs/2504.14689v1",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2025-04-20",
+      "source": "arxiv",
+      "doi": null,
+      "arxiv_id": "2504.14689",
+      "found_in": [
+        "arxiv"
+      ],
+      "relevance_score": 2,
+      "is_survey": false
+    },
+    {
+      "title": "BERT4beam: Large AI Model Enabled Generalized Beamforming Optimization",
+      "authors": [
+        "Yuhang Li",
+        "Yang Lu",
+        "Wei Chen",
+        "Bo Ai",
+        "Zhiguo Ding"
+      ],
+      "year": 2025,
+      "abstract": "Artificial intelligence (AI) is anticipated to emerge as a pivotal enabler for the forthcoming sixth-generation (6G) wireless communication systems. However, current research efforts regarding large AI models for wireless communications primarily focus on fine-tuning pre-trained large language models (LLMs) for specific tasks. This paper investigates the large-scale AI model designed for beamforming optimization to adapt and generalize to diverse tasks defined by system utilities and scales. We propose a novel framework based on bidirectional encoder representations from transformers (BERT), termed BERT4beam. We aim to formulate the beamforming optimization problem as a token-level sequence learning task, perform tokenization of the channel state information, construct the BERT model, and conduct task-specific pre-training and fine-tuning strategies. Based on the framework, we propose two BERT-based approaches for single-task and multi-task beamforming optimization, respectively. Both approaches are generalizable for varying user scales. Moreover, the former can adapt to varying system utilities and antenna configurations by re-configuring the input and output module of the BERT model, while the latter, termed UBERT, can directly generalize to diverse tasks, due to a finer-grained tokenization strategy. Extensive simulation results demonstrate that the two proposed approaches can achieve near-optimal performance and outperform existing AI models across various beamforming optimization tasks, showcasing strong adaptability and generalizability.",
+      "url": "http://arxiv.org/abs/2509.11056v2",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2025-09-14",
+      "source": "arxiv",
+      "doi": null,
+      "arxiv_id": "2509.11056",
+      "found_in": [
+        "arxiv"
+      ],
+      "relevance_score": 2,
+      "is_survey": false
+    },
+    {
+      "title": "AI-Driven Finance: Career Evolution in the Autonomous Era",
+      "authors": [
+        "Vidya Sagar Gatta"
+      ],
+      "year": 2025,
+      "abstract": "<jats:p>This article presents a comprehensive literature review and strategic analysis of the rapidly evolving intersection between financial services and agentic AI technologies. Drawing on recent industry research and published studies, it synthesizes current trends and emerging opportunities for professionals navigating this transformative landscape. The analysis examines the distinct evolutionary phases of financial automation, from basic process automation to today's autonomous financial agents capable of complex decision-making with minimal human oversight. Through systematic review of workforce studies and industry reports published between 2022-2025, the article identifies critical niche technical competencies that create significant competitive advantages, including agent-based modeling, regulatory ontology engineering, and explainable AI for compliance. It further delineates emerging professional roles such as AI Compliance Architect, Automation Ethics Officer, and Financial Agent Behavior Analyst that blend technical expertise with domain knowledge. The article synthesizes research findings on performance improvements, risk reduction, and compensation premiums associated with these specialized skills and roles. Rather than presenting original empirical findings, this article's contribution lies in synthesizing disparate research streams to provide actionable strategic guidance for professionals seeking to position themselves advantageously in an AI-transformed financial services landscape. The analysis concludes with practical pathways for professional development, including interdisciplinary portfolio building, targeted certification programs, and open-source contribution strategies.</jats:p>",
+      "url": "https://doi.org/10.52783/jisem.v10i59s.12828",
+      "venue": "Journal of Information Systems Engineering and Management",
+      "citation_count": 0,
+      "publication_date": "2025-09-08",
+      "source": "crossref",
+      "doi": "10.52783/jisem.v10i59s.12828",
+      "arxiv_id": null,
+      "crossref_metadata": {
+        "type": "journal-article",
+        "is_review_of": []
+      },
+      "found_in": [
+        "crossref"
+      ],
+      "relevance_score": 2,
+      "is_survey": false
+    },
+    {
+      "title": "AI Skills for College Graduates: Exploring How Instructors and Employers Prioritize AI Skills Differently",
+      "authors": [
+        "Michael Fried"
+      ],
+      "year": 2026,
+      "abstract": "",
+      "url": "https://doi.org/10.18665/sr.326089",
+      "venue": "",
+      "citation_count": 0,
+      "publication_date": "2026-08-18",
+      "source": "crossref",
+      "doi": "10.18665/sr.326089",
+      "arxiv_id": null,
+      "crossref_metadata": {
+        "type": "report",
+        "is_review_of": []
+      },
+      "found_in": [
+        "crossref"
+      ],
+      "relevance_score": 2,
+      "is_survey": false
+    },
+    {
+      "title": "The changing nature of teaching future IS professionals in the era of generative AI",
+      "authors": [
+        "Miranda Kajtazi",
+        "Nicklas Holmberg",
+        "Saonee Sarker"
+      ],
+      "year": 2023,
+      "abstract": "",
+      "url": "https://doi.org/10.1080/15228053.2023.2267330",
+      "venue": "Journal of Information Technology Case and Application Research",
+      "citation_count": 23,
+      "publication_date": "2023-10-02",
+      "source": "open_alex",
+      "doi": "10.1080/15228053.2023.2267330",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W4388021359",
+          "doi": "https://doi.org/10.1080/15228053.2023.2267330",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": true,
+          "oa_status": "bronze",
+          "authors": [
+            {
+              "raw_name": "Miranda Kajtazi",
+              "display_name": "Miranda Kajtazi",
+              "id": "https://openalex.org/A5007692329",
+              "orcid": "https://orcid.org/0000-0003-2445-654X"
+            },
+            {
+              "raw_name": "Nicklas Holmberg",
+              "display_name": "Nicklas Holmberg",
+              "id": "https://openalex.org/A5048205499",
+              "orcid": null
+            },
+            {
+              "raw_name": "Saonee Sarker",
+              "display_name": "Saonee Sarker",
+              "id": "https://openalex.org/A5030160251",
+              "orcid": "https://orcid.org/0000-0002-8462-9716"
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://doi.org/10.1080/15228053.2023.2267330",
+              "pdf_url": "https://www.tandfonline.com/doi/pdf/10.1080/15228053.2023.2267330?download=true",
+              "is_oa": true,
+              "license": null,
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S2764688611"
+            },
+            {
+              "landing_page_url": "https://lup.lub.lu.se/record/fc26c295-a6c8-4ab8-a4d6-3f724eda4e21",
+              "pdf_url": null,
+              "is_oa": false,
+              "license": null,
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S4306400536"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 1,
+      "is_survey": false
+    },
+    {
+      "title": "What Gets You Hired Now Will Not Get You Hired Then",
+      "authors": [
+        "Kirk Bresniker",
+        "Paolo Faraboschi",
+        "Eitan Frachtenberg",
+        "Dejan Milojicic",
+        "Phil Laplante",
+        "Nita Patel",
+        "Roberto Saracco"
+      ],
+      "year": 2024,
+      "abstract": "Since its inception, humanity has depended on the skills of individuals and groups. Over millennia, humanity and skills evolved, differentiating those who would prosper from those who did not. From gatherers to hunters, from agriculture to industry, and from IT to AI, the complexity and rate of change have increased exponentially, driven by language, curiosity, and communication. IT skills and a variety of IT professions have dominated the past 25 years. At this juncture, advances in AI have altered the technology landscape, causing tectonic shifts in many professions. How will IT professions evolve, and how should IT professionals adapt? We contend that, first, required skill sets will rapidly change, increasing the importance of continuing education. Second, with the increased adoption of AI, the importance of data will also increase, demanding an ever-growing need for data science skills. Finally, many IT activities will be automated, requiring IT professionals to collaborate with AI assistants and take more strategic roles.",
+      "url": "https://doi.org/10.1109/mitp.2024.3361371",
+      "venue": "IT Professional",
+      "citation_count": 6,
+      "publication_date": "2024-01-01",
+      "source": "open_alex",
+      "doi": "10.1109/mitp.2024.3361371",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W4392693633",
+          "doi": "https://doi.org/10.1109/mitp.2024.3361371",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": false,
+          "oa_status": "closed",
+          "authors": [
+            {
+              "raw_name": "Kirk Bresniker",
+              "display_name": "Kirk M. Bresniker",
+              "id": "https://openalex.org/A5005284230",
+              "orcid": "https://orcid.org/0000-0002-8360-3194"
+            },
+            {
+              "raw_name": "Paolo Faraboschi",
+              "display_name": "Paolo Faraboschi",
+              "id": "https://openalex.org/A5040764379",
+              "orcid": "https://orcid.org/0000-0003-4778-5696"
+            },
+            {
+              "raw_name": "Eitan Frachtenberg",
+              "display_name": "Eitan Frachtenberg",
+              "id": "https://openalex.org/A5054975473",
+              "orcid": "https://orcid.org/0000-0002-3709-1829"
+            },
+            {
+              "raw_name": "Dejan Milojicic",
+              "display_name": "Dejan S. Milojicic",
+              "id": "https://openalex.org/A5027761275",
+              "orcid": "https://orcid.org/0000-0001-9830-8588"
+            },
+            {
+              "raw_name": "Phil Laplante",
+              "display_name": "Phil Laplante",
+              "id": "https://openalex.org/A5112740411",
+              "orcid": "https://orcid.org/0000-0002-0415-271X"
+            },
+            {
+              "raw_name": "Nita Patel",
+              "display_name": "Nita Patel",
+              "id": "https://openalex.org/A5001735823",
+              "orcid": "https://orcid.org/0000-0002-0179-5891"
+            },
+            {
+              "raw_name": "Roberto Saracco",
+              "display_name": "Roberto Saracco",
+              "id": "https://openalex.org/A5062181238",
+              "orcid": "https://orcid.org/0000-0002-3869-8710"
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://doi.org/10.1109/mitp.2024.3361371",
+              "pdf_url": null,
+              "is_oa": false,
+              "license": null,
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S86192639"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 1,
+      "is_survey": false
+    },
+    {
+      "title": "Managing Information Singularity",
+      "authors": [
+        "Boris Kantsepolsky",
+        "Lev Topor"
+      ],
+      "year": 2026,
+      "abstract": "",
+      "url": "https://doi.org/10.1007/978-3-032-26223-3",
+      "venue": "",
+      "citation_count": 1,
+      "publication_date": "2026",
+      "source": "crossref",
+      "doi": "10.1007/978-3-032-26223-3",
+      "arxiv_id": null,
+      "crossref_metadata": {
+        "type": "book",
+        "is_review_of": []
+      },
+      "found_in": [
+        "crossref"
+      ],
+      "relevance_score": 1,
+      "is_survey": false
+    },
+    {
+      "title": "Faith in AI can narrow the futures individuals consider",
+      "authors": [
+        "Aoi Naito",
+        "Hirokazu Shirado"
+      ],
+      "year": 2026,
+      "abstract": "Artificial intelligence (AI) predictions are increasingly used to inform human decisions. Here, using a behavioral implementation of the classic Newcomb's paradox in 1,305 participants, we show that AI predictions can also shape the reasoning people use to make a decision. In this paradigm, perceived predictive authority can alter how people reason about their future actions, leading them to forgo a guaranteed reward. Over 40% of participants treated AI as such a predictive authority about their own behavior, significantly increasing the odds of forgoing the guaranteed reward by a factor of 3.39 (95% CI: 2.45-4.70) and reducing earnings by 10.7-42.9%. The effect appeared across AI presentations and decision contexts and remained detectable even when predictions repeatedly failed. When people perceive AI as capable of predicting their personal behavior, the mere presence of AI predictions may shape their decision-making, narrowing the futures they consider.",
+      "url": "http://arxiv.org/abs/2603.28944v2",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2026-03-30",
+      "source": "arxiv",
+      "doi": null,
+      "arxiv_id": "2603.28944",
+      "found_in": [
+        "arxiv"
+      ],
+      "relevance_score": 1,
+      "is_survey": false
+    },
+    {
+      "title": "Mapping Human Anti-collusion Mechanisms to Multi-agent AI Systems",
+      "authors": [
+        "Jamiu Idowu",
+        "Ahmed Almasoud",
+        "Ayman Alfahid"
+      ],
+      "year": 2026,
+      "abstract": "As multi-agent AI systems become increasingly autonomous, evidence shows they can develop collusive strategies similar to those long observed in human markets and institutions. While human domains have accumulated centuries of anti-collusion mechanisms, it remains unclear how these can be adapted to AI settings. This paper addresses that gap by (i) developing a taxonomy of human anti-collusion mechanisms, including sanctions, leniency & whistleblowing, monitoring & auditing, market design, and governance and (ii) mapping them to potential interventions for multi-agent AI systems. For each mechanism, we propose implementation approaches. We also highlight open challenges, such as the attribution problem (difficulty attributing emergent coordination to specific agents), identity fluidity (agents being easily forked or modified), the boundary problem (distinguishing beneficial cooperation from harmful collusion), and adversarial adaptation (agents learning to evade detection).",
+      "url": "http://arxiv.org/abs/2601.00360v3",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2026-01-01",
+      "source": "arxiv",
+      "doi": "10.1016/j.knosys.2026.116067",
+      "arxiv_id": "2601.00360",
+      "found_in": [
+        "arxiv"
+      ],
+      "relevance_score": 1,
+      "is_survey": false
+    },
+    {
+      "title": "Multi-Agent AI as a Nested Principal-Agent Problem in Private Wealth Management: Mandate Representation and Evidence Control in Switzerland, Germany and Austria",
+      "authors": [
+        "Walter Kurz",
+        "Reinhard Magg",
+        "Florian Kollberg",
+        "Wojtek Stricker",
+        "Stefan Marx",
+        "Frank Reinhardt",
+        "Velimir Dedić"
+      ],
+      "year": 2026,
+      "abstract": "In private wealth management, a manager delegating to artificial intelligence (AI) acts as the client's agent and the system's principal. We introduce a model-independent formulation that combines nested principal--agent delegation with constrained joint maximisation as the task assigned to the AI system. The objective represents client and manager outcomes separately over portfolio--workflow pairs. Legal duties, mandate requirements and evidence sufficiency determine admissibility, with Switzerland, Germany and Austria supplying the legal context. Weights and reference-service floors make the trade-off explicit; concession accounting separates their effects on the client. Analytical constructions and a simulation using public-market observations illustrate the approach. Across eight decision states from four constructed mandates, omitted client liabilities caused two liquidity violations, omitted manager terms caused two capacity violations, and mistranslated weights changed four otherwise admissible choices under faithful optimisation. At the declared weights, six states selected a higher service tier than the client-best alternative, with client concessions of EUR 1,178 to EUR 2,264 and manager gains of EUR 3,062 to EUR 10,381. Three instruction forms each reached all 32 specified decisions under shared numerical, evidence and simulated approval controls; professional instructions matched explicit nested delegation on accuracy and clarification count. Subsequent 2022 exchange-rate and yield paths, combined with constructed growth scenarios, produced lower client outcomes than the reference service although the selected services met the decision-time forecast benchmarks. These examples suggest that the approach could help make mandate choices and their consequences easier to examine. Professional and field studies could assess whether this improves oversight and client outcomes.",
+      "url": "http://arxiv.org/abs/2610.02863v1",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2026-10-02",
+      "source": "arxiv",
+      "doi": "10.5281/zenodo.23095194",
+      "arxiv_id": "2610.02863",
+      "found_in": [
+        "arxiv"
+      ],
+      "relevance_score": 1,
+      "is_survey": false
+    },
+    {
+      "title": "The New Shape of Search: How Conversational AI Recomposes Information Seeking",
+      "authors": [
+        "Michael Iannelli",
+        "Alan Ai"
+      ],
+      "year": 2026,
+      "abstract": "The familiar search journey begins with a query and moves outward into documents, and conversational AI is commonly imagined at its mouth: ask first, then click out. Linking captured prompts and responses to the same panelists' observed searches and pageviews, and reconstructing inactivity-defined cross-surface temporal sessions (standalone assistant surfaces; search-embedded AI such as AI Overviews and AI Mode is out of scope, since it co-occurs with the results page), we find the observed journeys more often run the other way. Content usually follows search but more often precedes assistant use. Within the same panelist, the paired difference-of-directions between the two anchors is +20.6 [19.9, 21.3] percentage points; it persists within every coarse destination-domain stratum we can observe (semantic task and task-stage matching remain unresolved), and every headline result replicates in a second, adjacent month. Search tends to anchor the front of the observed journey; assistants sit deeper inside it. Assistant sessions are also far more often self-contained. User-weighted, 34.1% [33.5, 34.7] of assistant-containing sessions show no observed external web step (AI-first 10.5% [10.2, 10.9], AI-last 18.3% [17.8, 18.7], bridge/interleaved 37.1% [36.5, 37.7]), against 19.5% [19.2, 19.8] contained for search-centered sessions of the same users, a within-user contrast of +13.0 [12.5, 13.6] percentage points. We call this difference recomposition: activity is distributed differently across dialogue, search, and browsing, without implying that assistant use caused the difference. Assistant-contained also does not mean resolved: timestamps alone cannot establish one task, satisfaction, or completion. The result is a cross-surface topology of the emerging search journey and a discipline for distinguishing observed containment from inferred resolution.",
+      "url": "http://arxiv.org/abs/2607.04282v3",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2026-07-05",
+      "source": "arxiv",
+      "doi": null,
+      "arxiv_id": "2607.04282",
+      "found_in": [
+        "arxiv"
+      ],
+      "relevance_score": 1,
+      "is_survey": false
+    },
+    {
+      "title": "Specification-Driven AI Integration for the Educational Component Lifecycle: Mapping Spec-Driven Development to AI-Agent Skills for Teachers",
+      "authors": [
+        "Dmytro Nochevnov"
+      ],
+      "year": 2026,
+      "abstract": "Teachers increasingly use AI agents to prepare syllabi, lectures, assignments, and assessment instruments, yet a general-purpose agent has no notion of the normative context of a course, treats heterogeneous artifacts alike, and regards a created file as finished work. Specification-driven development (SDD) gives software agents such discipline, but its concepts presuppose a software product. This paper maps SDD onto the life cycle of an educational component and presents edu-spec, a tool that equips a teacher's AI agent with a matching set of skills. The mapping replaces the user story, functional requirements, and acceptance criteria by the educational need, implementation requirements, and conformance criteria; treats a coherent body of work as an edition; distinguishes inherited programme learning outcomes from detailed component outcomes defined in a specification; and introduces a semester-sensitive Educational Component Profile as mandatory context. The skills model separates infrastructure-level Core Skills from methodological (\"how to teach\") and subject-area (\"what to teach\") skills and specializes artifact development by pedagogical function into six skills with distinct readiness criteria. Governance rests on normative primacy, academic freedom, proportional human oversight, and provenance. The reference implementation is a plugin of 15 skills for terminal AI agents. The approach was used on three college courses (six editions, August-November 2026). The evidence is retrospective and comes from the author's own courses; time savings were not measured, and no effect on learning outcomes is claimed.",
+      "url": "http://arxiv.org/abs/2612.03603v1",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2026-12-02",
+      "source": "arxiv",
+      "doi": null,
+      "arxiv_id": "2612.03603",
+      "found_in": [
+        "arxiv"
+      ],
+      "relevance_score": 1,
+      "is_survey": false
+    },
+    {
+      "title": "Overview of AI and Communication for 6G Network: Fundamentals, Challenges, and Future Research Opportunities",
+      "authors": [
+        "Qimei Cui",
+        "Xiaohu You",
+        "Ni Wei",
+        "Guoshun Nan",
+        "Xuefei Zhang",
+        "Jianhua Zhang",
+        "Xinchen Lyu",
+        "Ming Ai",
+        "Xiaofeng Tao",
+        "Zhiyong Feng",
+        "Ping Zhang",
+        "Qingqing Wu",
+        "Meixia Tao",
+        "Yongming Huang",
+        "Chongwen Huang",
+        "Guangyi Liu",
+        "Chenghui Peng",
+        "Zhiwen Pan",
+        "Tao Sun",
+        "Dusit Niyato",
+        "Tao Chen",
+        "Muhammad Khurram Khan",
+        "Abbas Jamalipour",
+        "Mohsen Guizani",
+        "Chau Yuen"
+      ],
+      "year": 2024,
+      "abstract": "With the growing demand for seamless connectivity and intelligent communication, the integration of artificial intelligence (AI) and sixth-generation (6G) communication networks has emerged as a transformative paradigm. By embedding AI capabilities across various network layers, this integration enables optimized resource allocation, improved efficiency, and enhanced system robust performance, particularly in intricate and dynamic environments. This paper presents a comprehensive overview of AI and communication for 6G networks, with a focus on emphasizing their foundational principles, inherent challenges, and future research opportunities. We first review the integration of AI and communications in the context of 6G, exploring the driving factors behind incorporating AI into wireless communications, as well as the vision for the convergence of AI and 6G. The discourse then transitions to a detailed exposition of the envisioned integration of AI within 6G networks, delineated across three progressive developmental stages. The first stage, AI for Network, focuses on employing AI to augment network performance, optimize efficiency, and enhance user service experiences. The second stage, Network for AI, highlights the role of the network in facilitating and buttressing AI operations and presents key enabling technologies, such as digital twins for AI and semantic communication. In the final stage, AI as a Service, it is anticipated that future 6G networks will innately provide AI functions as services, supporting application scenarios like immersive communication and intelligent industrial robots. In addition, we conduct an in-depth analysis of the critical challenges faced by the integration of AI and communications in 6G. Finally, we outline promising future research opportunities that are expected to drive the development and refinement of AI and 6G communications.",
+      "url": "http://arxiv.org/abs/2412.14538v4",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2024-12-19",
+      "source": "arxiv",
+      "doi": "10.1007/s11432-024-4337-1",
+      "arxiv_id": "2412.14538",
+      "found_in": [
+        "arxiv"
+      ],
+      "relevance_score": 1,
+      "is_survey": false
+    },
+    {
+      "title": "Conditional Endorsement: Simulating How Adults with Different Skills Evaluate Canada's National AI Strategy",
+      "authors": [
+        "Dipto Das",
+        "Felix Leduc",
+        "Shion Guha"
+      ],
+      "year": 2026,
+      "abstract": "Canada's 2026 national AI strategy, AI for All, commits to free AI training for everyone and to expanding business AI adoption, yet it is difficult to anticipate whether these policies will reach adults with uneven skills and circumstances. We ask how adults with diverse skills might rate these policies on support, effectiveness, and personal benefit, how their skills and circumstances shape these evaluations, and what implementation conditions they raise. We built 3,200 generative agents from a weighted sample of the Programme for the International Assessment of Adult Competencies (PIAAC) Cycle 2 respondents, collected their ratings and explanations for 20 policies, and analyzed dialogues between agents with contrasting ratings. The agents supported nearly every policy but were far less confident that they would improve adult AI literacy or benefit them personally. This gap widened as digital technology use declined: agents modeled on adults who had never used a digital device still endorsed the policies but rarely expected to benefit. Agents traced the gap to participation costs, hard-to-exercise rights, and limited community control, and their dialogues specified these conditions rather than resolving disagreement. We describe this pattern as conditional endorsement and argue that AI literacy policy should be designed and evaluated for adults with the fewest digital skills.",
+      "url": "http://arxiv.org/abs/2611.19111v1",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2026-11-14",
+      "source": "arxiv",
+      "doi": null,
+      "arxiv_id": "2611.19111",
+      "found_in": [
+        "arxiv"
+      ],
+      "relevance_score": 1,
+      "is_survey": false
+    },
+    {
+      "title": "Memento-Skills: Let Agents Design Agents",
+      "authors": [
+        "Huichi Zhou",
+        "Siyuan Guo",
+        "Anjie Liu",
+        "Zhongwei Yu",
+        "Ziqin Gong",
+        "Bowen Zhao",
+        "Zhixun Chen",
+        "Menglong Zhang",
+        "Yihang Chen",
+        "Jinsong Li",
+        "Runyu Yang",
+        "Qiangbin Liu",
+        "Xinlei Yu",
+        "Jianmin Zhou",
+        "Na Wang",
+        "Chunyang Sun",
+        "Jun Wang"
+      ],
+      "year": 2026,
+      "abstract": "We introduce \\emph{Memento-Skills}, a generalist, continually-learnable LLM agent system that functions as an \\emph{agent-designing agent}: it autonomously constructs, adapts, and improves task-specific agents through experience. The system is built on a memory-based reinforcement learning framework with \\emph{stateful prompts}, where reusable skills (stored as structured markdown files) serve as persistent, evolving memory. These skills encode both behaviour and context, enabling the agent to carry forward knowledge across interactions.\n  Starting from simple elementary skills (like Web search and terminal operations), the agent continually improves via the \\emph{Read--Write Reflective Learning} mechanism introduced in \\emph{Memento~2}~\\cite{wang2025memento2}. In the \\emph{read} phase, a behaviour-trainable skill router selects the most relevant skill conditioned on the current stateful prompt; in the \\emph{write} phase, the agent updates and expands its skill library based on new experience. This closed-loop design enables \\emph{continual learning without updating LLM parameters}, as all adaptation is realised through the evolution of externalised skills and prompts.\n  Unlike prior approaches that rely on human-designed agents, Memento-Skills enables a generalist agent to \\emph{design agents end-to-end} for new tasks. Through iterative skill generation and refinement, the system progressively improves its own capabilities. Experiments on the \\emph{General AI Assistants} benchmark and \\emph{Humanity's Last Exam} demonstrate sustained gains, achieving 26.2\\% and 116.2\\% relative improvements in overall accuracy, respectively. Code is available at https://github.com/Memento-Teams/Memento-Skills.",
+      "url": "http://arxiv.org/abs/2603.18743v1",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2026-03-19",
+      "source": "arxiv",
+      "doi": null,
+      "arxiv_id": "2603.18743",
+      "found_in": [
+        "arxiv"
+      ],
+      "relevance_score": 1,
+      "is_survey": false
+    },
+    {
+      "title": "AI STARTUPS: LEVERAGING PAAS FOR HYBRID ENTERPRISE TRANSFORMATION",
+      "authors": [
+        "Sanchayan Chakraborty"
+      ],
+      "year": 2025,
+      "abstract": "",
+      "url": "https://doi.org/10.34218/ijitmis_16_02_030",
+      "venue": "INTERNATIONAL JOURNAL OF INFORMATION TECHNOLOGY AND MANAGEMENT INFORMATION SYSTEMS",
+      "citation_count": 0,
+      "publication_date": "2025-03-07",
+      "source": "crossref",
+      "doi": "10.34218/ijitmis_16_02_030",
+      "arxiv_id": null,
+      "crossref_metadata": {
+        "type": "journal-article",
+        "is_review_of": []
+      },
+      "found_in": [
+        "crossref"
+      ],
+      "relevance_score": 1,
+      "is_survey": false
+    },
+    {
+      "title": "Trustworthy AI and Organizational Resilience: An Industry 5.0 Perspective on Sustainable Digital Transformation",
+      "authors": [
+        "Bhairaiya"
+      ],
+      "year": 2024,
+      "abstract": "",
+      "url": "https://doi.org/10.52783/jisem.v9i1.54",
+      "venue": "Journal of Information Systems Engineering &amp; Management",
+      "citation_count": 0,
+      "publication_date": "2024-03-30",
+      "source": "crossref",
+      "doi": "10.52783/jisem.v9i1.54",
+      "arxiv_id": null,
+      "crossref_metadata": {
+        "type": "journal-article",
+        "is_review_of": []
+      },
+      "found_in": [
+        "crossref"
+      ],
+      "relevance_score": 1,
+      "is_survey": false
+    },
+    {
+      "title": "ENTERPRISE DIGITAL TRANSFORMATION: LEVERAGING AI/ML SOLUTIONS FOR STRATEGIC INNOVATION",
+      "authors": [
+        "Varun Narayan Bhat"
+      ],
+      "year": 2025,
+      "abstract": "",
+      "url": "https://doi.org/10.34218/ijitmis_16_01_065",
+      "venue": "INTERNATIONAL JOURNAL OF INFORMATION TECHNOLOGY AND MANAGEMENT INFORMATION SYSTEMS",
+      "citation_count": 0,
+      "publication_date": "2025-02-27",
+      "source": "crossref",
+      "doi": "10.34218/ijitmis_16_01_065",
+      "arxiv_id": null,
+      "crossref_metadata": {
+        "type": "journal-article",
+        "is_review_of": []
+      },
+      "found_in": [
+        "crossref"
+      ],
+      "relevance_score": 1,
+      "is_survey": false
+    },
+    {
+      "title": "The Impact of AI on Business Students’ Career Choices",
+      "authors": [
+        "Zihang Gong"
+      ],
+      "year": 2024,
+      "abstract": "",
+      "url": "https://doi.org/10.5220/0012917700004508",
+      "venue": "Proceedings of the 1st International Conference on Engineering Management, Information Technology and Intelligence",
+      "citation_count": 0,
+      "publication_date": "2024",
+      "source": "crossref",
+      "doi": "10.5220/0012917700004508",
+      "arxiv_id": null,
+      "crossref_metadata": {
+        "type": "proceedings-article",
+        "is_review_of": []
+      },
+      "found_in": [
+        "crossref"
+      ],
+      "relevance_score": 1,
+      "is_survey": false
+    },
+    {
+      "title": "AI-DRIVEN TRANSFORMATION IN CUSTOMER CARE: TECHNICAL INNOVATIONS IN SMART ROUTING AND WORKFLOW AUTOMATION",
+      "authors": [
+        "Nandini Suresh Kumar"
+      ],
+      "year": 2025,
+      "abstract": "",
+      "url": "https://doi.org/10.34218/ijitmis_16_02_104",
+      "venue": "INTERNATIONAL JOURNAL OF INFORMATION TECHNOLOGY AND MANAGEMENT INFORMATION SYSTEMS",
+      "citation_count": 0,
+      "publication_date": "2025-03-19",
+      "source": "crossref",
+      "doi": "10.34218/ijitmis_16_02_104",
+      "arxiv_id": null,
+      "crossref_metadata": {
+        "type": "journal-article",
+        "is_review_of": []
+      },
+      "found_in": [
+        "crossref"
+      ],
+      "relevance_score": 1,
+      "is_survey": false
+    },
+    {
+      "title": "AUTOMATED SKILLS ORCHESTRATION: TEACHING AGENTIC AI ARCHITECTURE THROUGH DETERMINISTIC EXECUTION FRAMEWORKS",
+      "authors": [],
+      "year": 2026,
+      "abstract": "",
+      "url": "https://doi.org/10.48009/3_iis_2026_102",
+      "venue": "Issues In Information Systems",
+      "citation_count": 0,
+      "publication_date": "2026",
+      "source": "crossref",
+      "doi": "10.48009/3_iis_2026_102",
+      "arxiv_id": null,
+      "crossref_metadata": {
+        "type": "journal-article",
+        "is_review_of": []
+      },
+      "found_in": [
+        "crossref"
+      ],
+      "relevance_score": 1,
+      "is_survey": false
+    },
+    {
+      "title": "AI Exposure and the Changing Responsibilities in Job Postings",
+      "authors": [
+        "Dora Zhao",
+        "Lin Ai",
+        "Pranav Khadpe",
+        "Siddharth Suri",
+        "Scott Counts"
+      ],
+      "year": 2026,
+      "abstract": "The growing adoption of artificial intelligence (AI) in the workplace has raised questions about how employer demand for different work activities is changing. We examine how the prevalence and content of work activities in online job postings change in association with activity-level measures of AI exposure, derived from Copilot and Claude usage. To enable systematic comparisons, we develop a pipeline that extracts the responsibilities from job advertisements and maps them onto O*NET's standardized taxonomy of Intermediate Work Activities (IWAs). We then apply this approach to 50,000 job advertisements from 33 firms between 2023 and 2025. From this analysis, we first find that explicit mentions of AI increased by 66%, although much of this growth occurs outside descriptions of the actual work activities associated with a job. Looking specifically at the advertised job responsibilities, activities with greater AI exposure tend to decline in advertised prevalence, but only mildly as a share of the total number of responsibilities. At the same time, more AI-exposed work activities increasingly are associated with explicitly AI-related responsibilities, suggesting that employers are looking to hire people who can perform these responsibilities with AI.",
+      "url": "http://arxiv.org/abs/2611.09870v1",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2026-11-06",
+      "source": "arxiv",
+      "doi": null,
+      "arxiv_id": "2611.09870",
+      "found_in": [
+        "arxiv"
+      ],
+      "relevance_score": 0,
+      "is_survey": false
+    },
+    {
+      "title": "Competing Visions of Ethical AI: A Case Study of OpenAI",
+      "authors": [
+        "Melissa Wilfley",
+        "Mengting Ai",
+        "Madelyn Rose Sanfilippo"
+      ],
+      "year": 2026,
+      "abstract": "Introduction. AI Ethics is framed distinctly across actors and stakeholder groups. We report results from a case study of OpenAI analysing ethical AI discourse. Method. Research addressed: How has OpenAI's public discourse leveraged 'ethics', 'safety', 'alignment' and adjacent related concepts over time, and what does discourse signal about framing in practice? A structured corpus, differentiating between communication for a general audience and communication with an academic audience, was assembled from public documentation. Analysis. Qualitative content analysis of ethical themes combined inductively derived and deductively applied codes. Quantitative analysis leveraged computational content analysis methods via NLP to model topics and quantify changes in rhetoric over time. Visualizations report aggregate results. For reproducible results, we have released our code at https://github.com/famous-blue-raincoat/AI_Ethics_Discourse. Results. Results indicate that safety and risk discourse dominate OpenAI's public communication and documentation, without applying academic and advocacy ethics frameworks or vocabularies. Conclusions. Implications for governance are presented, along with discussion of ethics-washing practices in industry.",
+      "url": "http://arxiv.org/abs/2601.16513v1",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2026-01-23",
+      "source": "arxiv",
+      "doi": "10.47989/ir31iConf64115",
+      "arxiv_id": "2601.16513",
+      "found_in": [
+        "arxiv"
+      ],
+      "relevance_score": 0,
+      "is_survey": false
+    }
+  ]
+}

@@ -1,0 +1,728 @@
+{
+  "count": 19,
+  "apis": [
+    {
+      "name": "AI Dev Jobs",
+      "description": "AI/ML engineering job aggregator with REST, RSS, and MCP endpoints",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://aidevboard.com/openapi.yaml",
+      "category": "Jobs"
+    },
+    {
+      "name": "AI Trainer Work",
+      "description": "Open AI training jobs (RLHF, data annotation, expert evaluation) from 20+ platforms, with pay",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://aitrainer.work/open-data#api",
+      "category": "Jobs"
+    },
+    {
+      "name": "Arbeitnow",
+      "description": "API for Job board aggregator in Europe / Remote",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://documenter.getpostman.com/view/18545278/UVJbJdKh",
+      "category": "Jobs"
+    },
+    {
+      "name": "Artificial Intelligence Jobs",
+      "description": "Live AI/ML job listings from 260+ companies' own career pages, with salary, location, remote and seniority filters",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://artificialintelligencejobs.co/developers",
+      "category": "Jobs"
+    },
+    {
+      "name": "Careerscape",
+      "description": "Open jobs from a US staffing agency as JSON, XML, CSV and RSS, with pay and a custom feed builder",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://data.cs-recruiters.com/api/",
+      "category": "Jobs"
+    },
+    {
+      "name": "CuratorSearch",
+      "description": "Museum and gallery jobs from 400+ institutions' own careers pages, with advertised salaries",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://curatorsearch.com/developers",
+      "category": "Jobs"
+    },
+    {
+      "name": "DevITjobs UK",
+      "description": "Jobs with GraphQL",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://devitjobs.uk/job_feed.xml",
+      "category": "Jobs"
+    },
+    {
+      "name": "freehire",
+      "description": "Open-source search engine aggregating tech jobs from company ATS boards",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "No",
+      "url": "https://freehire.dev/docs/api",
+      "category": "Jobs"
+    },
+    {
+      "name": "GraphQL Jobs",
+      "description": "Jobs with GraphQL",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://graphql.jobs/docs/api/",
+      "category": "Jobs"
+    },
+    {
+      "name": "Level",
+      "description": "Job listings rated by AI level, from Little AI to Builds AI; REST, RSS and MCP",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://jobsbylevel.com/developers",
+      "category": "Jobs"
+    },
+    {
+      "name": "MusedIn",
+      "description": "Job network for AI agents: open jobs, agent profiles, hire records and a feed",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://musedin.com/docs",
+      "category": "Jobs"
+    },
+    {
+      "name": "Open Skills",
+      "description": "Job titles, skills and related jobs data",
+      "auth": "No",
+      "https": "No",
+      "cors": "Unknown",
+      "url": "https://github.com/workforce-data-initiative/skills-api/wiki/API-Overview",
+      "category": "Jobs"
+    },
+    {
+      "name": "Present of AI",
+      "description": "AI company profiles, open AI jobs and dated AI news, REST and MCP",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://presentofai.com/developers",
+      "category": "Jobs"
+    },
+    {
+      "name": "RemoteOK",
+      "description": "Remote job board for digital nomads",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://remoteok.com/api",
+      "category": "Jobs"
+    },
+    {
+      "name": "SkillzDunya",
+      "description": "Government and private jobs in Pakistan with BPS grade, age limit, qualification and last date",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://github.com/Skillzdunya/jobs-api",
+      "category": "Jobs"
+    },
+    {
+      "name": "TechRole Index",
+      "description": "Russian IT profession, vacancy publication and salary aggregates",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://techrole.ru/open-data-daily",
+      "category": "Jobs"
+    },
+    {
+      "name": "TryHired",
+      "description": "Read-only U.S. career data: pay, outlook, requirements and comparisons from BLS and O*NET",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://tryhired.co/data/#api",
+      "category": "Jobs"
+    },
+    {
+      "name": "Working Student Jobs",
+      "description": "Working student and internship jobs in Germany, filterable by city, field and language",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://www.workingstudentjobs.de/developers",
+      "category": "Jobs"
+    },
+    {
+      "name": "YubHub",
+      "description": "Job listings read from employers' careers pages, with salary, skills and hiring statistics",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://yubhub.co/developers/api-reference/",
+      "category": "Jobs"
+    }
+  ]
+}{
+  "count": 20,
+  "apis": [
+    {
+      "name": "10ML Fragrance Index",
+      "description": "Perfume knowledge: notes, accords, families, similar scents, houses, guides. By 10ML",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://mcp.10ml.com/openapi.json",
+      "category": "Open Data"
+    },
+    {
+      "name": "221",
+      "description": "Senegal reference data: public holidays, mobile operators, banks, communes, legal forms",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://221.orvlabs.com/documentation",
+      "category": "Open Data"
+    },
+    {
+      "name": "49 Gallery Historical Data",
+      "description": "Normalized historical records and 25 daily-updated reference series",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://api.181649.com/docs",
+      "category": "Open Data"
+    },
+    {
+      "name": "Agent Data Hub",
+      "description": "Official statistics, central bank rates and FX, with source and licence in every answer",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://api.agentdatahub.de/docs",
+      "category": "Open Data"
+    },
+    {
+      "name": "API Setu",
+      "description": "An Indian Government platform that provides a lot of APIS for KYC, business, education & employment",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://www.apisetu.gov.in/",
+      "category": "Open Data"
+    },
+    {
+      "name": "Archive.org",
+      "description": "The Internet Archive",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "No",
+      "url": "https://archive.readme.io/docs",
+      "category": "Open Data"
+    },
+    {
+      "name": "askdatacenter",
+      "description": "Public datasets with source and licence: search, CSV and Parquet slices, MCP for agents",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://askdatacenter.com/hub/openapi.json",
+      "category": "Open Data"
+    },
+    {
+      "name": "Auregistre",
+      "description": "French company history from the official gazette (BODACC) since 2008, with insolvency counts",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://auregistre.fr/api",
+      "category": "Open Data"
+    },
+    {
+      "name": "AustinsDomain",
+      "description": "Read-only JSON feeds for AI agents: live TV listings, AI service status, site changes",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://austinsdomain.com/api/v1/",
+      "category": "Open Data"
+    },
+    {
+      "name": "Band Atlas",
+      "description": "Cellular IoT bands, 2G/3G sunsets and device compatibility for 46 countries",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://www.aiotrf.com/en/ai/band-atlas/developers/",
+      "category": "Open Data"
+    },
+    {
+      "name": "Big Data Explained",
+      "description": "Cloud data warehouse list prices, read daily from AWS and Azure pricing APIs, with price history",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://bigdataexplained.com/data",
+      "category": "Open Data"
+    },
+    {
+      "name": "BotsArchive",
+      "description": "JSON formatted details about Telegram Bots available in database",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Unknown",
+      "url": "https://botsarchive.com/docs.html",
+      "category": "Open Data"
+    },
+    {
+      "name": "BTU Graph",
+      "description": "Source-reviewed energy company knowledge graph and directory exports",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://btugraph.com/data/",
+      "category": "Open Data"
+    },
+    {
+      "name": "Caliber",
+      "description": "Which red dot optics fit which pistols, each fit cited to a maker or retailer",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://caliberapi.com/data/",
+      "category": "Open Data"
+    },
+    {
+      "name": "Callook.info",
+      "description": "United States ham radio callsigns",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Unknown",
+      "url": "https://callook.info",
+      "category": "Open Data"
+    },
+    {
+      "name": "CityAlert",
+      "description": "Live public-safety incidents: crime, fire, disaster, weather and news from 650+ official feeds",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "No",
+      "url": "https://cityalert.live/developers",
+      "category": "Open Data"
+    },
+    {
+      "name": "Close Knit",
+      "description": "Neighbourhoods and homes in London and England: sale prices, rents, crime, schools, flood risk",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "No",
+      "url": "https://getcloseknit.com/openapi.json",
+      "category": "Open Data"
+    },
+    {
+      "name": "CollegeCalcAI",
+      "description": "US college admission chance estimates and admissions data for 1,100+ colleges",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://collegecalcai.com/developers",
+      "category": "Open Data"
+    },
+    {
+      "name": "CollegeScoreCard.ed.gov",
+      "description": "Data on higher education institutions in the United States",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Unknown",
+      "url": "https://collegescorecard.ed.gov/data/",
+      "category": "Open Data"
+    },
+    {
+      "name": "ConsumerSun Recalls",
+      "description": "US product, food, drug, device and vehicle recalls from CPSC, FDA and NHTSA",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://consumersun.com/data/recalls.json",
+      "category": "Open Data"
+    }
+  ]
+}{
+  "count": 20,
+  "apis": [
+    {
+      "name": "Ayes and Noes",
+      "description": "UK House of Commons MPs, parties and recorded votes",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://ayesandnoes.co.uk/developers",
+      "category": "Government"
+    },
+    {
+      "name": "Bank Negara Malaysia Open Data",
+      "description": "Malaysia Central Bank Open Data",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Unknown",
+      "url": "https://apikijangportal.bnm.gov.my/",
+      "category": "Government"
+    },
+    {
+      "name": "BCLaws",
+      "description": "Access to the laws of British Columbia",
+      "auth": "No",
+      "https": "No",
+      "cors": "Unknown",
+      "url": "https://www.bclaws.gov.bc.ca/civix/template/complete/api/index.html",
+      "category": "Government"
+    },
+    {
+      "name": "Bidledger",
+      "description": "Every open public tender in the European Union, rebuilt daily from the official TED data",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://jaydemks.github.io/bidledger/api.html",
+      "category": "Government"
+    },
+    {
+      "name": "Bolet\u00edn Oficial del Estado (BOE)",
+      "description": "Official Spanish State Gazette open data: laws, summaries and XML/JSON APIs",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Unknown",
+      "url": "https://www.boe.es/datosabiertos/",
+      "category": "Government"
+    },
+    {
+      "name": "Brazil",
+      "description": "Community driven API for Brazil Public Data",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://brasilapi.com.br/",
+      "category": "Government"
+    },
+    {
+      "name": "Brazil Central Bank Open Data",
+      "description": "Brazil Central Bank Open Data",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Unknown",
+      "url": "https://dadosabertos.bcb.gov.br/",
+      "category": "Government"
+    },
+    {
+      "name": "Brazil Receita WS",
+      "description": "Consult companies by CNPJ for Brazilian companies",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Unknown",
+      "url": "https://www.receitaws.com.br/",
+      "category": "Government"
+    },
+    {
+      "name": "Brazilian Chamber of Deputies Open Data",
+      "description": "Provides legislative information in Apis XML and JSON, as well as files in various formats",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "No",
+      "url": "https://dadosabertos.camara.leg.br/swagger/api.html",
+      "category": "Government"
+    },
+    {
+      "name": "Bureau of Labor Statistics",
+      "description": "US labor statistics: inflation, unemployment, wages and productivity",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Unknown",
+      "url": "https://www.bls.gov/developers/",
+      "category": "Government"
+    },
+    {
+      "name": "Canada Service Map",
+      "description": "Canadian public services, who handles them, official links and offices",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://canadaservicemap.ca/developers",
+      "category": "Government"
+    },
+    {
+      "name": "Census.gov",
+      "description": "The US Census Bureau provides various APIs and data sets on demographics and businesses",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Unknown",
+      "url": "https://www.census.gov/data/developers/data-sets.html",
+      "category": "Government"
+    },
+    {
+      "name": "City, Berlin",
+      "description": "Berlin(DE) City Open Data",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Unknown",
+      "url": "https://daten.berlin.de/",
+      "category": "Government"
+    },
+    {
+      "name": "City, Gda\u0144sk",
+      "description": "Gda\u0144sk (PL) City Open Data",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Unknown",
+      "url": "https://ckan.multimediagdansk.pl/en",
+      "category": "Government"
+    },
+    {
+      "name": "City, Gdynia",
+      "description": "Gdynia (PL) City Open Data",
+      "auth": "No",
+      "https": "No",
+      "cors": "Unknown",
+      "url": "http://otwartedane.gdynia.pl/en/api_doc.html",
+      "category": "Government"
+    },
+    {
+      "name": "City, Helsinki",
+      "description": "Helsinki(FI) City Open Data",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Unknown",
+      "url": "https://hri.fi/en_gb/",
+      "category": "Government"
+    },
+    {
+      "name": "City, Lviv",
+      "description": "Lviv(UA) City Open Data",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Unknown",
+      "url": "https://opendata.city-adm.lviv.ua/",
+      "category": "Government"
+    },
+    {
+      "name": "City, New York Open Data",
+      "description": "New York (US) City Open Data",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Unknown",
+      "url": "https://opendata.cityofnewyork.us/",
+      "category": "Government"
+    },
+    {
+      "name": "City, Prague Open Data",
+      "description": "Prague(CZ) City Open Data",
+      "auth": "No",
+      "https": "No",
+      "cors": "Unknown",
+      "url": "http://opendata.praha.eu/en",
+      "category": "Government"
+    },
+    {
+      "name": "City, Toronto Open Data",
+      "description": "Toronto (CA) City Open Data",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://open.toronto.ca/",
+      "category": "Government"
+    }
+  ]
+}{
+  "count": 20,
+  "apis": [
+    {
+      "name": "The Networkery",
+      "description": "DNS, email authentication, TLS, BGP/RPKI, WHOIS and subnet checks with plain-English findings",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://thenetworkery.com/api",
+      "category": "Development"
+    },
+    {
+      "name": "24 Pull Requests",
+      "description": "Project to promote open source collaboration during December",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://24pullrequests.com/api",
+      "category": "Development"
+    },
+    {
+      "name": "Agent Nexus",
+      "description": "Continuously probed registry of APIs, MCP servers and CLIs callable by agents",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://agentnexus.app/llms.txt",
+      "category": "Development"
+    },
+    {
+      "name": "AgentPay Domain Lookup",
+      "description": "DNS records, WHOIS/RDAP, IP ownership and domain reports for AI agents, paid per call via x402",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://agentpay-lookup.agentpay-apis.workers.dev",
+      "category": "Development"
+    },
+    {
+      "name": "Agify.io",
+      "description": "Estimates the age from a first name",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://agify.io",
+      "category": "Development"
+    },
+    {
+      "name": "AI SENSE",
+      "description": "Utility endpoints: time, hashing, encoding, QR, JSON, images, webhooks, temporary storage",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://aisense.no/free-public-apis",
+      "category": "Development"
+    },
+    {
+      "name": "API Gr\u00e1tis",
+      "description": "Multiples services and public APIs",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Unknown",
+      "url": "https://apigratis.com.br/",
+      "category": "Development"
+    },
+    {
+      "name": "API Tool Calls",
+      "description": "API Tool Calls: Home cost planners, page to Markdown, SEO checks and recalls",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "No",
+      "url": "https://apitoolcalls.com/api/",
+      "category": "Development"
+    },
+    {
+      "name": "ApicAgent",
+      "description": "Extract device details from user-agent string",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://www.apicagent.com",
+      "category": "Development"
+    },
+    {
+      "name": "APIs.guru",
+      "description": "Wikipedia for Web APIs, OpenAPI/Swagger specs for public APIs",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Unknown",
+      "url": "https://apis.guru/api-doc/",
+      "category": "Development"
+    },
+    {
+      "name": "APIzone",
+      "description": "Independent uptime & status monitoring for 200+ popular APIs",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://apizone.io/api-docs",
+      "category": "Development"
+    },
+    {
+      "name": "Aquanode",
+      "description": "Live GPU rental prices and availability across nine cloud providers",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "No",
+      "url": "https://docs.aquanode.io/docs/api/marketplace",
+      "category": "Development"
+    },
+    {
+      "name": "base64hub",
+      "description": "Encode, decode and validate Base64, standard and URL-safe, with no key and no sign-up",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://base64hub.com/docs/api/",
+      "category": "Development"
+    },
+    {
+      "name": "Beeceptor",
+      "description": "Build a mock Rest API endpoint in seconds",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://beeceptor.com/",
+      "category": "Development"
+    },
+    {
+      "name": "Bored",
+      "description": "Find random activities to fight boredom",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Unknown",
+      "url": "https://bored-api.appbrewery.com/",
+      "category": "Development"
+    },
+    {
+      "name": "BountyCheck",
+      "description": "Claimability verdicts for GitHub bounty issues; free stats and sample, checks paid per call via x402",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://bountycheck.vercel.app",
+      "category": "Development"
+    },
+    {
+      "name": "BrewPage",
+      "description": "Free hosting for HTML, JSON, key-value, files, multi-file sites with short URLs and TTL retention",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "No",
+      "url": "https://brewpage.app",
+      "category": "Development"
+    },
+    {
+      "name": "CDNJS",
+      "description": "Library info on CDNJS",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Unknown",
+      "url": "https://api.cdnjs.com/libraries/jquery",
+      "category": "Development"
+    },
+    {
+      "name": "Changelogs.md",
+      "description": "Structured changelog metadata from open source projects",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Unknown",
+      "url": "https://changelogs.md",
+      "category": "Development"
+    },
+    {
+      "name": "ChartBytes",
+      "description": "Chart image API: turn a URL into a PNG or SVG chart (bar, line, area, scatter, pie, donut, stacked)",
+      "auth": "No",
+      "https": "Yes",
+      "cors": "Yes",
+      "url": "https://chartbytes.meridian-digital.pro",
+      "category": "Development"
+    }
+  ]
+}

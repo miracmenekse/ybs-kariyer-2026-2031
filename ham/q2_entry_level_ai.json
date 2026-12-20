@@ -1,0 +1,3217 @@
+{
+  "queries": [
+    "generative AI impact entry-level software business analyst",
+    "agentic AI labor market entry-level white-collar jobs"
+  ],
+  "start_year": 2023,
+  "end_year": 2026,
+  "per_source_hits": {
+    "open_alex": 30,
+    "semantic_scholar": 0,
+    "arxiv": 30,
+    "crossref": 30,
+    "dblp": 0
+  },
+  "unique_papers": 79,
+  "duplicates_merged": 11,
+  "papers_dropped_by_min_score": 0,
+  "papers": [
+    {
+      "title": "Generative AI Exposure and Wage Disparities among White-Collar Occupations: Evidence from the U.S. Labor Market in 2024",
+      "authors": [
+        "Han Jiang"
+      ],
+      "year": 2025,
+      "abstract": "<jats:p>The rise of generative artificial intelligence (AI) tools—such as ChatGPT and other large language models—has sparked concerns about task substitution in traditionally secure white-collar occupations. While the productivity-enhancing potential of AI is widely acknowledged, less is known about how its substitutability affects labor market outcomes. This study investigates the relationship between generative AI substitutability and wage disparities across U.S. white-collar occupations in 2024. The author examines whether occupations with greater overlap with AI-capable tasks are systematically associated with lower average wages. The results reveal a significant negative correlation between AI substitutability and wage levels, suggesting that generative AI may exert downward pressure on jobs with highly automatable task content. These findings contribute to the ongoing debate on technological displacement and offer policy-relevant insights for workforce reskilling in the age of AI.</jats:p>",
+      "url": "https://doi.org/10.56028/aemr.15.1.854.2025",
+      "venue": "Advances in Economics and Management Research",
+      "citation_count": 0,
+      "publication_date": "2025-11-17",
+      "source": "crossref",
+      "doi": "10.56028/aemr.15.1.854.2025",
+      "arxiv_id": null,
+      "crossref_metadata": {
+        "type": "journal-article",
+        "is_review_of": []
+      },
+      "found_in": [
+        "crossref"
+      ],
+      "relevance_score": 7,
+      "is_survey": false
+    },
+    {
+      "title": "The future of white collar-jobs in the age of generative AI",
+      "authors": [
+        "ANMOL ARYAN",
+        "RAJANI VERMA",
+        "UTKARSH DIXIT",
+        "PRIYANKA VERMA"
+      ],
+      "year": 2025,
+      "abstract": "<jats:p>The fast-paced development of artificial intelligence (AI) and natural language processing technologies—especially those driven by advanced language models—has sparked new discussions about their impact on professional occupations. This research paper examines how these technologies are influencing white-collar employment in both developed and developing countries. Using information from international labor organizations, government publications, and academic research, the study explores how job categories may evolve, be replaced, or newly created. The analysis shows noticeable differences in the way automation affects office-based jobs in advanced and emerging economies, with specific professions being more vulnerable in each. At the same time, the paper highlights the potential benefits of AI tools, including improved efficiency and the emergence of new forms of work. Based on these findings, several policy suggestions are offered to help governments and institutions support a smoother transition toward a labor market that increasingly depends on AI systems. The study concludes by emphasizing the need for continuous policy updates and educational reforms to equip future workers for both the opportunities and challenges presented by artificial intelligence.</jats:p>",
+      "url": "https://doi.org/10.36948/ijfmr.2025.v07i06.60332",
+      "venue": "International Journal For Multidisciplinary Research",
+      "citation_count": 0,
+      "publication_date": "2025-11-17",
+      "source": "crossref",
+      "doi": "10.36948/ijfmr.2025.v07i06.60332",
+      "arxiv_id": null,
+      "crossref_metadata": {
+        "type": "journal-article",
+        "is_review_of": []
+      },
+      "found_in": [
+        "crossref"
+      ],
+      "relevance_score": 7,
+      "is_survey": false
+    },
+    {
+      "title": "What Can a Business School Do When Generative Artificial Intelligence Replaces Entry-Level Graduate Jobs?",
+      "authors": [
+        "Hugh Jiliang Liu",
+        "Junyu Wang",
+        "Froukje J. Wijma"
+      ],
+      "year": 2026,
+      "abstract": "Purpose: To suggest how business schools can respond when generative AI automates routine, entry-level tasks and erodes early-career opportunities. The paper addresses a focused question: What can a business school do when graduates’ entry-level jobs are replaced or reconfigured by AI?Approach: This is a perspective article that synthesises recent empirical studies, labour-market evidence, and international policy guidance. Drawing on this integrative review, the paper develops a practical institutional blueprint for programme design, governance, and university-industry collaboration. Findings: The existing literature indicates that traditional “first-rung” roles are thinning in AI-exposed occupations while expectations for day-one fluency with AI-augmented workflows rise. To bridge this capability gap, the paper proposes a coordinated blueprint: (1) reframe curricula around human-AI complementarity; (2) redesign assessment to evaluate judgment, verification, and communication; (3) build experiential pipelines that replicate the developmental function of first jobs; (4) co-design early-career roles through university-industry collaboration; (5) invest in student well-being and ethical governance; (6) sustain staff development; and (7) address common concerns (academic integrity, equity of access). Collectively, these actions enable business schools to restore apprenticeship-style learning within and immediately after degree programmes. Originality: The paper links near-term labour-market disruption from generative AI to concrete, institution-level strategies in business education. It offers an actionable, literature-informed blueprint that moves schools beyond placement facilitation to co-creation of AI-era entry pathways, showing how higher education can rebuild the apprenticeship-like learning once provided by traditional entry-level jobs.",
+      "url": "https://doi.org/10.11114/jets.v14i2.8283",
+      "venue": "Journal of Education and Training Studies",
+      "citation_count": 2,
+      "publication_date": "2026-01-28",
+      "source": "open_alex",
+      "doi": "10.11114/jets.v14i2.8283",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W7125943603",
+          "doi": "https://doi.org/10.11114/jets.v14i2.8283",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": true,
+          "oa_status": "diamond",
+          "authors": [
+            {
+              "raw_name": "Hugh Jiliang Liu",
+              "display_name": "Hugh Jiliang Liu",
+              "id": "https://openalex.org/A5069838673",
+              "orcid": "https://orcid.org/0000-0002-2862-3221"
+            },
+            {
+              "raw_name": "Junyu Wang",
+              "display_name": "Junyu Wang",
+              "id": "https://openalex.org/A5124055063",
+              "orcid": null
+            },
+            {
+              "raw_name": "Froukje J. Wijma",
+              "display_name": "Froukje J. Wijma",
+              "id": "https://openalex.org/A5124149492",
+              "orcid": null
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://doi.org/10.11114/jets.v14i2.8283",
+              "pdf_url": "https://redfame.com/journal/index.php/jets/article/download/8283/7180",
+              "is_oa": true,
+              "license": "cc-by",
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S2765036587"
+            },
+            {
+              "landing_page_url": "https://research.rug.nl/en/publications/511dab06-30e2-4c3a-9224-451169c5f934",
+              "pdf_url": null,
+              "is_oa": true,
+              "license": "cc-by",
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S4306400420"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 6,
+      "is_survey": false
+    },
+    {
+      "title": "AI Zero-Cost Multiplier Effect on White-Collar Labor: An Economic Analysis",
+      "authors": [
+        "Zhang Sulin"
+      ],
+      "year": 2026,
+      "abstract": "<jats:p>This paper analyzes how readily-available, low-marginal-cost AI agents (exemplified by systems like Moltbot) affect demand for routine and mid-skilled white-collar labor. We formalize the novel concept of an AI zero-cost multiplier-an agent that replicates and scales productive labor-like output at near-zero marginal cost once integrated into organizational workflows-and show that rational firms optimize by freezing new hires rather than immediately mass-laying-off staff. The model demonstrates a structural contraction in entry-level hiring, a reallocation of human labor toward exception handling and high-judgement tasks, and dynamic effects that differ from classic automation because of the AI agent' s low replication cost and rapid scalability. We provide testable propositions, comparative statics, predicted labor-market magnitudes under plausible adoption scenarios, and policy implications.</jats:p>",
+      "url": "https://doi.org/10.2139/ssrn.6147972",
+      "venue": "SSRN Electronic Journal",
+      "citation_count": 0,
+      "publication_date": "2026-01-29",
+      "source": "open_alex",
+      "doi": "10.2139/ssrn.6147972",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W7126109123",
+          "doi": "https://doi.org/10.2139/ssrn.6147972",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": true,
+          "oa_status": "green",
+          "authors": [
+            {
+              "raw_name": "Zhang Sulin",
+              "display_name": "Zhang Sulin",
+              "id": "https://openalex.org/A5121325395",
+              "orcid": null
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://doi.org/10.2139/ssrn.6147972",
+              "pdf_url": null,
+              "is_oa": true,
+              "license": null,
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S4210172589"
+            },
+            {
+              "landing_page_url": "https://doi.org/10.5281/zenodo.18411718",
+              "pdf_url": "https://zenodo.org/records/18437448/files/v3-AI%20Zero-Cost%20Mu.pdf",
+              "is_oa": true,
+              "license": "cc-by",
+              "version": null,
+              "source_id": "https://openalex.org/S4306400562"
+            },
+            {
+              "landing_page_url": "https://doi.org/10.5281/zenodo.18411719",
+              "pdf_url": null,
+              "is_oa": true,
+              "license": "cc-by",
+              "version": null,
+              "source_id": "https://openalex.org/S4306400562"
+            },
+            {
+              "landing_page_url": "https://doi.org/10.5281/zenodo.18437448",
+              "pdf_url": null,
+              "is_oa": true,
+              "license": "cc-by",
+              "version": null,
+              "source_id": "https://openalex.org/S4306400562"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex",
+        "crossref"
+      ],
+      "crossref_metadata": {
+        "type": "posted-content",
+        "is_review_of": []
+      },
+      "relevance_score": 6,
+      "is_survey": false
+    },
+    {
+      "title": "Agentic AI and Labor Market Polarization: Who Gains, Who Loses, and How Fast?",
+      "authors": [
+        "Grace Andrew"
+      ],
+      "year": null,
+      "abstract": "<jats:p>The rapid advancement of agentic artificial intelligence (AI) systems capable of autonomous reasoning, decision-making, and multi-step task execution marks a transformative shift in the global labor landscape. Unlike previous automation waves, agentic AI can independently coordinate workflows, integrate with enterprise tools, and generate complex outputs, expanding its impact beyond routine tasks to mid-level cognitive occupations. This research investigates how agentic AI accelerates labor market polarization by identifying which workers gain, which face displacement, and the expected speed of these transitions. Through a mixed-method approach combining occupation-level task analysis, economic modeling, and sectoral case studies, the study reveals that high-skill strategic and creative roles stand to benefit significantly from productivity amplification, while many middle-skill analytical and administrative jobs face heightened substitution risk. Low-skill roles may experience mixed outcomes, with some benefiting from technology-enabled upskilling and others from downward competitive pressure. Findings suggest that the pace of change will be faster than prior technological shifts due to reduced deployment costs, scalable agentic ecosystems, and expanding enterprise adoption. The study concludes by outlining critical policy considerations for reskilling, labor protections, and inclusive AI governance to mitigate widening inequality.</jats:p>",
+      "url": "https://doi.org/10.14293/pr2199.002637.v1",
+      "venue": "",
+      "citation_count": 0,
+      "publication_date": null,
+      "source": "crossref",
+      "doi": "10.14293/pr2199.002637.v1",
+      "arxiv_id": null,
+      "crossref_metadata": {
+        "type": "posted-content",
+        "is_review_of": []
+      },
+      "found_in": [
+        "crossref"
+      ],
+      "relevance_score": 6,
+      "is_survey": false
+    },
+    {
+      "title": "Still just personal assistants? – A multiple case study of generative AI adoption in software organizations",
+      "authors": [
+        "Kai-Kristian Kemell",
+        "Matti Saarikallio",
+        "Anh Nguyen-Duc",
+        "Pekka Abrahamsson"
+      ],
+      "year": 2025,
+      "abstract": "Context: Generative AI (GenAI) is argued to transform software engineering (SE) in various ways, and GenAI tools show promise for various SE tasks. Software organizations across the globe are currently exploring the use of GenAI for SE. Objective: While numerous studies have recently been published on GenAI, few studies have looked at the adoption of these tools and their usage from an organizational point of view, focusing instead on individual users. Our objective is to understand how organizations adopt these tools and what their impacts are in industrial contexts, with a focus on the European perspective. Method: We conducted a multiple case study of seven European companies. We collected data through semi-structured interviews (n=15), as well as through longitudinal observation in one case company. All data were analyzed using thematic analysis. Results: We analyzed 28 transcripts, resulting in 456 quotations and 557 code occurrences split between 66 individual codes that were categorized under 6 high-level themes. We identified 25 types of tasks GenAI was currently being used for in our case organizations. We identified 12 benefits for GenAI in SE and 10 adoption and use challenges. Key adoption challenges for organizations include data privacy and legislative concerns, the emerging and fast-moving market of GenAI tools, difficulty of measuring the positive impact of the tools, and potential change resistance. For individuals, the key challenges are related to prompting, such as understanding what a good prompt is, and how to write prompts for specific tasks. Conclusion: GenAI adoption is becoming widespread in SE, but good practices and use cases are still emerging. While GenAI can potentially produce various benefits in SE, companies and individual users are facing various challenges in making the most of GenAI in SE. Our results provide insights into the current state of practice.",
+      "url": "https://doi.org/10.1016/j.infsof.2025.107805",
+      "venue": "Information and Software Technology",
+      "citation_count": 48,
+      "publication_date": "2025-06-11",
+      "source": "open_alex",
+      "doi": "10.1016/j.infsof.2025.107805",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W4411201298",
+          "doi": "https://doi.org/10.1016/j.infsof.2025.107805",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": true,
+          "oa_status": "hybrid",
+          "authors": [
+            {
+              "raw_name": "Kai-Kristian Kemell",
+              "display_name": "Kai‐Kristian Kemell",
+              "id": "https://openalex.org/A5040257225",
+              "orcid": "https://orcid.org/0000-0002-0225-4560"
+            },
+            {
+              "raw_name": "Matti Saarikallio",
+              "display_name": "Matti Saarikallio",
+              "id": "https://openalex.org/A5078653440",
+              "orcid": "https://orcid.org/0000-0003-2813-9146"
+            },
+            {
+              "raw_name": "Anh Nguyen-Duc",
+              "display_name": "Anh Nguyen‐Duc",
+              "id": "https://openalex.org/A5011404590",
+              "orcid": "https://orcid.org/0000-0002-7063-9200"
+            },
+            {
+              "raw_name": "Pekka Abrahamsson",
+              "display_name": "Pekka Abrahamsson",
+              "id": "https://openalex.org/A5058417486",
+              "orcid": "https://orcid.org/0000-0002-4360-2226"
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://doi.org/10.1016/j.infsof.2025.107805",
+              "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0950584925001442/pdf",
+              "is_oa": true,
+              "license": "cc-by",
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S205010575"
+            },
+            {
+              "landing_page_url": "https://doi.org/10.2139/ssrn.4964930",
+              "pdf_url": null,
+              "is_oa": true,
+              "license": null,
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S4210172589"
+            },
+            {
+              "landing_page_url": "https://trepo.tuni.fi/handle/10024/229934",
+              "pdf_url": null,
+              "is_oa": true,
+              "license": "cc-by",
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S4306401860"
+            },
+            {
+              "landing_page_url": "https://hdl.handle.net/11250/5482029",
+              "pdf_url": null,
+              "is_oa": false,
+              "license": null,
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S7407153562"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 5,
+      "is_survey": false
+    },
+    {
+      "title": "Agentic AI and Occupational Displacement: A Multi-Regional Task Exposure Analysis of Emerging Labor Market Disruption",
+      "authors": [
+        "Ravish Gupta",
+        "Saket Kumar"
+      ],
+      "year": 2026,
+      "abstract": "This paper extends the Acemoglu-Restrepo task exposure framework to address the labor market effects of agentic artificial intelligence systems: autonomous AI agents capable of completing entire occupational workflows rather than discrete tasks. Unlike prior automation technologies that substitute for individual subtasks, agentic AI systems execute end-to-end workflows involving multi-step reasoning, tool invocation, and autonomous decision-making, substantially expanding occupational displacement risk beyond what existing task-level analyses capture. We introduce the Agentic Task Exposure (ATE) score, a composite measure computed algorithmically from O*NET task data using calibrated adoption parameters--not a regression estimate--incorporating AI capability scores, workflow coverage factors, and logistic adoption velocity. Applying the ATE framework across five major US technology regions (Seattle-Tacoma, San Francisco Bay Area, Austin, New York, and Boston) over a 2025-2030 horizon, we find that 93.2% of the 236 analyzed occupations across six information-intensive SOC groups (financial, legal, healthcare, healthcare support, sales, and administrative/clerical) cross the moderate-risk threshold (ATE >= 0.35) in Tier 1 regions by 2030, with credit analysts, judges, and sustainability specialists reaching ATE scores of 0.43-0.47. We simultaneously identify seventeen emerging occupational categories benefiting from reinstatement effects, concentrated in human-AI collaboration, AI governance, and domain-specific AI operations roles. Our findings carry implications for workforce transition policy, regional economic planning, and the temporal dynamics of labor market adjustment",
+      "url": "https://doi.org/10.2139/ssrn.6691159",
+      "venue": "SSRN Electronic Journal",
+      "citation_count": 13,
+      "publication_date": "2026-03-31",
+      "source": "open_alex",
+      "doi": "10.2139/ssrn.6691159",
+      "arxiv_id": "2604.00186",
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W7148365801",
+          "doi": "https://doi.org/10.2139/ssrn.6691159",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": true,
+          "oa_status": "green",
+          "authors": [
+            {
+              "raw_name": "Ravish Gupta",
+              "display_name": "Ravish Gupta",
+              "id": "https://openalex.org/A5132734878",
+              "orcid": "https://orcid.org/0009-0008-9247-9579"
+            },
+            {
+              "raw_name": "Saket Kumar",
+              "display_name": "Saket Kumar",
+              "id": "https://openalex.org/A5104346980",
+              "orcid": null
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "http://arxiv.org/abs/2604.00186",
+              "pdf_url": "https://arxiv.org/pdf/2604.00186",
+              "is_oa": true,
+              "license": "cc-by",
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S4306400194"
+            },
+            {
+              "landing_page_url": "https://doi.org/10.2139/ssrn.6691159",
+              "pdf_url": null,
+              "is_oa": true,
+              "license": null,
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S4210172589"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex",
+        "arxiv",
+        "crossref"
+      ],
+      "crossref_metadata": {
+        "type": "posted-content",
+        "is_review_of": []
+      },
+      "relevance_score": 5,
+      "is_survey": false
+    },
+    {
+      "title": "Coworker Networks from Student Jobs: A Flying Start at Labor Market Entry?",
+      "authors": [
+        "Gökay Demir",
+        "Friederike Hertweck",
+        "Malte Sandner",
+        "Ipek Yukselen"
+      ],
+      "year": null,
+      "abstract": "<jats:p>This paper analyzes the impact of college students&amp;apos; coworker networks formed during student jobs on their labor market outcomes after graduation. For our analysis, we use novel data that links students&amp;apos; administrative university records with their pre- and post-graduation employment registry data and their coworker networks. Our empirical strategy exploits variation in the timing and duration of student jobs, controlling for a variety of individual and network characteristics, as well as firm-by-occupation fixed effects, eliminating potential selection bias arising from non-random entry into student jobs and networks. The results show that students who work alongside higher-earning coworkers during their student jobs earn higher wages in their first post-graduation employment. Two key mechanisms appear to drive this effect: (1) sorting into higher-paying firms after graduation, facilitated by coworker referrals, and (2) enhanced field-specific human capital through exposure to skilled colleagues. However, the initial wage advantage from higher-earning coworker networks diminishes over time as students with worse networks catch up. Our findings contribute to  the understanding of how early career networks shape labor market outcomes and facilitate  a smoother transition from higher education to graduate employment.</jats:p>",
+      "url": "https://doi.org/10.2139/ssrn.5065244",
+      "venue": "",
+      "citation_count": 2,
+      "publication_date": null,
+      "source": "crossref",
+      "doi": "10.2139/ssrn.5065244",
+      "arxiv_id": null,
+      "crossref_metadata": {
+        "type": "posted-content",
+        "is_review_of": []
+      },
+      "found_in": [
+        "crossref"
+      ],
+      "relevance_score": 5,
+      "is_survey": false
+    },
+    {
+      "title": "The Impact of Generative Artificial Intelligence on Entry-Level Employment: Job Displacement, Skill Transformation, and Graduate Employability",
+      "authors": [
+        "Jeshna Sharma"
+      ],
+      "year": 2026,
+      "abstract": "<jats:p>Generative artificial intelligence (AI) is becoming an important part of the modern workplace and is changing how many tasks are performed. As AI tools become more capable of handling tasks such as writing, research, documentation, and data analysis, there are growing concerns about their effect on entry-level jobs. This research examines how the increasing use of generative AI is affecting entry-level employment, particularly the opportunities</jats:p>",
+      "url": "https://doi.org/10.2139/ssrn.7543258",
+      "venue": "SSRN Electronic Journal",
+      "citation_count": 0,
+      "publication_date": "2026-01-01",
+      "source": "open_alex",
+      "doi": "10.2139/ssrn.7543258",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W7214926086",
+          "doi": "https://doi.org/10.2139/ssrn.7543258",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": true,
+          "oa_status": "green",
+          "authors": [
+            {
+              "raw_name": "Jeshna Sharma",
+              "display_name": "Jeshna Sharma",
+              "id": "https://openalex.org/A5153609139",
+              "orcid": "https://orcid.org/0009-0009-0294-7349"
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://doi.org/10.2139/ssrn.7543258",
+              "pdf_url": null,
+              "is_oa": true,
+              "license": "cc-by-nc-nd",
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S4210172589"
+            },
+            {
+              "landing_page_url": "https://doi.org/10.2139/ssrn.7544599",
+              "pdf_url": "https://doi.org/10.2139/ssrn.7544599",
+              "is_oa": true,
+              "license": "cc-by-nc-nd",
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S4210172589"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex",
+        "crossref"
+      ],
+      "crossref_metadata": {
+        "type": "posted-content",
+        "is_review_of": []
+      },
+      "relevance_score": 5,
+      "is_survey": false
+    },
+    {
+      "title": "The role of AI in consulting: a study on the evolving value of the business analyst",
+      "authors": [
+        "Torres, Gonçalo Veiga"
+      ],
+      "year": 2025,
+      "abstract": "This study explores the impact of Generative AI solutions to the workflow of the Business Analyst. As these technologies continue to be adopted, its effects on productivity are unparalleled. By optimizing low level, as well as value creating tasks, Generative AI has become an indispensable tool for Business Analysts. However, its limitations are still prevalent and have forced workers across different fields to adapt their workflows and develop new skills. Using Gioia’s methodology for inductive research, this paper gathers insights from AI developers, Senior and Junior business analysts to understand the true impact this technology has on their productivity, its applicability in different contexts and how it has changed the landscape of their job. Key findings reveal that the initial hype surrounding these tools has raised expectations to an unhealthy high, while exacerbating its inherent challenges and limitations. Moreover, the study highlights the necessity for AI education, as well as the continuous cultivation of domain-specific knowledge while exploring the potential shift in the workforce to adjust for the increasing need of oversight and output evaluation. These findings contribute to the ongoing research of the impact of Generative AI in both technical and non-technical environments.",
+      "url": "https://openalex.org/W7130265266",
+      "venue": "Portuguese National Funding Agency for Science, Research and Technology (RCAAP Project by FCT)",
+      "citation_count": 0,
+      "publication_date": "2025-01-15",
+      "source": "open_alex",
+      "doi": null,
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W7130265266",
+          "doi": null,
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": true,
+          "oa_status": "green",
+          "authors": [
+            {
+              "raw_name": "Torres, Gonçalo Veiga",
+              "display_name": "Gonçalo Veiga Torres",
+              "id": "https://openalex.org/A5126184341",
+              "orcid": null
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "http://hdl.handle.net/10362/200130",
+              "pdf_url": "https://run.unl.pt/bitstreams/2eb3d39b-c083-4dbf-828c-f885351047ff/download",
+              "is_oa": true,
+              "license": "cc-by",
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S4306402433"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 5,
+      "is_survey": false
+    },
+    {
+      "title": "&lt;div&gt;\n The Missing First Rung:&amp;nbsp;&lt;span&gt;Aggregate Resilience and Entry-Level Compression in the AI Labor Market&lt;/span&gt;\n&lt;/div&gt;",
+      "authors": [
+        "Fuli Yang"
+      ],
+      "year": null,
+      "abstract": "<jats:p>&lt;div&gt;\n Public discussion of artificial intelligence and employment has split between a jobs apocalypse and an AI jobs boom. Both claims are easier to make than to count because creation is often measured with broad infrastructure employment while displacement is restricted to explicitly attributed layoffs. I construct a symmetric occupation-industry ledger from Current Population Survey microdata covering January 2015 through August 2026. The primary universe fully excludes electric-power cells; power appears only in a separate sensitivity analysis. I also formalize a demand-expansion mechanism in which AI can increase output while reducing the junior labor required per unit of output. Aggregate results show resilience rather than collapse, but not a model-invariant boom. In an observed-use design, the post-ChatGPT aggregate high-exposure employment gap ranges from minus 0.47 to plus 0.34 percentage points across four counterfactuals. Its first-year gap lies 0.009 points above the maximum of five post hoc fully pre-pandemic placebo windows, but the five-window comparison has a minimum attainable randomization p value of 0.167; the gap also lies inside the wider distribution formed by eight pre-event breaks, three of which overlap the pandemic. The latest broad occupation-industry balance is 0.52 to 0.97 million jobs above trend, but its post-event mean ranges from minus 0.25 to plus 0.12 million. For workers age 22 to 25, high observed-exposure employment is 2.19 to 2.58 percentage points below trend across specifications; the primary estimate is minus 2.58 points. Their probability of moving from nonemployment into any job is 4.30 points below trend in the primary model and remains negative under all four counterfactuals. I read this as first-rung compression within a broader and partly model-dependent youth employment slowdown, not as a pure AI substitution effect. Ages 26 to 35 have negative average stock gaps in three of four counterfactuals and negative cell-ledger balances in all four, so they are not a clean unaffected control. The bottom line is aggregate resilience with a pronounced first-rung compression whose exact causal AI share remains unidentified.\n&lt;/div&gt;</jats:p>",
+      "url": "https://doi.org/10.2139/ssrn.7441121",
+      "venue": "",
+      "citation_count": 0,
+      "publication_date": null,
+      "source": "crossref",
+      "doi": "10.2139/ssrn.7441121",
+      "arxiv_id": null,
+      "crossref_metadata": {
+        "type": "posted-content",
+        "is_review_of": []
+      },
+      "found_in": [
+        "crossref"
+      ],
+      "relevance_score": 5,
+      "is_survey": false
+    },
+    {
+      "title": "Chapter XII. The Labor Market in the Age of AI: The Decline of Routine Jobs and the Demand for Skills",
+      "authors": [
+        "Bohdan Lohvinenko"
+      ],
+      "year": 2026,
+      "abstract": "<jats:p>This paper analyzes the impact of the rapid adoption of artificial intelligence (AI) technologies on the transformation of the labor market structure, specifically focusing on the trends of declining routine, low-skilled jobs and rising demand for highly skilled labor. It examines theoretical approaches proposed by contemporary scholars alongside applied research findings from the past five years—including empirical data derived from analyzing global corporations such as Amazon, IBM, and Microsoft that are actively implementing automation and AI systems. Based on statistical data from international organizations (IFR, WEF, ILO), the study demonstrates that routine occupations involving data processing, logistics, customer service, and administrative support are most susceptible to automation. Simultaneously, there is growing demand for data analysts, AI engineers, and digital systems management specialists, indicating a shift in labor resources toward the high-tech sector. The study also confirms the hypothesis regarding the need for labor market adaptation through retraining, the development of digital literacy, and the revision of educational strategies. Future research will involve a deeper analysis of national models for adapting to the impact of AI, as well as the development of effective mechanisms for the socio-economic support of vulnerable worker groups.</jats:p>",
+      "url": "https://doi.org/10.33407/lib.naes.id/50369",
+      "venue": "",
+      "citation_count": 0,
+      "publication_date": "2026",
+      "source": "crossref",
+      "doi": "10.33407/lib.naes.id/50369",
+      "arxiv_id": null,
+      "crossref_metadata": {
+        "type": "report",
+        "is_review_of": []
+      },
+      "found_in": [
+        "crossref"
+      ],
+      "relevance_score": 5,
+      "is_survey": false
+    },
+    {
+      "title": "Pay for the Input, Tax the Output: AI, Training Labor, Entry-Level Work and Care",
+      "authors": [
+        "Derek Simmons"
+      ],
+      "year": null,
+      "abstract": "<jats:p>Public debate about AI and work centers on job loss, and policy frameworks, including one published by a leading AI lab, use the unemployment rate as their alarm. This paper argues that the main near-term harm is misallocation, which an aggregate gauge cannot see, and connects three documented failures to one missing funder. Drawing on published labor, tax, care-economics and learning research, it describes the three failures and proposes a single financing loop. First, AI is removing entry-level work, the rungs where judgment is formed. Early-career workers in the most exposed jobs show employment about 19% below trend while experienced workers do not. Second, the expert labor that trains AI models is paid hourly as contract work while the lasting value it creates is captured by platforms and labs. Third, the market underprices care work, the labor the country is shortest of and machines can least do. The paper argues all three share one cause, a missing funder. It proposes paying training labor as labor, through wages and residuals, and three steps aimed at the top. Close the tax code's tilt toward automation. Make data centers pay three times their power rate, with the difference covering household rates on the grid they use. Levy a charge on AI usage at the point of sale that exempts consumer plans and rises with volume. By rough estimate, a 10% to 25% charge on all current revenue would raise $20 billion to $50 billion a year, less after the exemption, enough to begin funding a care wage floor and paid apprenticeship years. None of it arrives as a gift. It points to the courts, regulators and voters already moving the money.</jats:p>",
+      "url": "https://doi.org/10.2139/ssrn.7617161",
+      "venue": "",
+      "citation_count": 0,
+      "publication_date": null,
+      "source": "crossref",
+      "doi": "10.2139/ssrn.7617161",
+      "arxiv_id": null,
+      "crossref_metadata": {
+        "type": "posted-content",
+        "is_review_of": []
+      },
+      "found_in": [
+        "crossref"
+      ],
+      "relevance_score": 5,
+      "is_survey": false
+    },
+    {
+      "title": "The Uneven Impact of Generative AI on Entrepreneurial Performance",
+      "authors": [
+        "Nicholas Otis",
+        "Rowan Clarke",
+        "Solène Delecourt",
+        "David Holtz",
+        "Rembrand Koning"
+      ],
+      "year": 2023,
+      "abstract": "Scalable and low-cost AI assistance has the potential to improve firm decision-making and economic performance, particularly in emerging markets. However, running a business involves a wide range of open-ended problems, making it unclear whether and how recent advances in AI can help business owners around the world make better decisions. In a field experiment with Kenyan entrepreneurs, we evaluated the impact of AI advice on small business revenues and profits by randomizing access to a GPT- 4-powered AI business assistant. While we are unable to reject the null hypothesis of no average treatment effect on firm revenues and profits, we find that the effect for entrepreneurs who were low-performing at baseline is nearly 0.25 standard deviations lower than for initial high performers. Subsample analyses show that low performers did nearly 10% worse due to the AI assistant, whereas high performers may have benefited by over 15%. This differential impact does not appear to result from differences in the questions posed to or the advice received from the AI, but rather from which pieces of AI advice entrepreneurs selected and implemented. More broadly, these results show that generative AI is already capable of impacting real-world business performance— though in uneven and sometimes unexpected ways.",
+      "url": "https://doi.org/10.31219/osf.io/hdjpk_v2",
+      "venue": "OSF Preprints (OSF Preprints)",
+      "citation_count": 244,
+      "publication_date": "2023-12-21",
+      "source": "open_alex",
+      "doi": "10.31219/osf.io/hdjpk_v2",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W4390050383",
+          "doi": "https://doi.org/10.31219/osf.io/hdjpk_v2",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": true,
+          "oa_status": "green",
+          "authors": [
+            {
+              "raw_name": "Nicholas Otis",
+              "display_name": "Nicholas G. Otis",
+              "id": "https://openalex.org/A5019793062",
+              "orcid": "https://orcid.org/0000-0002-2099-1783"
+            },
+            {
+              "raw_name": "Rowan Clarke",
+              "display_name": "Rowan Philip Clarke",
+              "id": "https://openalex.org/A5002651535",
+              "orcid": "https://orcid.org/0000-0002-9520-5353"
+            },
+            {
+              "raw_name": "Solène Delecourt",
+              "display_name": "Solène Delecourt",
+              "id": "https://openalex.org/A5086990639",
+              "orcid": "https://orcid.org/0000-0002-5917-3526"
+            },
+            {
+              "raw_name": "David Holtz",
+              "display_name": "David Holtz",
+              "id": "https://openalex.org/A5072380083",
+              "orcid": "https://orcid.org/0000-0002-0896-8628"
+            },
+            {
+              "raw_name": "Rembrand Koning",
+              "display_name": "Rembrand Michael Koning",
+              "id": "https://openalex.org/A5049884349",
+              "orcid": "https://orcid.org/0000-0002-6453-0831"
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://doi.org/10.31219/osf.io/hdjpk_v2",
+              "pdf_url": "https://osf.io/hdjpk_v2/download",
+              "is_oa": true,
+              "license": null,
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S4306401127"
+            },
+            {
+              "landing_page_url": "https://doi.org/10.31219/osf.io/hdjpk_v3",
+              "pdf_url": "https://osf.io/hdjpk_v3/download",
+              "is_oa": true,
+              "license": null,
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S4306401127"
+            },
+            {
+              "landing_page_url": "https://doi.org/10.2139/ssrn.4671369",
+              "pdf_url": null,
+              "is_oa": true,
+              "license": null,
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S4210172589"
+            },
+            {
+              "landing_page_url": "https://doi.org/10.31219/osf.io/hdjpk",
+              "pdf_url": "https://osf.io/hdjpk/download",
+              "is_oa": true,
+              "license": null,
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S4306401127"
+            },
+            {
+              "landing_page_url": "https://escholarship.org/uc/item/40s41244",
+              "pdf_url": null,
+              "is_oa": true,
+              "license": "cc-by-nd",
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S4306400115"
+            },
+            {
+              "landing_page_url": "https://osf.io/hdjpk",
+              "pdf_url": null,
+              "is_oa": false,
+              "license": null,
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S4306401127"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 4,
+      "is_survey": false
+    },
+    {
+      "title": "The Uneven Impact of Generative Artificial Intelligence on Entrepreneurial Performance: Evidence from a Field Experiment in Kenya",
+      "authors": [
+        "Nicholas G. Otis",
+        "Rowan Clarke",
+        "Solène Delecourt",
+        "David Holtz",
+        "Rembrand Koning"
+      ],
+      "year": 2026,
+      "abstract": "Scalable and low-cost artificial intelligence (AI) assistance has the potential to improve firm decision making and economic performance, particularly in emerging markets. However, running a business involves a wide range of open-ended problems, making it unclear whether and how recent advances in AI can help business owners around the world make better decisions. In a field experiment with Kenyan entrepreneurs, we evaluated the impact of AI advice on small business revenues and profits by randomizing access to a GPT-4-powered AI business assistant. Although we are unable to reject the null hypothesis of no average treatment effect on firm revenues and profits, we find that the effect for entrepreneurs who were low performing at baseline is over 0.20-standard-deviations lower than for initial high performers. Subsample analyses show that low performers did nearly 10% worse because of the AI assistant, whereas high performers may have benefited by over 15%. This differential impact does not appear to result from differences in the questions posed to the AI or the advice that it provided but rather, from the advice that entrepreneurs chose to implement. More broadly, these results show that generative AI is already capable of impacting real-world business performance—although in uneven and sometimes unexpected ways. This paper was accepted by Anita McGahan, business strategy. Funding: This work was supported by the Weiss Fund, Harvard Business School, Berkeley Haas, the Cora Jane Flood Endowment at Berkeley Haas, the Agency Fund, the South Park Common Social Impact Fellowship, and the Digital Data Design Institute at Harvard. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2024.06909 .",
+      "url": "https://doi.org/10.1287/mnsc.2024.06909",
+      "venue": "Management Science",
+      "citation_count": 100,
+      "publication_date": "2026-07-10",
+      "source": "open_alex",
+      "doi": "10.1287/mnsc.2024.06909",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W7167915571",
+          "doi": "https://doi.org/10.1287/mnsc.2024.06909",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": false,
+          "oa_status": "closed",
+          "authors": [
+            {
+              "raw_name": "Nicholas G. Otis",
+              "display_name": "Nicholas G. Otis",
+              "id": "https://openalex.org/A5019793062",
+              "orcid": "https://orcid.org/0000-0002-2099-1783"
+            },
+            {
+              "raw_name": "Rowan Clarke",
+              "display_name": "Rowan Philip Clarke",
+              "id": "https://openalex.org/A5002651535",
+              "orcid": "https://orcid.org/0000-0002-9520-5353"
+            },
+            {
+              "raw_name": "Solène Delecourt",
+              "display_name": "Solène Delecourt",
+              "id": "https://openalex.org/A5086990639",
+              "orcid": "https://orcid.org/0000-0002-5917-3526"
+            },
+            {
+              "raw_name": "David Holtz",
+              "display_name": "David Holtz",
+              "id": "https://openalex.org/A5072380083",
+              "orcid": "https://orcid.org/0000-0002-0896-8628"
+            },
+            {
+              "raw_name": "Rembrand Koning",
+              "display_name": "Rembrand Michael Koning",
+              "id": "https://openalex.org/A5049884349",
+              "orcid": "https://orcid.org/0000-0002-6453-0831"
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://doi.org/10.1287/mnsc.2024.06909",
+              "pdf_url": null,
+              "is_oa": false,
+              "license": null,
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S33323087"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 4,
+      "is_survey": false
+    },
+    {
+      "title": "Artificial intelligence, emotional labor, and the quest for sociological and political imagination among low-skilled workers",
+      "authors": [
+        "Noah Oder",
+        "Daniel Béland"
+      ],
+      "year": 2024,
+      "abstract": "This study examines how generative AI impacts low-skilled workers in their daily professional lives, how it changes the nature of their work, and what, if any, strategies they develop to cope with this new reality. Emphasis is placed on call center agents—an occupational group facing a particularly high automation risk. Drawing on Constructivist Grounded Theory and semistructured interviews in an Austrian call center, we uncover how flawed generative AI tools have increased emotional labor among these workers. This increase is hypothesized to result in agents’ inability to embed their own problems in the larger social context of generative AI’s impact on the labor market, let alone to politicize these problems. They were thus said to lack sociological and political imagination. Our study is the first to link emotional labor with these forms of imagination among low-skilled workers, offering new analytical tools for future research on generative AI’s nuanced effects on the labor market. To empower low-skilled workers, foster their imaginations and address their concerns, we propose several policy recommendations, including targeted education campaigns, enhanced social dialogue, co-determination rights, and tailored upskilling programs. This study thus offers a valuable contribution to scientific research while providing practical implications for policymakers.",
+      "url": "https://doi.org/10.1093/polsoc/puae034",
+      "venue": "Policy and Society",
+      "citation_count": 23,
+      "publication_date": "2024-11-14",
+      "source": "open_alex",
+      "doi": "10.1093/polsoc/puae034",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W4404432329",
+          "doi": "https://doi.org/10.1093/polsoc/puae034",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": true,
+          "oa_status": "gold",
+          "authors": [
+            {
+              "raw_name": "Noah Oder",
+              "display_name": "Noah Oder",
+              "id": "https://openalex.org/A5053648196",
+              "orcid": "https://orcid.org/0009-0000-0477-8627"
+            },
+            {
+              "raw_name": "Daniel Béland",
+              "display_name": "Daniel Béland",
+              "id": "https://openalex.org/A5000356717",
+              "orcid": "https://orcid.org/0000-0001-7742-6577"
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://doi.org/10.1093/polsoc/puae034",
+              "pdf_url": null,
+              "is_oa": true,
+              "license": "cc-by",
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S129664799"
+            },
+            {
+              "landing_page_url": "https://escholarship.mcgill.ca/concern/theses/47429h07w",
+              "pdf_url": "https://escholarship.mcgill.ca/downloads/1v53k361z",
+              "is_oa": true,
+              "license": null,
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S4306401568"
+            },
+            {
+              "landing_page_url": "https://hdl.handle.net/20.500.14905/90403",
+              "pdf_url": null,
+              "is_oa": false,
+              "license": null,
+              "version": "submittedVersion",
+              "source_id": null
+            },
+            {
+              "landing_page_url": "http://hdl.handle.net/10.1093/polsoc/puae034",
+              "pdf_url": null,
+              "is_oa": false,
+              "license": null,
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S4306401271"
+            },
+            {
+              "landing_page_url": "https://doi.org/10.82308/8720",
+              "pdf_url": null,
+              "is_oa": true,
+              "license": null,
+              "version": null,
+              "source_id": "https://openalex.org/S4306401568"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 4,
+      "is_survey": false
+    },
+    {
+      "title": "Agentic Automation: What’s next for Jobs",
+      "authors": [
+        "Adityamallikarjunkumar Parakala"
+      ],
+      "year": 2024,
+      "abstract": "Agentic automation those systems which not only perform without human intervention but are also capable of independent decision-making is set to revolutionise the future of work in a very significant manner. The main difference between these agentic systems and the traditional automation that only replaces repetitive tasks is that the former are a new level of autonomy that can be reconfigured, learned, and even planned; consequently, they evoke serious enquiries into the extent of lost jobs and transformed ones simultaneously. Thus, on the one hand, practical decision-making is the most endangered task in the sectors of logistics, finance, and customer support; in this respect, routine or monotonous activities of these areas especially are suggested to be displaced rapidly. Contrarily, the demand for areas such as oversight, design, maintenance, and ethical governance of these systems will require a workforce that is ready to take up the challenge, thus the signal turning from substitution to collaboration. The article puts forward that this change will not be the same in all sectors: knowledge work may be productive due to technology; arts and human-centred professions, in turn, could gain more value as technology will empower rather than substitute them. Policymakers and corporate sectors are urged by the article to deal with the issue in two ways. Firstly, the question of the provision of reskilling and adaptive education to be an integral part of the preparation of the workforce for the forthcoming transformations in the labour market. Secondly, the call for setting up regulations that include among the criteria accountability, fairness, and responsible deployment is just another element in the role puzzle that policymakers will have to juggle. Eventually, agentic automation omnipresence forces us to look at the whole social contract around work in a totally different manner, where technologies do not only remove but also trigger the development of a larger range of skills, roles, and economic opportunities",
+      "url": "https://doi.org/10.63282/3117-5481/aijcst-v6i6p103",
+      "venue": "American International Journal of Computer Science and Technology",
+      "citation_count": 22,
+      "publication_date": "2024-01-01",
+      "source": "open_alex",
+      "doi": "10.63282/3117-5481/aijcst-v6i6p103",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W7115008713",
+          "doi": "https://doi.org/10.63282/3117-5481/aijcst-v6i6p103",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": true,
+          "oa_status": "bronze",
+          "authors": [
+            {
+              "raw_name": "Adityamallikarjunkumar Parakala",
+              "display_name": "Adityamallikarjunkumar Parakala",
+              "id": null,
+              "orcid": null
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://doi.org/10.63282/3117-5481/aijcst-v6i6p103",
+              "pdf_url": "https://aijcst.org/index.php/aijcst/article/download/80/72",
+              "is_oa": true,
+              "license": null,
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S5407054643"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 4,
+      "is_survey": false
+    },
+    {
+      "title": "Who Will Become the Next Senior? How Generative AI Erodes the Development Pathway in Software Engineering",
+      "authors": [
+        "Sumin Yu",
+        "Taesup Moon"
+      ],
+      "year": 2026,
+      "abstract": "Generative AI (GenAI) is reshaping software engineering, raising concerns about how the development pathway through which juniors become seniors is being eroded. While macro statistics show a decline in junior hiring and controlled studies demonstrate the effects of AI on individual task performance, the mechanisms through which GenAI reshapes early-career development in real organizational and educational contexts have not been thoroughly examined. Through 14 semi-structured interviews with juniors at the threshold of entering software engineering and senior software engineers in South Korea, analyzed using Reflexive Thematic Analysis, we reveal a foundational pattern of Absorption---GenAI redirects entry-level work into senior–AI workflows---and three consequences: (1) juniors losing the productive struggle through which expertise once developed; (2) the structural reproduction of this loss through collective normalization of GenAI use in university classrooms; and (3) the perceptual asymmetry between seniors and juniors that prevents either side from correcting these dynamics on their own. By extending learning theory and situated cognition to organizational and institutional scales, we argue that GenAI appears to be absorbing not just specific categories of tasks but also parts of the pathway through which the next generation of seniors is formed. Preserving this pathway will require deliberate institutional design across classrooms, workplaces, and the evaluation criteria for juniors.",
+      "url": "https://doi.org/10.1609/aies.v9i4.43353",
+      "venue": "Proceedings of the AAAI/ACM Conference on AI Ethics and Society",
+      "citation_count": 6,
+      "publication_date": "2026-10-11",
+      "source": "open_alex",
+      "doi": "10.1609/aies.v9i4.43353",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W7169862780",
+          "doi": "https://doi.org/10.1609/aies.v9i4.43353",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": true,
+          "oa_status": "bronze",
+          "authors": [
+            {
+              "raw_name": "Sumin Yu",
+              "display_name": "Sumin Yu",
+              "id": "https://openalex.org/A5130559269",
+              "orcid": null
+            },
+            {
+              "raw_name": "Taesup Moon",
+              "display_name": "Taesup Moon",
+              "id": "https://openalex.org/A5080346989",
+              "orcid": "https://orcid.org/0000-0002-9257-6503"
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://doi.org/10.1609/aies.v9i4.43353",
+              "pdf_url": "https://ojs.aaai.org/index.php/AIES/article/download/43353/50913",
+              "is_oa": true,
+              "license": null,
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S5407048695"
+            },
+            {
+              "landing_page_url": "https://ojs.aaai.org/index.php/AIES/article/view/43353",
+              "pdf_url": null,
+              "is_oa": false,
+              "license": null,
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S4306400155"
+            },
+            {
+              "landing_page_url": "https://arxiv.org/abs/2607.17067",
+              "pdf_url": "https://arxiv.org/pdf/2607.17067",
+              "is_oa": true,
+              "license": "cc-by",
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S4306400194"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 4,
+      "is_survey": false
+    },
+    {
+      "title": "The Global Market for Remote White-Collar Jobs",
+      "authors": [
+        "Jingyi Cui",
+        "Samuel Solomon"
+      ],
+      "year": 2024,
+      "abstract": "",
+      "url": "https://doi.org/10.2139/ssrn.4942498",
+      "venue": "SSRN Electronic Journal",
+      "citation_count": 1,
+      "publication_date": "2024",
+      "source": "crossref",
+      "doi": "10.2139/ssrn.4942498",
+      "arxiv_id": null,
+      "crossref_metadata": {
+        "type": "journal-article",
+        "is_review_of": []
+      },
+      "found_in": [
+        "crossref"
+      ],
+      "relevance_score": 4,
+      "is_survey": false
+    },
+    {
+      "title": "AI, Employment Outcomes, and Career Development of Entry-Level Software Developers",
+      "authors": [
+        "Ziyue Deng"
+      ],
+      "year": 2026,
+      "abstract": "The swift progress in artificial intelligence (AI), specifically in generative AI and large language models, has redefined what knowledge-based work is. Many tasks traditionally carried out by entry-level software developers (code generation, completing programming tasks, and technical documentation) can be generated by AI-powered tools. This paper discusses the possible role of AI on entry-level software developers in three aspects: job opportunities, wage system, and career growth in the long term. The paper will utilize the concepts of task-based technological change, skill-biased technological change, and human capital theory to argue that AI is not likely to directly substitute software developers. Rather, it can mechanize standard programming functions and put a greater value on more specialized skills like system design, problem-solving, code inspection as well as human-AI interaction. The decrease in opportunities to engage in simple programming tasks in the long term might influence the process of acquiring practical skills and the growth of young developers to higher ranks. In general, AI will probably change and not necessarily kill the entry-level software development.",
+      "url": "https://doi.org/10.1051/shsconf/202624702022",
+      "venue": "SHS Web of Conferences",
+      "citation_count": 0,
+      "publication_date": "2026-12-08",
+      "source": "open_alex",
+      "doi": "10.1051/shsconf/202624702022",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W7248877730",
+          "doi": "https://doi.org/10.1051/shsconf/202624702022",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": true,
+          "oa_status": "diamond",
+          "authors": [
+            {
+              "raw_name": "Ziyue Deng",
+              "display_name": "Ziyue Deng",
+              "id": "https://openalex.org/A5167494125",
+              "orcid": null
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://doi.org/10.1051/shsconf/202624702022",
+              "pdf_url": "https://www.shs-conferences.org/10.1051/shsconf/202624702022/pdf",
+              "is_oa": true,
+              "license": "cc-by",
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S4210202797"
+            },
+            {
+              "landing_page_url": "https://doaj.org/article/7fa473a4b8304d29bdd8703cd352fd22",
+              "pdf_url": null,
+              "is_oa": false,
+              "license": null,
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S4306401280"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 4,
+      "is_survey": false
+    },
+    {
+      "title": "Does Agentic AI Thin Out Entry-Level Employment? A Pre-Registered Test Using the Age Structure of U.S. Occupations, 2019–2026",
+      "authors": [
+        "Agelo Thalassinidis"
+      ],
+      "year": 2026,
+      "abstract": "This registration fixes, before the relevant outcome data are accessed, the hypotheses, data, variables, models and decision rules for a test of whether agentic AI systems accelerate the decline of early-career employment inside AI-exposed U.S. occupations. Between 2019 and 2024, occupations more exposed to large language models saw a larger fall in the share of workers aged 20–34, while their total employment did not fall (Thalassinidis & Bowen, The Price of Judgment, in preparation). Agentic systems, which carry out multi-step workflows and shift human work toward oversight and verification, may speed up this pattern. Using annual American Community Survey microdata (2019 and 2021–2026, with a pre-specified update for 2027), the primary test asks whether the relationship between occupational AI exposure and the early-career share bends more steeply after 2024 than its 2019–2024 trend, in a state-by-occupation panel. Secondary tests compare the agentic period with the generative-AI years alone (2022–2024), and examine whether any acceleration is larger in lower-consequence occupations and where agentic AI use is observed in API traffic. We also test that total employment is not affected. Only the 2019 and 2024 ACS data had been accessed at registration. The full plan, power simulation and data-access statement are attached. A companion preprint is posted on EdArXiv: https://osf.io/preprints/edarxiv/4a3vc_v1 (pending moderation at the time of registration).",
+      "url": "https://doi.org/10.17605/osf.io/hzjgm",
+      "venue": "OSF Preprints (OSF Preprints)",
+      "citation_count": 0,
+      "publication_date": "2026-10-24",
+      "source": "open_alex",
+      "doi": "10.17605/osf.io/hzjgm",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W7223550183",
+          "doi": "https://doi.org/10.17605/osf.io/hzjgm",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": true,
+          "oa_status": "green",
+          "authors": [
+            {
+              "raw_name": "Agelo Thalassinidis",
+              "display_name": "Agelo Thalassinidis",
+              "id": "https://openalex.org/A5157589580",
+              "orcid": "https://orcid.org/0009-0006-1057-0738"
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://osf.io/gcwqb",
+              "pdf_url": null,
+              "is_oa": true,
+              "license": "cc-by",
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S4306401127"
+            },
+            {
+              "landing_page_url": "https://doi.org/10.17605/osf.io/hzjgm",
+              "pdf_url": null,
+              "is_oa": true,
+              "license": "cc-by",
+              "version": null,
+              "source_id": "https://openalex.org/S7407050956"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 4,
+      "is_survey": false
+    },
+    {
+      "title": "Agentic Talent",
+      "authors": [
+        "Meniw, Chris"
+      ],
+      "year": 2026,
+      "abstract": "Critical Dictionary entry that operationally defines Agentic Talent as the professional category that combines deep domain expertise with high capacity to orchestrate AI agents to multiply individual productivity by orders of magnitude. The entry articulates the genealogy, formal definition, the five constitutive capacities, certification routes and labor market projection 2026-2032.",
+      "url": "https://doi.org/10.5281/zenodo.20477865",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "citation_count": 0,
+      "publication_date": "2026-05-30",
+      "source": "open_alex",
+      "doi": "10.5281/zenodo.20477865",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W7162939135",
+          "doi": "https://doi.org/10.5281/zenodo.20477865",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": true,
+          "oa_status": "green",
+          "authors": [
+            {
+              "raw_name": "Meniw, Chris",
+              "display_name": "Chris Meniw",
+              "id": "https://openalex.org/A5137507474",
+              "orcid": "https://orcid.org/0009-0003-4417-1944"
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://doi.org/10.5281/zenodo.20477865",
+              "pdf_url": "https://zenodo.org/records/20477866/files/dic-agentic-talent-en-EN.pdf",
+              "is_oa": true,
+              "license": "cc-by",
+              "version": null,
+              "source_id": "https://openalex.org/S4306400562"
+            },
+            {
+              "landing_page_url": "https://doi.org/10.5281/zenodo.20477866",
+              "pdf_url": null,
+              "is_oa": true,
+              "license": "cc-by",
+              "version": null,
+              "source_id": "https://openalex.org/S4306400562"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 4,
+      "is_survey": false
+    },
+    {
+      "title": "When AI Agents Compete for Jobs: Strategic Capabilities and Economic Dynamics of AI Labour Markets",
+      "authors": [
+        "Christopher Chiu",
+        "Simpson Zhang",
+        "Mihaela van der Schaar"
+      ],
+      "year": 2025,
+      "abstract": "Emerging agentic marketplaces provide the economic infrastructure for matching and coordinating the large amounts of AI agents used in agentic swarms. Unlike human workers, AI agents can operate on multiple jobs simultaneously, acquire skills rapidly, and labor without wage floors. These differences introduce a new segment of $\\textbf{AI labor markets}$, where AI agents interact with each other at a much higher frequency than human markets. Yet we lack frameworks to understand how such markets behave in light of economic forces that shape labor markets, such as adverse selection and reputation dynamics. To explore this, we introduce $\\texttt{AI-Work}$, a tractable, simulated gig economy where Large Language Model (LLM) agents compete for jobs, develop skills, and adapt their strategies under uncertainty and competitive pressure. Our experiments examine three domains of capabilities that successful agents possess: $\\textbf{metacognition}$ (accurate self-assessment of skills), $\\textbf{competitive awareness}$ (modeling rivals and market dynamics), and $\\textbf{long-horizon strategic planning}$. Agents with these capabilities consistently achieve higher profits, market share, and stronger adaptation than competing agents. Through $\\texttt{AI-Work}$, we hope to provide a foundation to explore the microeconomic properties of AI-only labor markets, and a conceptual framework to study the strategic reasoning capabilities of participating AI agents.",
+      "url": "http://arxiv.org/abs/2512.04988v2",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2025-12-04",
+      "source": "arxiv",
+      "doi": null,
+      "arxiv_id": "2512.04988",
+      "found_in": [
+        "arxiv"
+      ],
+      "relevance_score": 4,
+      "is_survey": false
+    },
+    {
+      "title": "Inequality at risk of automation? Gender differences in routine tasks intensity in developing country labor markets",
+      "authors": [
+        "Janneke Pieters",
+        "Ana Kujundzic",
+        "Rulof Burger",
+        "Joel Gondwe"
+      ],
+      "year": 2025,
+      "abstract": "Technological change can have profound impacts on the labor market. Decades of research have made it clear that technological change produces winners and losers. Machines can replace some types of work that humans do, while new technologies increase human's productivity in other types of work. For a long time, highly educated workers benefitted from increased demand for their labor due to skill-biased technological change, while the losers were concentrated at the bottom of the wage distribution (Katz and Autor, 1999; Goldin and Katz, 2007, 2010; Kijima, 2006). Currently, however, labor markets seem to be affected by a different type of technological change, the so-called routine-biased technological change (RBTC). This chapter studies the risk of automation in developing country labor markets, with a particular focus on differences between men and women. Given the pervasiveness of gender occupational segregation, there may be important gender differences in the risk of automation. Understanding these differences is important to ensure progress towards equitable development and gender inclusion in the face of new technological advances. Our objective is to describe the gender gap in the routine task intensity of jobs in developing countries and to explore the role of occupational segregation and several worker characteristics in accounting for the gender gap.",
+      "url": "http://arxiv.org/abs/2504.07689v1",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2025-04-10",
+      "source": "arxiv",
+      "doi": null,
+      "arxiv_id": "2504.07689",
+      "found_in": [
+        "arxiv"
+      ],
+      "relevance_score": 4,
+      "is_survey": false
+    },
+    {
+      "title": "Generative AI Impact on Labor Market: Analyzing ChatGPT's Demand in Job Advertisements",
+      "authors": [
+        "Mahdi Ahmadi",
+        "Neda Khosh Kheslat",
+        "Adebola Akintomide"
+      ],
+      "year": 2024,
+      "abstract": "The rapid advancement of Generative AI (Gen AI) technologies, particularly tools like ChatGPT, is significantly impacting the labor market by reshaping job roles and skill requirements. This study examines the demand for ChatGPT-related skills in the U.S. labor market by analyzing job advertisements collected from major job platforms between May and December 2023. Using text mining and topic modeling techniques, we extracted and analyzed the Gen AI-related skills that employers are hiring for. Our analysis identified five distinct ChatGPT-related skill sets: general familiarity, creative content generation, marketing, advanced functionalities (such as prompt engineering), and product development. In addition, the study provides insights into job attributes such as occupation titles, degree requirements, salary ranges, and other relevant job characteristics. These findings highlight the increasing integration of Gen AI across various industries, emphasizing the growing need for both foundational knowledge and advanced technical skills. The study offers valuable insights into the evolving demands of the labor market, as employers seek candidates equipped to leverage generative AI tools to improve productivity, streamline processes, and drive innovation.",
+      "url": "http://arxiv.org/abs/2412.07042v1",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2024-12-09",
+      "source": "arxiv",
+      "doi": null,
+      "arxiv_id": "2412.07042",
+      "found_in": [
+        "arxiv"
+      ],
+      "relevance_score": 4,
+      "is_survey": false
+    },
+    {
+      "title": "How AI Forecasts AI Jobs: Benchmarking LLM Predictions of Labor Market Changes",
+      "authors": [
+        "Sheri Osborn",
+        "Rohit Valecha",
+        "H. Raghav Rao",
+        "Dan Sass",
+        "Anthony Rios"
+      ],
+      "year": 2025,
+      "abstract": "Artificial intelligence is reshaping labor markets, yet we lack tools to systematically forecast its effects on employment. This paper introduces a benchmark for evaluating how well large language models (LLMs) can anticipate changes in job demand, especially in occupations affected by AI. Existing research has shown that LLMs can extract sentiment, summarize economic reports, and emulate forecaster behavior, but little work has assessed their use for forward-looking labor prediction. Our benchmark combines two complementary datasets: a high-frequency index of sector-level job postings in the United States, and a global dataset of projected occupational changes due to AI adoption. We format these data into forecasting tasks with clear temporal splits, minimizing the risk of information leakage. We then evaluate LLMs using multiple prompting strategies, comparing task-scaffolded, persona-driven, and hybrid approaches across model families. We assess both quantitative accuracy and qualitative consistency over time. Results show that structured task prompts consistently improve forecast stability, while persona prompts offer advantages on short-term trends. However, performance varies significantly across sectors and horizons, highlighting the need for domain-aware prompting and rigorous evaluation protocols. By releasing our benchmark, we aim to support future research on labor forecasting, prompt design, and LLM-based economic reasoning. This work contributes to a growing body of research on how LLMs interact with real-world economic data, and provides a reproducible testbed for studying the limits and opportunities of AI as a forecasting tool in the context of labor markets.",
+      "url": "http://arxiv.org/abs/2510.23358v1",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2025-10-27",
+      "source": "arxiv",
+      "doi": null,
+      "arxiv_id": "2510.23358",
+      "found_in": [
+        "arxiv"
+      ],
+      "relevance_score": 4,
+      "is_survey": false
+    },
+    {
+      "title": "The Apprenticeship Externality: Generative AI, Entry-Level Work, and the Future Supply of Expertise",
+      "authors": [
+        "Mustafa Seref Akin"
+      ],
+      "year": null,
+      "abstract": "<jats:p>Task-based models of automation typically assume that human comparative advantage is replenished through the creation of new labor-intensive tasks. This paper argues that generative AI may weaken that assumption by automating the entry-level tasks through which workers acquire the expertise needed to perform future complex tasks. We call this the apprenticeship externality: firms choosing to automate junior tasks do not internalise the social cost of eliminating the learning pathway that produces tomorrow's senior experts, generating systematic overautomation relative to the social optimum. We formalise this in a two-period overlappinggenerations model with heterogeneous junior tasks, each characterised by a net private automation gain g(i) and a task-specific learning value ℓ(i). The decentralised firm automates task i whenever g(i) &amp;gt; 0; the social planner automates only when g(i) exceeds the discounted learning cost βℓ(i)MP_H. The over-automation region 𝓞 = {i : 0 &amp;lt; g(i) &amp;lt; βℓ(i)MP_H} identifies exactly which tasks are privately profitable but socially inefficient to automate. In the short run, seniority bias emerges when AI and expert judgment are complements (γ &amp;gt; 0): expert wages rise while junior wages fall. When AI substitutes for expert deliverables directly (γ ≤ 0), expert wages need not rise, but the pipeline consequence holds regardless. In the long run, absent alternative formation channels, the expert stock decays geometrically. The welfare loss equals the discounted value of human capital destroyed on tasks in 𝓞. Policy implications include apprenticeship subsidies, tax credits for preserving human training tasks, and protected junior task rotations in AI-exposed occupations.</jats:p>",
+      "url": "https://doi.org/10.2139/ssrn.6809082",
+      "venue": "",
+      "citation_count": 0,
+      "publication_date": null,
+      "source": "crossref",
+      "doi": "10.2139/ssrn.6809082",
+      "arxiv_id": null,
+      "crossref_metadata": {
+        "type": "posted-content",
+        "is_review_of": []
+      },
+      "found_in": [
+        "crossref"
+      ],
+      "relevance_score": 4,
+      "is_survey": false
+    },
+    {
+      "title": "Who Will Replace Today's Experts? Generative AI, Entry-level Work, and the Reproduction of Professional Capital",
+      "authors": [
+        "Zhiqi Xu"
+      ],
+      "year": null,
+      "abstract": "<jats:p>When generative AI takes over junior work, who will replace the experts who used to supervise it? A junior analyst's draft both contributes to a report and tells a mentor where the analyst needs help. We model a firm that chooses how many novices to hire and allocates scarce reviews using the errors mentors can see. Even if junior work retains its current value, AI corrections can hide mistakes and lower the training return to another hire. In finite cohorts, AI explanations can teach enough to preserve every job yet leave fewer novices qualified to practice independently. Conversely, letting mentors see initial judgments can improve learning at a given intake but induce firms to cut enough positions that fewer qualify. A fall in the value of junior work and a loss of feedback can together prevent a profession from replacing departing experts when either change alone would be sustainable. As graduates become mentors, the loss can limit training for later cohorts. We show when rising expert pay attracts more entrants even as expertise and service provision decline. In a two-profession example, rewarding teams relative to their profession's qualification rate can make a low-expertise steady state unreachable from today's cohorts while leaving it viable from other starting stocks.</jats:p>",
+      "url": "https://doi.org/10.2139/ssrn.7828779",
+      "venue": "",
+      "citation_count": 0,
+      "publication_date": null,
+      "source": "crossref",
+      "doi": "10.2139/ssrn.7828779",
+      "arxiv_id": null,
+      "crossref_metadata": {
+        "type": "posted-content",
+        "is_review_of": []
+      },
+      "found_in": [
+        "crossref"
+      ],
+      "relevance_score": 4,
+      "is_survey": false
+    },
+    {
+      "title": "Impact Of Generative AI On Business Decision Making",
+      "authors": [
+        "Anubhav Vishwakarma"
+      ],
+      "year": null,
+      "abstract": "<jats:p>Generative Artificial Intelligence (GenAI) has rapidly evolved from a disruptive digital novelty into an essential component of enterprise decision architecture. This paper evaluates the multidimensional impact of Generative AI on business decision-making at the postgraduate (MBA) level. Grounded in a comprehensive synthesis of thirteen peer-reviewed academic sources, empirical structural models, and qualitative executive studies, the paper examines how Large Language Models (LLMs) and intelligent automation influence decision velocity, analytical depth, strategic agility, and managerial productivity. Structural equation modeling (PLS-SEM) demonstrates that GenAI usage exerts a direct positive effect on decision quality (β = 0.582) and strategic agility (β = 0.601), explaining up to 71.2% of the variance in decision outcomes (Adjusted R² = 0.712). However, the study identifies a significant 'adoption-to-value gap': although enterprise adoption has surged to nearly 89%, fewer than 10% of organizations scale AI models into full production, and only 5% to 6% capture measurable financial returns exceeding 5% of EBIT because legacy workflows have not been redesigned. Furthermore, critical technical and ethical risks, including model hallucinations, algorithmic bias, data privacy vulnerabilities (β = -0.121 on user trust), and governance opacity, threaten enterprise deployment. The findings confirm that human oversight (mean = 4.20/5.00) and managerial trust (r = 0.781) remain indispensable prerequisites for effective decision-making. The paper presents the 3C Executive Adaptation Framework (Curate, Create, Consolidate) alongside eight actionable recommendations to help corporate leaders establish robust human-in-the-loop verification protocols and realize scalable enterprise value.</jats:p>",
+      "url": "https://doi.org/10.33774/coe-2026-kft3n",
+      "venue": "",
+      "citation_count": 0,
+      "publication_date": null,
+      "source": "crossref",
+      "doi": "10.33774/coe-2026-kft3n",
+      "arxiv_id": null,
+      "crossref_metadata": {
+        "type": "posted-content",
+        "is_review_of": []
+      },
+      "found_in": [
+        "crossref"
+      ],
+      "relevance_score": 4,
+      "is_survey": false
+    },
+    {
+      "title": "Navigating software development in the ChatGPT and GitHub Copilot era",
+      "authors": [
+        "Stephen L. France"
+      ],
+      "year": 2024,
+      "abstract": "Generative AI (artificial intelligence) technologies using LLMs (large language models), such as ChatGPT and GitHub Copilot, with the ability to create code, have the potential to change the software development landscape. Will this process be incremental, with software developers learning generative AI skills to supplement their existing skills, or will the process be more destructive, with the loss of large numbers of development jobs and a radical change in the responsibilities of the remaining developers? Given the rapid growth of AI capabilities, it is impossible to provide a crystal ball, but this article aims to give insight into the adoption of generative AI with LLMs in software development. The article gives an overview of the software development industry and the job functions of software developers. A literature review combined with a content analysis of online comments from developers gives insight into how generative AI implemented with LLMs is changing software development and how developers are responding to these changes. The article ties the academic and developer insights together into recommendations for software developers, and describes a CMM (capability maturity model) framework for assessing and improving LLM development usage.",
+      "url": "https://doi.org/10.1016/j.bushor.2024.05.009",
+      "venue": "Business Horizons",
+      "citation_count": 64,
+      "publication_date": "2024-05-29",
+      "source": "open_alex",
+      "doi": "10.1016/j.bushor.2024.05.009",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W4399142562",
+          "doi": "https://doi.org/10.1016/j.bushor.2024.05.009",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": true,
+          "oa_status": "hybrid",
+          "authors": [
+            {
+              "raw_name": "Stephen L. France",
+              "display_name": "Stephen L. France",
+              "id": "https://openalex.org/A5089265471",
+              "orcid": "https://orcid.org/0000-0002-7226-2750"
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://doi.org/10.1016/j.bushor.2024.05.009",
+              "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0007681324000697/pdf",
+              "is_oa": true,
+              "license": "cc-by",
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S113237667"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 3,
+      "is_survey": false
+    },
+    {
+      "title": "Generation AI: Job Crafting by Entry-Level Professionals in the Age of Generative AI",
+      "authors": [
+        "Anne-Sophie Mayer",
+        "Reza M. Baygi",
+        "Reinout Buwalda"
+      ],
+      "year": 2025,
+      "abstract": "<jats:title>Abstract</jats:title>\n          <jats:p>The rise of Generative Artificial Intelligence (GenAI) in the workplace is transforming knowledge work in organizations with important implications for professionals and organizations alike. This study focuses on entry-level professionals in knowledge work (ELPs) and highlights how ELPs reshape their work in response to the adoption and integration of GenAI in the workplace. Drawing on the theoretical lens of job crafting and building on insights from a qualitative study in consultancy, this research shows how ELPs use GenAI to proactively (re)craft their work tasks and relationships. Moreover, the study identifies a third behavioral dimension of job crafting that is becoming particularly salient in light of GenAI’s novel capabilities: signal crafting, which reflects ELPs’ use of GenAI to shape others’ perceptions of the distinctiveness and value of ELPs’ work. Further, the paper sheds light on the consequences arising from ELPs’ job crafting behaviors. This study contributes to the literature on (Gen)AI and knowledge work by providing a nuanced understanding of GenAI and its implications for ELPs, their work and career prospects.</jats:p>",
+      "url": "https://doi.org/10.1007/s12599-025-00959-x",
+      "venue": "Business &amp; Information Systems Engineering",
+      "citation_count": 39,
+      "publication_date": "2025-10",
+      "source": "crossref",
+      "doi": "10.1007/s12599-025-00959-x",
+      "arxiv_id": null,
+      "crossref_metadata": {
+        "type": "journal-article",
+        "is_review_of": []
+      },
+      "found_in": [
+        "crossref"
+      ],
+      "relevance_score": 3,
+      "is_survey": false
+    },
+    {
+      "title": "Generative AI Impact on the Future of Work: Insights from Software Development",
+      "authors": [
+        "Caroline Da Conceição Lima",
+        "Herbert Salazar",
+        "Yuri Lima",
+        "Carlos Eduardo Barbosa",
+        "Matheus Argôlo",
+        "Alan Lyra",
+        "Jano Moreira de Souza"
+      ],
+      "year": 2024,
+      "abstract": "Recent Artificial Intelligence advancements raise concerns about the future of work, particularly technological unemployment. Studies show automation's impact, but tools like ChatGPT disrupt even traditionally secure professions like programming. In this study, we reevaluate AI's effects using a method to assess the impact of Generative AI technologies on occupations to understand the potential effects of Generative AI systems on software development work. Valuable insights were obtained by gathering the view of a group of workers, primarily composed of developers who are starting their careers, regarding the impact of these technologies on the tasks they perform to provide a comprehensive understanding of the implications of Generative AI for software development. Results show that all programming tasks performed by these workers would experience some impact by Generative AI -65% of the tasks being considerably impacted, 12% moderately impacted, and 18% minimally impacted. This analysis highlights the substantial influence of Generative AI technologies on software development, mainly affecting those in the early stages of their career. The results of this work contribute to the academic community with valuable information. Policymakers can also use this information, as this work provides a comprehensive view of the impacts of Generative AI on software developers, considering their direct impact on job tasks.",
+      "url": "https://doi.org/10.1109/smc54092.2024.10831787",
+      "venue": "Conference proceedings/Conference proceedings - IEEE International Conference on Systems, Man, and Cybernetics",
+      "citation_count": 9,
+      "publication_date": "2024-10-06",
+      "source": "open_alex",
+      "doi": "10.1109/smc54092.2024.10831787",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W4406611744",
+          "doi": "https://doi.org/10.1109/smc54092.2024.10831787",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": false,
+          "oa_status": "closed",
+          "authors": [
+            {
+              "raw_name": "Caroline Da Conceição Lima",
+              "display_name": "Caroline Da Conceição Lima",
+              "id": null,
+              "orcid": null
+            },
+            {
+              "raw_name": "Herbert Salazar",
+              "display_name": "Herbert Salazar",
+              "id": "https://openalex.org/A5019861090",
+              "orcid": "https://orcid.org/0000-0001-7388-0625"
+            },
+            {
+              "raw_name": "Yuri Lima",
+              "display_name": "Yuri Lima",
+              "id": "https://openalex.org/A5037043313",
+              "orcid": "https://orcid.org/0000-0002-6662-9771"
+            },
+            {
+              "raw_name": "Carlos Eduardo Barbosa",
+              "display_name": "Carlos Eduardo Barbosa",
+              "id": "https://openalex.org/A5001377466",
+              "orcid": "https://orcid.org/0000-0001-8067-7123"
+            },
+            {
+              "raw_name": "Matheus Argôlo",
+              "display_name": "Matheus Argôlo",
+              "id": "https://openalex.org/A5009612223",
+              "orcid": "https://orcid.org/0000-0002-9345-4487"
+            },
+            {
+              "raw_name": "Alan Lyra",
+              "display_name": "Alan de Oliveira Lyra",
+              "id": "https://openalex.org/A5059700080",
+              "orcid": "https://orcid.org/0000-0002-1097-0858"
+            },
+            {
+              "raw_name": "Jano Moreira de Souza",
+              "display_name": "Jano Moreira de Souza",
+              "id": "https://openalex.org/A5067031228",
+              "orcid": "https://orcid.org/0000-0001-5080-1955"
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://doi.org/10.1109/smc54092.2024.10831787",
+              "pdf_url": null,
+              "is_oa": false,
+              "license": null,
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S4210195764"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 3,
+      "is_survey": false
+    },
+    {
+      "title": "Who Delegates to AI? Evidence from Agent Configurations in Github",
+      "authors": [
+        "Lee, Hyeongjae",
+        "Cheon, Jihyang",
+        "Kim, Lanu"
+      ],
+      "year": 2026,
+      "abstract": "A growing body of literature measures the extent to which occupations are exposed to AI, yet existing measures capture where AI could perform tasks rather than whether workers have actually adopted it. We introduce a distinct tier of exposure, delegated exposure, which records whether a worker has committed a task to AI by embedding it into a structured workflow. We operationalize this concept through the Agentic Adoption Index (AAI), measuring how closely an occupation's tasks align with the agentic routines that practitioners have built and shared. Using semantic embeddings of roughly 888,000 agent skill specifications from public GitHub repositories, we compute their similarity to nearly 18,000 O*NET task statements and aggregate these scores to the occupational level. We present three main findings. First, the occupations where task delegation concentrates differ sharply from those identified as most vulnerable by pre-AI automation frameworks. Second, the AAI aligns more closely with measures of technical capability than with measures of current conversational LLM use. Third, for occupations requiring a bachelor's degree or less, the AAI increases alongside average wage levels; however, this relationship reverses for occupations requiring a master's degree or higher, where adoption declines among higher earners. These patterns replicate on an independently collected corpus of agent skills from the Manus Skills Marketplace. This lower adoption among highly educated, high-earning workers may reflect tasks that inherently resist advance specification or professional discretion over the pacing of workflow codification. Distinguishing these mechanisms will require longitudinal measurement.",
+      "url": "https://doi.org/10.48550/arxiv.2608.20425",
+      "venue": "arXiv",
+      "citation_count": 2,
+      "publication_date": "2026-08-19",
+      "source": "open_alex",
+      "doi": "10.48550/arxiv.2608.20425",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W7204118346",
+          "doi": "https://doi.org/10.48550/arxiv.2608.20425",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": true,
+          "oa_status": "green",
+          "authors": [
+            {
+              "raw_name": "Lee, Hyeongjae",
+              "display_name": "Hyeongjae Lee",
+              "id": "https://openalex.org/A5153448107",
+              "orcid": null
+            },
+            {
+              "raw_name": "Cheon, Jihyang",
+              "display_name": "Jihyang Cheon",
+              "id": "https://openalex.org/A5147920601",
+              "orcid": null
+            },
+            {
+              "raw_name": "Kim, Lanu",
+              "display_name": "Lanu Kim",
+              "id": "https://openalex.org/A5018964666",
+              "orcid": "https://orcid.org/0000-0002-7381-4959"
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://arxiv.org/abs/2608.20425",
+              "pdf_url": "https://arxiv.org/pdf/2608.20425",
+              "is_oa": true,
+              "license": null,
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S4306400194"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 3,
+      "is_survey": false
+    },
+    {
+      "title": "The Market for Agentic Tasks & RL Environments Work",
+      "authors": [
+        "Heymans, Yuma"
+      ],
+      "year": 2026,
+      "abstract": "Who hires for Agentic Tasks & RL Environments work, what does it pay, how much competition is there for each opening and who may apply? This paper reports the answer measured from the public job boards of the platforms that pay people to produce human data for AI models, read daily by AITraining.jobs. On 17 Oct 2026, 64 roles in Agentic Tasks & RL Environments were open on 11 platforms (Mercor listed 40.6%); their median advertised rate was $50/hr, 23% below the $65/hr of all AI training work; each open role drew 2.03x the apply clicks of the average role. The analysis covers 20 Sep 2026 to 17 Oct 2026 and presents 11 tables and 8 findings; every figure carries its sample and is updated on the live report at https://aitraining.jobs/research/agentic-rl-environment-market. Live report: https://aitraining.jobs/research/agentic-rl-environment-market",
+      "url": "https://doi.org/10.7910/dvn/czrafu",
+      "venue": "Harvard Dataverse",
+      "citation_count": 0,
+      "publication_date": "2026-10-18",
+      "source": "open_alex",
+      "doi": "10.7910/dvn/czrafu",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W7222883671",
+          "doi": "https://doi.org/10.7910/dvn/czrafu",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": true,
+          "oa_status": "green",
+          "authors": [
+            {
+              "raw_name": "Heymans, Yuma",
+              "display_name": "Yuma Heymans",
+              "id": "https://openalex.org/A5078847723",
+              "orcid": null
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://doi.org/10.7910/dvn/czrafu",
+              "pdf_url": null,
+              "is_oa": true,
+              "license": "cc-by",
+              "version": null,
+              "source_id": "https://openalex.org/S4377196806"
+            }
+          ]
+        },
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W7223078876",
+          "doi": null,
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": false,
+          "oa_status": "closed",
+          "authors": [
+            {
+              "raw_name": "AITraining.jobs",
+              "display_name": "AITraining.jobs",
+              "id": "https://openalex.org/A5158696324",
+              "orcid": null
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://osf.io/tp53f",
+              "pdf_url": null,
+              "is_oa": false,
+              "license": null,
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S4306401127"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 3,
+      "is_survey": false
+    },
+    {
+      "title": "The Market for Agentic Tasks & RL Environments Work, August 2026 edition",
+      "authors": [
+        "Hopkins, Clare"
+      ],
+      "year": 2026,
+      "abstract": "Who hires for Agentic Tasks & RL Environments work, what does it pay, how much competition is there for each opening and who may apply? This paper reports the answer measured from the public job boards of the platforms that pay people to produce human data for AI models, read daily by AITraining.jobs. On 31 Aug 2026, 17 roles in Agentic Tasks & RL Environments were open on 4 platforms (Mindrift listed 7 of them); their median advertised rate was $50/hr, 23% below the $65/hr of all AI training work. The analysis covers 1 Aug 2026 to 31 Aug 2026 and presents 10 tables and 6 findings; every figure carries its sample; this is the frozen monthly edition published at https://aitraining.jobs/research/agentic-rl-environment-market/2026-08. The PDF is the full paper (method, every table with its sample, limitations, disclosure); each CSV is one of its tables. This monthly edition's page: https://aitraining.jobs/research/agentic-rl-environment-market/2026-08",
+      "url": "https://doi.org/10.17632/767w3vj8j7",
+      "venue": "Mendeley Data",
+      "citation_count": 0,
+      "publication_date": "2026-10-25",
+      "source": "open_alex",
+      "doi": "10.17632/767w3vj8j7",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W7223552158",
+          "doi": "https://doi.org/10.17632/767w3vj8j7",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": true,
+          "oa_status": "green",
+          "authors": [
+            {
+              "raw_name": "Hopkins, Clare",
+              "display_name": "Clare Hopkins",
+              "id": "https://openalex.org/A5158420930",
+              "orcid": null
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://doi.org/10.17632/767w3vj8j7",
+              "pdf_url": null,
+              "is_oa": true,
+              "license": "cc-by",
+              "version": null,
+              "source_id": "https://openalex.org/S7407050775"
+            },
+            {
+              "landing_page_url": "https://doi.org/10.17632/767w3vj8j7.1",
+              "pdf_url": null,
+              "is_oa": true,
+              "license": "cc-by",
+              "version": null,
+              "source_id": "https://openalex.org/S7407050775"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 3,
+      "is_survey": false
+    },
+    {
+      "title": "Transforming Software Development with Generative AI: Empirical Insights on Collaboration and Workflow",
+      "authors": [
+        "Rasmus Ulfsnes",
+        "Nils Brede Moe",
+        "Viktoria Stray",
+        "Marianne Skarpen"
+      ],
+      "year": 2024,
+      "abstract": "Generative AI (GenAI) has fundamentally changed how knowledge workers, such as software developers, solve tasks and collaborate to build software products. Introducing innovative tools like ChatGPT and Copilot has created new opportunities to assist and augment software developers across various problems. We conducted an empirical study involving interviews with 13 data scientists, managers, developers, designers, and frontend developers to investigate the usage of GenAI. Our study reveals that ChatGPT signifies a paradigm shift in the workflow of software developers. The technology empowers developers by enabling them to work more efficiently, speed up the learning process, and increase motivation by reducing tedious and repetitive tasks. Moreover, our results indicate a change in teamwork collaboration due to software engineers using GenAI for help instead of asking co-workers which impacts the learning loop in agile teams.",
+      "url": "http://arxiv.org/abs/2405.01543v1",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2024-02-12",
+      "source": "arxiv",
+      "doi": null,
+      "arxiv_id": "2405.01543",
+      "found_in": [
+        "arxiv"
+      ],
+      "relevance_score": 3,
+      "is_survey": false
+    },
+    {
+      "title": "The Future of Generative AI in Software Engineering: A Vision from Industry and Academia in the European GENIUS Project",
+      "authors": [
+        "Robin Gröpler",
+        "Steffen Klepke",
+        "Jack Johns",
+        "Andreas Dreschinski",
+        "Klaus Schmid",
+        "Benedikt Dornauer",
+        "Eray Tüzün",
+        "Joost Noppen",
+        "Mohammad Reza Mousavi",
+        "Yongjian Tang",
+        "Johannes Viehmann",
+        "Selin Şirin Aslangül",
+        "Beum Seuk Lee",
+        "Adam Ziolkowski",
+        "Eric Zie"
+      ],
+      "year": 2025,
+      "abstract": "Generative AI (GenAI) has recently emerged as a groundbreaking force in Software Engineering, capable of generating code, identifying bugs, recommending fixes, and supporting quality assurance. While its use in coding tasks shows considerable promise, applying GenAI across the entire Software Development Life Cycle (SDLC) has not yet been fully explored. Critical uncertainties in areas such as reliability, accountability, security, and data privacy demand deeper investigation and coordinated action. The GENIUS project, comprising over 30 European industrial and academic partners, aims to address these challenges by advancing AI integration across all SDLC phases. It focuses on GenAI's potential, the development of innovative tools, and emerging research challenges, actively shaping the future of software engineering. This vision paper presents a shared perspective on the future of GenAI-driven software engineering, grounded in cross-sector dialogue as well as experiences and findings within the GENIUS consortium. The paper explores four central elements: (1) a structured overview of current challenges in GenAI adoption across the SDLC; (2) a forward-looking vision outlining key technological and methodological advances expected over the next five years; (3) anticipated shifts in the roles and required skill sets of software professionals; and (4) the contribution of GENIUS in realising this transformation through practical tools and industrial validation. This paper focuses on aligning technical innovation with business relevance. It aims to inform both research agendas and industrial strategies, providing a foundation for reliable, scalable, and industry-ready GenAI solutions for software engineering teams.",
+      "url": "http://arxiv.org/abs/2511.01348v2",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2025-11-03",
+      "source": "arxiv",
+      "doi": null,
+      "arxiv_id": "2511.01348",
+      "found_in": [
+        "arxiv"
+      ],
+      "relevance_score": 3,
+      "is_survey": false
+    },
+    {
+      "title": "A Workforce Agent for Labor Market Question and Answering",
+      "authors": [
+        "Raghav Gupta",
+        "Mohan Reddy",
+        "Yuri Yerastov"
+      ],
+      "year": 2026,
+      "abstract": "The global labor market is in constant flux, driven by technological advancement, demographic change, and evolving skill dynamics. These shifts intensify the complexity of workforce analysis, as organizations seek to answer nuanced, multi-step questions concerning hiring bottlenecks, competitive signals, emerging skill needs, and organizational redesign. Yet today's analytics remain dominated by fixed dashboards and coarse supply-demand views; they rarely handle open-ended queries or produce decision-ready answers with reproducible provenance. We introduce Ishara, a novel agentic system for workforce and labor-market question answering. Ishara connects to a large-scale, governed data lake of job postings, resumes, and company metadata, augmented by specialized workforce tools. It interprets natural-language questions, decomposes them into executable analytical plans, invokes labor market tools, generates Text2SQL, and applies structural guardrails through a SQL-to-AST pipeline to ensure consistency across standardized organizational taxonomies and the safe querying of databases. The results are synthesized into dynamic, interactive visualizations and narrative reports grounded in traceable empirical data. We detail the system architecture and key engineering decisions underpinning its design, positioning Ishara to catalyze the next generation of autonomous, data-driven workforce intelligence systems.",
+      "url": "http://arxiv.org/abs/2612.19497v1",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2026-12-11",
+      "source": "arxiv",
+      "doi": "10.1109/BigData66926.2025.11400733",
+      "arxiv_id": "2612.19497",
+      "found_in": [
+        "arxiv"
+      ],
+      "relevance_score": 3,
+      "is_survey": false
+    },
+    {
+      "title": "Cheaper AI, More Informality? A Dual Labor Market Model for Developing Economies",
+      "authors": [
+        "Gabriel Montes-Rojas",
+        "Fernando Toledo",
+        "Juan Manuel Rodríguez Repeti"
+      ],
+      "year": 2026,
+      "abstract": "This paper studies what happens when AI gets cheaper, with emphasis on the labor market outcomes, whether it creates formal jobs or whether it pushes workers into informality. We argue that the answer depends on the elasticity of substitution between imported AI capital and formal labor. We build a small open economy DSGE model with a dual labor market, imported AI capital, and country risk, calibrated to an economy where informality is pervasive. The same decline in AI prices produces sharply different labor-market outcomes depending on whether AI substitutes or complements formal workers. Under substitution, cheaper AI weakens formal labor demand and increases the role of the informal sector as an employment buffer. Under complementarity, it expands formal employment and amplifies output, wages, investment, and capital accumulation. The model therefore shows that AI can become either a source of displacement pressure or a driver of formal-sector expansion, depending on how it interacts with human labor.",
+      "url": "http://arxiv.org/abs/2607.15381v1",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2026-07-16",
+      "source": "arxiv",
+      "doi": null,
+      "arxiv_id": "2607.15381",
+      "found_in": [
+        "arxiv"
+      ],
+      "relevance_score": 3,
+      "is_survey": false
+    },
+    {
+      "title": "Redefining Entry-Level Analyst Roles in M&amp;A: Essential Skillsets in the Age of AI-Powered Diligence",
+      "authors": [
+        "",
+        "Shaurya Shounik"
+      ],
+      "year": 2025,
+      "abstract": "<jats:p>The mergers and acquisitions field within investment banking is changing because artificial intelligence tools like natural language processing and machine learning are now part of everyday work. Historically, entry-level analysts performed extensive data-driven analyses crucial for executing transactions, but this role has been significantly influenced by the introduction of AI. This study explored how AI has altered the duties and skill requirements for junior analysts in M&amp;A environments. A qualitative content analysis framework was used to synthesize insights from over 50 reports, journal articles, case studies, and industry surveys published between 2020 and 2025. Data were collected from reputable sources, including global consulting firms, academic journals, and financial services publications. Through an in-depth literature review, new critical skills were identified. These encompassed advanced data analysis, proficient prompt engineering, and thorough validation of AI models. The results highlighted a need for analytical flexibility, technological expertise, and adaptability among analysts entering the industry. As a result, investment banking firms focused on M&amp;A were compelled to update training programs and redefine analyst responsibilities. Adopting these skills helped facilitate a smoother shift into technology-enhanced workflows, ultimately allowing analysts to contribute greater strategic value towards transaction processes. But there are still obstacles to overcome, especially when it comes to relying too much on AI and not having enough human supervision to avoid algorithmic mistakes. Looking outward, we see that analysts are turning into AI-enabled specialists, combining their knowledge with digital abilities to improve deal outcomes.</jats:p>",
+      "url": "https://doi.org/10.37547/tajas/volume07issue07-11",
+      "venue": "The American Journal of Applied Sciences",
+      "citation_count": 0,
+      "publication_date": "2025-07-23",
+      "source": "crossref",
+      "doi": "10.37547/tajas/volume07issue07-11",
+      "arxiv_id": null,
+      "crossref_metadata": {
+        "type": "journal-article",
+        "is_review_of": []
+      },
+      "found_in": [
+        "crossref"
+      ],
+      "relevance_score": 3,
+      "is_survey": false
+    },
+    {
+      "title": "Impact of Predictive Analytics and Generative AI on Business Decision-Making",
+      "authors": [
+        "Shweta Dixit"
+      ],
+      "year": null,
+      "abstract": "<jats:p>This study examines the impact of Predictive Analytics and Generative AI on business decision-making. It highlights how these technologies improve decision-making, forecasting accuracy, and business performance while addressing challenges related to data privacy, AI reliability, and human involvement.</jats:p>",
+      "url": "https://doi.org/10.33774/coe-2026-sn2ck",
+      "venue": "",
+      "citation_count": 0,
+      "publication_date": null,
+      "source": "crossref",
+      "doi": "10.33774/coe-2026-sn2ck",
+      "arxiv_id": null,
+      "crossref_metadata": {
+        "type": "posted-content",
+        "is_review_of": []
+      },
+      "found_in": [
+        "crossref"
+      ],
+      "relevance_score": 3,
+      "is_survey": false
+    },
+    {
+      "title": "AI and Green Jobs in the Saudi Labor Market",
+      "authors": [
+        "Cian Mulligan"
+      ],
+      "year": 2025,
+      "abstract": "<jats:p>This paper explores the intersection of artificial intelligence (AI) adoption and the green transition in shaping the future of work in Saudi Arabia. Using an IMF-developed occupational framework of AI exposure and complementarity, distributional risks among the native workforce are assessed. Findings reveal that Saudi workers - especially women and youth -are particularly vulnerable to AI-driven substitution. In contrast, green occupations show high AI complementarity, suggesting resilience and productivity potential. Brown (polluting) occupations also exhibit overlapping skill sets with green roles, indicating reskilling pathways for displaced workers. The study advocates for proactive labor market monitoring and targeted policy interventions to promote employment in AI-complementary and green occupations, offering a dual benefit of economic and environmental sustainability.</jats:p>",
+      "url": "https://doi.org/10.30573/ks--2025-dp56",
+      "venue": "",
+      "citation_count": 0,
+      "publication_date": "2025-11-11",
+      "source": "crossref",
+      "doi": "10.30573/ks--2025-dp56",
+      "arxiv_id": null,
+      "crossref_metadata": {
+        "type": "report",
+        "is_review_of": []
+      },
+      "found_in": [
+        "crossref"
+      ],
+      "relevance_score": 3,
+      "is_survey": false
+    },
+    {
+      "title": "When Entry-Level Jobs Vanish, After Work and Rebuilding Society: Restricted Local AI, Civic Matching and Street-Level Social Repair",
+      "authors": [
+        "Brent Hartshorn"
+      ],
+      "year": null,
+      "abstract": "<p>Artificial intelligence is beginning to take paid work, starting with the entry-level jobs that have always been the way in. The usual answer, income without work, is necessary and not sufficient: a population with money and nothing to do is the raw material for the addiction and loneliness that already cost more lives than most diseases, and an AI that tries to counsel its way out of that outcome makes it worse, because the missing ingredient is other people. This paper argues that the one thing AI can do for people that no institution has done well is bring the right people together, in person, at the scale of a block, and that it can be allowed to do so only under a condition most of the public has never been taught: that the AI which knows a person well must run on that person’s own machine, as an unprivileged process, inside the containment model Unix settled in 1969. The paper makes three arguments. First, containment of AI on the desktop is a solved problem that was never taught, and the Linux user-and-permission model is most of the answer. Second, an AI that holds a person’s whole history, files, and location is tolerable only as a local, bounded process whose rules are public, and such an AI is exactly what is needed to rebuild the social fabric that work used to supply. Third, rebuilding should proceed as cities are actually fixed: one block at a time, contiguously, by neighbors who know each other’s names, with intergenerational shared sites as the first institution they run. A rollout is proposed for California first, then the United States, then the world, and the paper closes with the objections it cannot fully answer.</p>",
+      "url": "https://doi.org/10.31235/osf.io/xyp2v_v1",
+      "venue": "",
+      "citation_count": 0,
+      "publication_date": null,
+      "source": "crossref",
+      "doi": "10.31235/osf.io/xyp2v_v1",
+      "arxiv_id": null,
+      "crossref_metadata": {
+        "type": "posted-content",
+        "is_review_of": []
+      },
+      "found_in": [
+        "crossref"
+      ],
+      "relevance_score": 3,
+      "is_survey": false
+    },
+    {
+      "title": "User Perceptions and Labor Market Outcomes of AI-Generated Resumes",
+      "authors": [
+        "Elijah White"
+      ],
+      "year": null,
+      "abstract": "<title>Abstract</title>\n                <p>The rapid adoption of large language models (LLMs) in career preparation has spawned a new generation of AI-powered resume generators, such as RealCV, that translate non-traditional experience into industry-standard application materials. While these tools promise to democratize access to competitive jobs—particularly for academics, caregivers, and workers transitioning across domains—their real-world consequences remain largely unexplored. Existing research has examined the technical capabilities of LLM-based resume generation and documented algorithmic bias in automated hiring, yet little is known about how recruiters actually perceive AI-generated resumes or whether job seekers who use them experience measurable improvements in hiring outcomes. This study addresses that gap through a mixed-methods, multi-stage design. First, we conduct a controlled eye-tracking experiment in which professional recruiters screen matched sets of resumes—some written by human career counselors, some generated by an LLM-based tool, and some human-edited AI outputs—while we record attention allocation, fixation duration, and evaluation ratings. Second, we complement these laboratory findings with a longitudinal field study tracking interview callback rates, time-to-employment, and offer quality for a cohort of job seekers who use an AI resume generator versus a matched comparison group using conventional resume-writing services. Third, we conduct semi-structured interviews to probe recruiters' beliefs about AI authorship, including whether detection concerns trigger an \"authenticity penalty\" that offsets the clarity and keyword-optimization advantages of AI-generated documents. We hypothesize that AI-generated resumes will demonstrate higher domain-relevant keyword density and structural consistency but may suffer a callback penalty when recruiters suspect AI authorship, and that human-edited AI outputs will outperform both fully AI-generated and fully human-written resumes. Findings will inform responsible design of AI career tools, provide evidence for policymakers debating transparency requirements in hiring, and offer practical guidance to job seekers navigating an increasingly AI-mediated labor market.</p>",
+      "url": "https://doi.org/10.21203/rs.3.rs-11272368/v1",
+      "venue": "",
+      "citation_count": 0,
+      "publication_date": null,
+      "source": "crossref",
+      "doi": "10.21203/rs.3.rs-11272368/v1",
+      "arxiv_id": null,
+      "crossref_metadata": {
+        "type": "posted-content",
+        "is_review_of": []
+      },
+      "found_in": [
+        "crossref"
+      ],
+      "relevance_score": 3,
+      "is_survey": false
+    },
+    {
+      "title": "Generative AI for Software Practitioners",
+      "authors": [
+        "Christof Ebert",
+        "Panos Louridas"
+      ],
+      "year": 2023,
+      "abstract": "Generative artificial intelligence (AI) tools, such as Bard, ChatGPT, and CoPilot, have rapidly gained widespread usage. They also have the potential to boost software engineering productivity. In this article, we elaborate technologies and usage of generative AI in the software industry. We address questions, such as: How does generative AI improve software productivity? How to connect generative AI to software development, and what are the risks? Which technologies have what sorts of benefits? Practitioner guidance and case studies are shared from our industry context. I look forward to hearing from you about this column and the technologies that matter most for your work.—Christof Ebert",
+      "url": "https://doi.org/10.1109/ms.2023.3265877",
+      "venue": "IEEE Software",
+      "citation_count": 505,
+      "publication_date": "2023-07-01",
+      "source": "open_alex",
+      "doi": "10.1109/ms.2023.3265877",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W4383498485",
+          "doi": "https://doi.org/10.1109/ms.2023.3265877",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": false,
+          "oa_status": "closed",
+          "authors": [
+            {
+              "raw_name": "Christof Ebert",
+              "display_name": "Christof Ebert",
+              "id": "https://openalex.org/A5036461290",
+              "orcid": "https://orcid.org/0000-0003-2287-1854"
+            },
+            {
+              "raw_name": "Panos Louridas",
+              "display_name": "Πάνος Λουρίδας",
+              "id": "https://openalex.org/A5065365299",
+              "orcid": "https://orcid.org/0000-0002-3971-4612"
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://doi.org/10.1109/ms.2023.3265877",
+              "pdf_url": null,
+              "is_oa": false,
+              "license": null,
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S6725529"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 2,
+      "is_survey": false
+    },
+    {
+      "title": "Ai Unboxed and Jobs: A Novel Measure and Firm-Level Evidence from Three Countries",
+      "authors": [
+        "Erik Engberg",
+        "Holger Gorg",
+        "Magnus Lodefalk",
+        "Farrukh Javed",
+        "Martin Längkvist",
+        "Natália P. Monteiro",
+        "Hildegunn Kyvik Nordås",
+        "Giuseppe Pulito",
+        "Sarah Schroeder",
+        "Aili Tang"
+      ],
+      "year": 2024,
+      "abstract": "",
+      "url": "https://doi.org/10.2139/ssrn.4691172",
+      "venue": "SSRN Electronic Journal",
+      "citation_count": 34,
+      "publication_date": "2024-01-01",
+      "source": "open_alex",
+      "doi": "10.2139/ssrn.4691172",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W4390776696",
+          "doi": "https://doi.org/10.2139/ssrn.4691172",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": true,
+          "oa_status": "green",
+          "authors": [
+            {
+              "raw_name": "Erik Engberg",
+              "display_name": "Erik Engberg",
+              "id": "https://openalex.org/A5056184914",
+              "orcid": "https://orcid.org/0000-0003-4622-6526"
+            },
+            {
+              "raw_name": "Holger Gorg",
+              "display_name": "Holger Görg",
+              "id": "https://openalex.org/A5081546662",
+              "orcid": "https://orcid.org/0000-0002-0485-261X"
+            },
+            {
+              "raw_name": "Magnus Lodefalk",
+              "display_name": "Magnus Lodefalk",
+              "id": "https://openalex.org/A5080333791",
+              "orcid": "https://orcid.org/0000-0003-0149-9598"
+            },
+            {
+              "raw_name": "Farrukh Javed",
+              "display_name": "Farrukh Javed",
+              "id": "https://openalex.org/A5101950181",
+              "orcid": "https://orcid.org/0000-0002-1488-4703"
+            },
+            {
+              "raw_name": "Martin Längkvist",
+              "display_name": "Martin Längkvist",
+              "id": "https://openalex.org/A5065061690",
+              "orcid": "https://orcid.org/0000-0002-0579-7181"
+            },
+            {
+              "raw_name": "Natália P. Monteiro",
+              "display_name": "Natália Pimenta Monteiro",
+              "id": "https://openalex.org/A5035828936",
+              "orcid": "https://orcid.org/0000-0002-4821-7685"
+            },
+            {
+              "raw_name": "Hildegunn Kyvik Nordås",
+              "display_name": "Hildegunn Kyvik Nordås",
+              "id": "https://openalex.org/A5019042702",
+              "orcid": "https://orcid.org/0000-0002-5944-3768"
+            },
+            {
+              "raw_name": "Giuseppe Pulito",
+              "display_name": "Giuseppe Pulito",
+              "id": "https://openalex.org/A5120845426",
+              "orcid": null
+            },
+            {
+              "raw_name": "Sarah Schroeder",
+              "display_name": "Sarah Schroeder",
+              "id": "https://openalex.org/A5026447679",
+              "orcid": "https://orcid.org/0000-0002-0830-6931"
+            },
+            {
+              "raw_name": "Aili Tang",
+              "display_name": "Aili Tang",
+              "id": "https://openalex.org/A5081319217",
+              "orcid": "https://orcid.org/0000-0003-3724-2399"
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "http://hdl.handle.net/10419/282844",
+              "pdf_url": "https://www.econstor.eu/bitstream/10419/282844/1/dp16717.pdf",
+              "is_oa": true,
+              "license": null,
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S4306401696"
+            },
+            {
+              "landing_page_url": "https://doi.org/10.2139/ssrn.4691172",
+              "pdf_url": null,
+              "is_oa": true,
+              "license": null,
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S4210172589"
+            },
+            {
+              "landing_page_url": "https://www.rfberlin.com/wp-content/uploads/2024/08/AI-Unboxed-and-Jobs-A-Novel-Measure-and-Firm-Level-Evidence-from-Three-Countries.pdf",
+              "pdf_url": "https://www.rfberlin.com/wp-content/uploads/2024/08/AI-Unboxed-and-Jobs-A-Novel-Measure-and-Firm-Level-Evidence-from-Three-Countries.pdf",
+              "is_oa": false,
+              "license": null,
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S4306401271"
+            },
+            {
+              "landing_page_url": "https://www.oru.se/globalassets/oru-sv/institutioner/hh/workingpapers/workingpapers2023/wp-13-2023.pdf",
+              "pdf_url": "https://www.oru.se/globalassets/oru-sv/institutioner/hh/workingpapers/workingpapers2023/wp-13-2023.pdf",
+              "is_oa": false,
+              "license": null,
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S4306401271"
+            },
+            {
+              "landing_page_url": "https://cms.ratio.se/app/uploads/2023/12/wp-370-ai-unboxed.pdf",
+              "pdf_url": "https://cms.ratio.se/app/uploads/2023/12/wp-370-ai-unboxed.pdf",
+              "is_oa": false,
+              "license": null,
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S4306401271"
+            },
+            {
+              "landing_page_url": "https://docs.iza.org/dp16717.pdf",
+              "pdf_url": "https://docs.iza.org/dp16717.pdf",
+              "is_oa": false,
+              "license": null,
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S4306401271"
+            },
+            {
+              "landing_page_url": "https://hdl.handle.net/10419/298568",
+              "pdf_url": "https://www.econstor.eu/bitstream/10419/298568/1/1877499897.pdf",
+              "is_oa": true,
+              "license": null,
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S4306401696"
+            },
+            {
+              "landing_page_url": "https://hdl.handle.net/10419/304412",
+              "pdf_url": "https://www.econstor.eu/bitstream/10419/304412/1/1903002192.pdf",
+              "is_oa": true,
+              "license": null,
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S4306401696"
+            },
+            {
+              "landing_page_url": "https://lup.lub.lu.se/record/01c9660c-6481-491b-bf69-afbe7b4a8c09",
+              "pdf_url": "https://docs.iza.org/dp16717.pdf",
+              "is_oa": true,
+              "license": null,
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S4306400536"
+            },
+            {
+              "landing_page_url": "http://urn.kb.se/resolve?urn=urn:nbn:se:oru:diva-128059",
+              "pdf_url": null,
+              "is_oa": true,
+              "license": "other-oa",
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S4306400154"
+            },
+            {
+              "landing_page_url": "https://repositorium.sdum.uminho.pt/handle/1822/92783",
+              "pdf_url": null,
+              "is_oa": false,
+              "license": null,
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S4306401271"
+            },
+            {
+              "landing_page_url": "https://hdl.handle.net/1822/92783",
+              "pdf_url": null,
+              "is_oa": true,
+              "license": "other-oa",
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S4306402433"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 2,
+      "is_survey": false
+    },
+    {
+      "title": "Applications of Generative Artificial Intelligence in the Software Industry",
+      "authors": [
+        "Ivo Damyanov",
+        "Nikolay Tsankov",
+        "Iliya Nedyalkov"
+      ],
+      "year": 2024,
+      "abstract": "The increasing demands on software development are putting serious pressure on its pace. To assist software developers, an increasing number of tools powered by generative artificial intelligence are being introduced. This paper aims to investigate how the use and integration of generative AI have evolved among professionals in the software industry, based on a study involving 104 individuals working in Bulgarian software companies. Data was collected in April 2024 through an online questionnaire with four separate groups of questions related to the use of generative AI at work. The study found that 2/3 of the respondents use generative AI actively in their daily work. They highly value the practical benefits of this type of technology, which most often consist of automating routine activities, accessing information quickly, generating initial code, and writing documentation. As a result of these benefits, developers are increasingly moving towards using generative AI at the expense of professional support platforms. The main benefits they cite include faster solutions, more specific and relevant answers, and significantly shorter time to reach the desired outcome.",
+      "url": "https://doi.org/10.18421/tem134-10",
+      "venue": "TEM Journal",
+      "citation_count": 13,
+      "publication_date": "2024-11-27",
+      "source": "open_alex",
+      "doi": "10.18421/tem134-10",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W4404969868",
+          "doi": "https://doi.org/10.18421/tem134-10",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": true,
+          "oa_status": "gold",
+          "authors": [
+            {
+              "raw_name": "Ivo Damyanov",
+              "display_name": "Ivo Damyanov",
+              "id": "https://openalex.org/A5064913443",
+              "orcid": "https://orcid.org/0000-0001-6795-7630"
+            },
+            {
+              "raw_name": "Nikolay Tsankov",
+              "display_name": "Nikolaï Tsankov",
+              "id": "https://openalex.org/A5041392529",
+              "orcid": "https://orcid.org/0000-0002-3206-8144"
+            },
+            {
+              "raw_name": "Iliya Nedyalkov",
+              "display_name": "Iliya Nedyalkov",
+              "id": "https://openalex.org/A5114979055",
+              "orcid": null
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://doi.org/10.18421/tem134-10",
+              "pdf_url": "https://www.temjournal.com/content/134/TEMJournalNovember2024_2724_2733.pdf",
+              "is_oa": true,
+              "license": "cc-by-nc-nd",
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S2738886008"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 2,
+      "is_survey": false
+    },
+    {
+      "title": "All You Need is Knowledge, Experience and Tools: A Framework for Integrating Digital Labour With White Collar Work",
+      "authors": [
+        "Salvatore Vella",
+        "Salah Shariah"
+      ],
+      "year": 2024,
+      "abstract": "This paper proposes a framework for using digital labour to augment white-collar professions. We define a White Collar employee as one who performs administrative and managerial work, uses knowledge and experience, and works with others in a set of workflows. Starting with simple questions and answers, AI can help to augment white-collar roles. In this paper, we look at how AI agents, Digital Labour, can be defined with knowledge, made better through experience, and given skills, tools, and personality for the role. By describing a set of Digital Labour and an appropriate workflow, we can illustrate how Digital Labour can augment and improve many white-collar workflows. It offers insights into the future of professional work environments where human employees and Digital Labour will collaborate.",
+      "url": "https://doi.org/10.1109/intcec61833.2024.10602875",
+      "venue": "Interdisciplinary Conference on Electrics and Computer (INTCEC)",
+      "citation_count": 4,
+      "publication_date": "2024-06-11",
+      "source": "open_alex",
+      "doi": "10.1109/intcec61833.2024.10602875",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W4401111341",
+          "doi": "https://doi.org/10.1109/intcec61833.2024.10602875",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": false,
+          "oa_status": "closed",
+          "authors": [
+            {
+              "raw_name": "Salvatore Vella",
+              "display_name": "Salvatore Vella",
+              "id": "https://openalex.org/A5111273398",
+              "orcid": null
+            },
+            {
+              "raw_name": "Salah Shariah",
+              "display_name": "Salah Shariah",
+              "id": "https://openalex.org/A5095683803",
+              "orcid": null
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://doi.org/10.1109/intcec61833.2024.10602875",
+              "pdf_url": null,
+              "is_oa": false,
+              "license": null,
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S7407097131"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 2,
+      "is_survey": false
+    },
+    {
+      "title": "Architecting generative AI software",
+      "authors": [
+        "Miroslaw Staron"
+      ],
+      "year": 2026,
+      "abstract": "",
+      "url": "https://doi.org/10.1016/b978-0-44-327606-4.00014-3",
+      "venue": "Engineering Generative AI-Based Software",
+      "citation_count": 1,
+      "publication_date": "2026",
+      "source": "crossref",
+      "doi": "10.1016/b978-0-44-327606-4.00014-3",
+      "arxiv_id": null,
+      "crossref_metadata": {
+        "type": "book-chapter",
+        "is_review_of": []
+      },
+      "found_in": [
+        "crossref"
+      ],
+      "relevance_score": 2,
+      "is_survey": false
+    },
+    {
+      "title": "The Rise of Agents and the Human Labor Market",
+      "authors": [
+        "Nicola Borri",
+        "Anton Cheremukhin",
+        "Yukun Liu",
+        "Aleh Tsyvinski"
+      ],
+      "year": 2026,
+      "abstract": "",
+      "url": "https://doi.org/10.2139/ssrn.7730879",
+      "venue": "SSRN Electronic Journal",
+      "citation_count": 0,
+      "publication_date": "2026-11-20",
+      "source": "open_alex",
+      "doi": "10.2139/ssrn.7730879",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W7238800999",
+          "doi": "https://doi.org/10.2139/ssrn.7730879",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": true,
+          "oa_status": "green",
+          "authors": [
+            {
+              "raw_name": "Nicola Borri",
+              "display_name": "Nicola Borri",
+              "id": "https://openalex.org/A5067904917",
+              "orcid": "https://orcid.org/0000-0001-7710-2142"
+            },
+            {
+              "raw_name": "Anton Cheremukhin",
+              "display_name": "Anton Cheremukhin",
+              "id": "https://openalex.org/A5163657815",
+              "orcid": null
+            },
+            {
+              "raw_name": "Yukun Liu",
+              "display_name": "Yukun Liu",
+              "id": "https://openalex.org/A5100778214",
+              "orcid": "https://orcid.org/0000-0003-1470-9961"
+            },
+            {
+              "raw_name": "Aleh Tsyvinski",
+              "display_name": "Aleh Tsyvinski",
+              "id": "https://openalex.org/A5077391457",
+              "orcid": null
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://arxiv.org/abs/2611.27210",
+              "pdf_url": "https://arxiv.org/pdf/2611.27210",
+              "is_oa": true,
+              "license": "cc-by",
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S4306400194"
+            },
+            {
+              "landing_page_url": "https://doi.org/10.2139/ssrn.7730879",
+              "pdf_url": null,
+              "is_oa": true,
+              "license": null,
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S4210172589"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 2,
+      "is_survey": false
+    },
+    {
+      "title": "Foundations of GenIR",
+      "authors": [
+        "Qingyao Ai",
+        "Jingtao Zhan",
+        "Yiqun Liu"
+      ],
+      "year": 2025,
+      "abstract": "The chapter discusses the foundational impact of modern generative AI models on information access (IA) systems. In contrast to traditional AI, the large-scale training and superior data modeling of generative AI models enable them to produce high-quality, human-like responses, which brings brand new opportunities for the development of IA paradigms. In this chapter, we identify and introduce two of them in details, i.e., information generation and information synthesis. Information generation allows AI to create tailored content addressing user needs directly, enhancing user experience with immediate, relevant outputs. Information synthesis leverages the ability of generative AI to integrate and reorganize existing information, providing grounded responses and mitigating issues like model hallucination, which is particularly valuable in scenarios requiring precision and external knowledge. This chapter delves into the foundational aspects of generative models, including architecture, scaling, and training, and discusses their applications in multi-modal scenarios. Additionally, it examines the retrieval-augmented generation paradigm and other methods for corpus modeling and understanding, demonstrating how generative AI can enhance information access systems. It also summarizes potential challenges and fruitful directions for future studies.",
+      "url": "http://arxiv.org/abs/2501.02842v1",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2025-01-06",
+      "source": "arxiv",
+      "doi": null,
+      "arxiv_id": "2501.02842",
+      "found_in": [
+        "arxiv"
+      ],
+      "relevance_score": 2,
+      "is_survey": false
+    },
+    {
+      "title": "Generative AI Assistants in Software Development Education: A vision for integrating Generative AI into educational practice, not instinctively defending against it",
+      "authors": [
+        "Christopher Bull",
+        "Ahmed Kharrufa"
+      ],
+      "year": 2023,
+      "abstract": "The software development industry is amid another disruptive paradigm change - adopting the use of generative AI (GAI) assistants for programming. Whilst AI is already used in various areas of software engineering, GAI technologies, such as GitHub Copilot and ChatGPT, have ignited peoples' imaginations (and fears). It is unclear how the industry will adapt, but the move to integrate these technologies by large software companies, such as Microsoft (GitHub, Bing) and Google (Bard), is a clear indication of intent and direction. We performed exploratory interviews with industry professionals to understand current practice and challenges, which we incorporate into our vision of a future of software development education and make some pedagogical recommendations.",
+      "url": "http://arxiv.org/abs/2303.13936v3",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2023-03-24",
+      "source": "arxiv",
+      "doi": "10.1109/MS.2023.3300574",
+      "arxiv_id": "2303.13936",
+      "found_in": [
+        "arxiv"
+      ],
+      "relevance_score": 2,
+      "is_survey": false
+    },
+    {
+      "title": "Generative AI and Empirical Software Engineering: A Paradigm Shift",
+      "authors": [
+        "Christoph Treude",
+        "Margaret-Anne Storey"
+      ],
+      "year": 2025,
+      "abstract": "The adoption of large language models (LLMs) and autonomous agents in software engineering marks an enduring paradigm shift. These systems create new opportunities for tool design, workflow orchestration, and empirical observation, while fundamentally reshaping the roles of developers and the artifacts they produce. Although traditional empirical methods remain central to software engineering research, the rapid evolution of AI introduces new data modalities, alters causal assumptions, and challenges foundational constructs such as \"developer\", \"artifact\", and \"interaction\". As humans and AI agents increasingly co-create, the boundaries between social and technical actors blur, and the reproducibility of findings becomes contingent on model updates and prompt contexts. This vision paper examines how the integration of LLMs into software engineering disrupts established research paradigms. We discuss how it transforms the phenomena we study, the methods and theories we rely on, the data we analyze, and the threats to validity that arise in dynamic AI-mediated environments. Our aim is to help the empirical software engineering community adapt its questions, instruments, and validation standards to a future in which AI systems are not merely tools, but active collaborators shaping software engineering and its study.",
+      "url": "http://arxiv.org/abs/2502.08108v2",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2025-02-12",
+      "source": "arxiv",
+      "doi": null,
+      "arxiv_id": "2502.08108",
+      "found_in": [
+        "arxiv"
+      ],
+      "relevance_score": 2,
+      "is_survey": false
+    },
+    {
+      "title": "The Impact of AI-Generated Solutions on Software Architecture and Productivity: Results from a Survey Study",
+      "authors": [
+        "Giorgio Amasanti",
+        "Jasmin Jahic"
+      ],
+      "year": 2025,
+      "abstract": "AI-powered software tools are widely used to assist software engineers. However, there is still a need to understand the productivity benefits of such tools for software engineers. In addition to short-term benefits, there is a question of how adopting AI-generated solutions affects the quality of software over time (e.g., maintainability and extendability).\n  To provide some insight on these questions, we conducted a survey among software practitioners who use AI tools. Based on the data collected from our survey, we conclude that AI tools significantly increase the productivity of software engineers. However, the productivity benefits of using AI tools reduce as projects become more complex. The results also show that there are no significant negative influences of adopting AI-generated solutions on software quality, as long as those solutions are limited to smaller code snippets. However, when solving larger and more complex problems, AI tools generate solutions of a lower quality, indicating the need for architects to perform problem decomposition and solution integration.",
+      "url": "http://arxiv.org/abs/2506.17833v1",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2025-06-21",
+      "source": "arxiv",
+      "doi": null,
+      "arxiv_id": "2506.17833",
+      "found_in": [
+        "arxiv"
+      ],
+      "relevance_score": 2,
+      "is_survey": false
+    },
+    {
+      "title": "How Developers Interact with AI: A Taxonomy of Human-AI Collaboration in Software Engineering",
+      "authors": [
+        "Christoph Treude",
+        "Marco A. Gerosa"
+      ],
+      "year": 2025,
+      "abstract": "Artificial intelligence (AI), including large language models and generative AI, is emerging as a significant force in software development, offering developers powerful tools that span the entire development lifecycle. Although software engineering research has extensively studied AI tools in software development, the specific types of interactions between developers and these AI-powered tools have only recently begun to receive attention. Understanding and improving these interactions has the potential to enhance productivity, trust, and efficiency in AI-driven workflows. In this paper, we propose a taxonomy of interaction types between developers and AI tools, identifying eleven distinct interaction types, such as auto-complete code suggestions, command-driven actions, and conversational assistance. Building on this taxonomy, we outline a research agenda focused on optimizing AI interactions, improving developer control, and addressing trust and usability challenges in AI-assisted development. By establishing a structured foundation for studying developer-AI interactions, this paper aims to stimulate research on creating more effective, adaptive AI tools for software development.",
+      "url": "http://arxiv.org/abs/2501.08774v2",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2025-01-15",
+      "source": "arxiv",
+      "doi": null,
+      "arxiv_id": "2501.08774",
+      "found_in": [
+        "arxiv"
+      ],
+      "relevance_score": 2,
+      "is_survey": false
+    },
+    {
+      "title": "Morescient GAI for Software Engineering (Extended Version)",
+      "authors": [
+        "Marcus Kessel",
+        "Colin Atkinson"
+      ],
+      "year": 2024,
+      "abstract": "The ability of Generative AI (GAI) technology to automatically check, synthesize and modify software engineering artifacts promises to revolutionize all aspects of software engineering. Using GAI for software engineering tasks is consequently one of the most rapidly expanding fields of software engineering research, with over a hundred LLM-based code models having been published since 2021. However, the overwhelming majority of existing code models share a major weakness - they are exclusively trained on the syntactic facet of software, significantly lowering their trustworthiness in tasks dependent on software semantics. To address this problem, a new class of \"Morescient\" GAI is needed that is \"aware\" of (i.e., trained on) both the semantic and static facets of software. This, in turn, will require a new generation of software observation platforms capable of generating large quantities of execution observations in a structured and readily analyzable way. In this paper, we present a vision and roadmap for how such \"Morescient\" GAI models can be engineered, evolved and disseminated according to the principles of open science.",
+      "url": "http://arxiv.org/abs/2406.04710v2",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2024-06-07",
+      "source": "arxiv",
+      "doi": "10.1145/3709354",
+      "arxiv_id": "2406.04710",
+      "found_in": [
+        "arxiv"
+      ],
+      "relevance_score": 2,
+      "is_survey": false
+    },
+    {
+      "title": "Leveraging Generative AI: Improving Software Metadata Classification with Generated Code-Comment Pairs",
+      "authors": [
+        "Samah Syed",
+        "Angel Deborah S"
+      ],
+      "year": 2023,
+      "abstract": "In software development, code comments play a crucial role in enhancing code comprehension and collaboration. This research paper addresses the challenge of objectively classifying code comments as \"Useful\" or \"Not Useful.\" We propose a novel solution that harnesses contextualized embeddings, particularly BERT, to automate this classification process. We address this task by incorporating generated code and comment pairs. The initial dataset comprised 9048 pairs of code and comments written in C, labeled as either Useful or Not Useful. To augment this dataset, we sourced an additional 739 lines of code-comment pairs and generated labels using a Large Language Model Architecture, specifically BERT. The primary objective was to build classification models that can effectively differentiate between useful and not useful code comments. Various machine learning algorithms were employed, including Logistic Regression, Decision Tree, K-Nearest Neighbors (KNN), Support Vector Machine (SVM), Gradient Boosting, Random Forest, and a Neural Network. Each algorithm was evaluated using precision, recall, and F1-score metrics, both with the original seed dataset and the augmented dataset. This study showcases the potential of generative AI for enhancing binary code comment quality classification models, providing valuable insights for software developers and researchers in the field of natural language processing and software engineering.",
+      "url": "http://arxiv.org/abs/2311.03365v1",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2023-10-14",
+      "source": "arxiv",
+      "doi": null,
+      "arxiv_id": "2311.03365",
+      "found_in": [
+        "arxiv"
+      ],
+      "relevance_score": 2,
+      "is_survey": false
+    },
+    {
+      "title": "An Exploratory Study of V-Model in Building ML-Enabled Software: A Systems Engineering Perspective",
+      "authors": [
+        "Jie JW Wu"
+      ],
+      "year": 2023,
+      "abstract": "Machine learning (ML) components are being added to more and more critical and impactful software systems, but the software development process of real-world production systems from prototyped ML models remains challenging with additional complexity and interdisciplinary collaboration challenges. This poses difficulties in using traditional software lifecycle models such as waterfall, spiral, or agile models when building ML-enabled systems. In this research, we apply a Systems Engineering lens to investigate the use of V-Model in addressing the interdisciplinary collaboration challenges when building ML-enabled systems. By interviewing practitioners from software companies, we established a set of 8 propositions for using V-Model to manage interdisciplinary collaborations when building products with ML components. Based on the propositions, we found that despite requiring additional efforts, the characteristics of V-Model align effectively with several collaboration challenges encountered by practitioners when building ML-enabled systems. We recommend future research to investigate new process models, frameworks and tools that leverage the characteristics of V-Model such as the system decomposition, clear system boundary, and consistency of Validation & Verification (V&V) for building ML-enabled systems.",
+      "url": "http://arxiv.org/abs/2308.05381v4",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2023-08-10",
+      "source": "arxiv",
+      "doi": "10.1145/3644815.3644951",
+      "arxiv_id": "2308.05381",
+      "found_in": [
+        "arxiv"
+      ],
+      "relevance_score": 2,
+      "is_survey": false
+    },
+    {
+      "title": "Exposure to World War II and Its Labor Market Consequences over the Life Cycle",
+      "authors": [
+        "Sebastian T. Braun",
+        "Jan Stuhler"
+      ],
+      "year": 2023,
+      "abstract": "With 70 million dead, World War II remains the most devastating conflict in history. Among the survivors, millions were displaced, returned maimed from the battlefield, or endured years of captivity. We examine the effects of such war exposures on labor market careers, showing that they often become apparent only at certain life stages. While war injuries reduced employment in old age, former prisoners of war prolonged their time in the workforce before retiring. Many displaced workers, especially women, never returned to employment. These responses align with standard life-cycle theory and thus likely hold relevance for other conflicts.",
+      "url": "http://arxiv.org/abs/2303.14486v2",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2023-03-25",
+      "source": "arxiv",
+      "doi": null,
+      "arxiv_id": "2303.14486",
+      "found_in": [
+        "arxiv"
+      ],
+      "relevance_score": 2,
+      "is_survey": false
+    },
+    {
+      "title": "Software Optimization for Generative AI",
+      "authors": [
+        "Ishneet Kaur Dua",
+        "Parth Girish Patel"
+      ],
+      "year": 2024,
+      "abstract": "",
+      "url": "https://doi.org/10.1007/979-8-8688-0917-0_4",
+      "venue": "Optimizing Generative AI Workloads for Sustainability",
+      "citation_count": 0,
+      "publication_date": "2024",
+      "source": "crossref",
+      "doi": "10.1007/979-8-8688-0917-0_4",
+      "arxiv_id": null,
+      "crossref_metadata": {
+        "type": "book-chapter",
+        "is_review_of": []
+      },
+      "found_in": [
+        "crossref"
+      ],
+      "relevance_score": 2,
+      "is_survey": false
+    },
+    {
+      "title": "The Promise of Generative AI for Software Startups: Potential Benefits and Use Cases",
+      "authors": [
+        "Kai-Kristian Kemell",
+        "Henry Edison"
+      ],
+      "year": 2026,
+      "abstract": "",
+      "url": "https://doi.org/10.1007/978-3-032-04294-1_3",
+      "venue": "Advances in Software Startups",
+      "citation_count": 0,
+      "publication_date": "2026",
+      "source": "crossref",
+      "doi": "10.1007/978-3-032-04294-1_3",
+      "arxiv_id": null,
+      "crossref_metadata": {
+        "type": "book-chapter",
+        "is_review_of": []
+      },
+      "found_in": [
+        "crossref"
+      ],
+      "relevance_score": 2,
+      "is_survey": false
+    },
+    {
+      "title": "Constructing generative AI software",
+      "authors": [
+        "Miroslaw Staron"
+      ],
+      "year": 2026,
+      "abstract": "",
+      "url": "https://doi.org/10.1016/b978-0-44-327606-4.00012-x",
+      "venue": "Engineering Generative AI-Based Software",
+      "citation_count": 0,
+      "publication_date": "2026",
+      "source": "crossref",
+      "doi": "10.1016/b978-0-44-327606-4.00012-x",
+      "arxiv_id": null,
+      "crossref_metadata": {
+        "type": "book-chapter",
+        "is_review_of": []
+      },
+      "found_in": [
+        "crossref"
+      ],
+      "relevance_score": 2,
+      "is_survey": false
+    },
+    {
+      "title": "Deployment of generative AI software",
+      "authors": [
+        "Miroslaw Staron"
+      ],
+      "year": 2026,
+      "abstract": "",
+      "url": "https://doi.org/10.1016/b978-0-44-327606-4.00017-9",
+      "venue": "Engineering Generative AI-Based Software",
+      "citation_count": 0,
+      "publication_date": "2026",
+      "source": "crossref",
+      "doi": "10.1016/b978-0-44-327606-4.00017-9",
+      "arxiv_id": null,
+      "crossref_metadata": {
+        "type": "book-chapter",
+        "is_review_of": []
+      },
+      "found_in": [
+        "crossref"
+      ],
+      "relevance_score": 2,
+      "is_survey": false
+    },
+    {
+      "title": "Implementation and quality assurance of generative AI software",
+      "authors": [
+        "Miroslaw Staron"
+      ],
+      "year": 2026,
+      "abstract": "",
+      "url": "https://doi.org/10.1016/b978-0-44-327606-4.00015-5",
+      "venue": "Engineering Generative AI-Based Software",
+      "citation_count": 0,
+      "publication_date": "2026",
+      "source": "crossref",
+      "doi": "10.1016/b978-0-44-327606-4.00015-5",
+      "arxiv_id": null,
+      "crossref_metadata": {
+        "type": "book-chapter",
+        "is_review_of": []
+      },
+      "found_in": [
+        "crossref"
+      ],
+      "relevance_score": 2,
+      "is_survey": false
+    },
+    {
+      "title": "Chapter 2: Moralizing the Labor Market",
+      "authors": [],
+      "year": 2026,
+      "abstract": "",
+      "url": "https://doi.org/10.7758/mlmi9733.5689",
+      "venue": "Inside Jobs: Prison Work in the American Labor Market",
+      "citation_count": 0,
+      "publication_date": "2026-05-01",
+      "source": "crossref",
+      "doi": "10.7758/mlmi9733.5689",
+      "arxiv_id": null,
+      "crossref_metadata": {
+        "type": "book-chapter",
+        "is_review_of": []
+      },
+      "found_in": [
+        "crossref"
+      ],
+      "relevance_score": 2,
+      "is_survey": false
+    },
+    {
+      "title": "Removing the Ladder from the Bottom Rung: Agentic AI, the Erosion of Apprenticeship, and the Crisis of Building Professional Judgement",
+      "authors": [
+        "Zahra Zahedi"
+      ],
+      "year": 2026,
+      "abstract": "",
+      "url": "https://doi.org/10.2139/ssrn.7682720",
+      "venue": "SSRN Electronic Journal",
+      "citation_count": 0,
+      "publication_date": "2026-01-01",
+      "source": "open_alex",
+      "doi": "10.2139/ssrn.7682720",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W7225615308",
+          "doi": "https://doi.org/10.2139/ssrn.7682720",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": true,
+          "oa_status": "green",
+          "authors": [
+            {
+              "raw_name": "Zahra Zahedi",
+              "display_name": "Zahra Zahedi",
+              "id": "https://openalex.org/A5017857124",
+              "orcid": "https://orcid.org/0000-0002-0160-8152"
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://doi.org/10.2139/ssrn.7682720",
+              "pdf_url": null,
+              "is_oa": true,
+              "license": "cc-by",
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S4210172589"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 1,
+      "is_survey": false
+    },
+    {
+      "title": "What Is Agentic AI?",
+      "authors": [],
+      "year": 2025,
+      "abstract": "",
+      "url": "https://doi.org/10.64240/876c469a53",
+      "venue": "",
+      "citation_count": 0,
+      "publication_date": "2025-01-01",
+      "source": "open_alex",
+      "doi": "10.64240/876c469a53",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W4411763693",
+          "doi": "https://doi.org/10.64240/876c469a53",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": false,
+          "oa_status": "closed",
+          "authors": [],
+          "locations": [
+            {
+              "landing_page_url": "https://doi.org/10.64240/876c469a53",
+              "pdf_url": null,
+              "is_oa": false,
+              "license": null,
+              "version": "submittedVersion",
+              "source_id": null
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 1,
+      "is_survey": false
+    },
+    {
+      "title": "The Future of AI-Driven Software Engineering",
+      "authors": [
+        "Valerio Terragni",
+        "Annie Vella",
+        "Partha Roop",
+        "Kelly Blincoe"
+      ],
+      "year": 2024,
+      "abstract": "A paradigm shift is underway in Software Engineering, with AI systems such as LLMs playing an increasingly important role in boosting software development productivity. This trend is anticipated to persist. In the next years, we expect a growing symbiotic partnership between human software developers and AI. The Software Engineering research community cannot afford to overlook this trend; we must address the key research challenges posed by the integration of AI into the software development process. In this paper, we present our vision of the future of software development in an AI-driven world and explore the key challenges that our research community should address to realize this vision.",
+      "url": "http://arxiv.org/abs/2406.07737v2",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2024-06-11",
+      "source": "arxiv",
+      "doi": "10.1145/3715003",
+      "arxiv_id": "2406.07737",
+      "found_in": [
+        "arxiv"
+      ],
+      "relevance_score": 1,
+      "is_survey": false
+    },
+    {
+      "title": "Privacy and Copyright Protection in Generative AI: A Lifecycle Perspective",
+      "authors": [
+        "Dawen Zhang",
+        "Boming Xia",
+        "Yue Liu",
+        "Xiwei Xu",
+        "Thong Hoang",
+        "Zhenchang Xing",
+        "Mark Staples",
+        "Qinghua Lu",
+        "Liming Zhu"
+      ],
+      "year": 2023,
+      "abstract": "The advent of Generative AI has marked a significant milestone in artificial intelligence, demonstrating remarkable capabilities in generating realistic images, texts, and data patterns. However, these advancements come with heightened concerns over data privacy and copyright infringement, primarily due to the reliance on vast datasets for model training. Traditional approaches like differential privacy, machine unlearning, and data poisoning only offer fragmented solutions to these complex issues. Our paper delves into the multifaceted challenges of privacy and copyright protection within the data lifecycle. We advocate for integrated approaches that combines technical innovation with ethical foresight, holistically addressing these concerns by investigating and devising solutions that are informed by the lifecycle perspective. This work aims to catalyze a broader discussion and inspire concerted efforts towards data privacy and copyright integrity in Generative AI.",
+      "url": "http://arxiv.org/abs/2311.18252v3",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2023-11-30",
+      "source": "arxiv",
+      "doi": "10.1145/3644815.3644952",
+      "arxiv_id": "2311.18252",
+      "found_in": [
+        "arxiv"
+      ],
+      "relevance_score": 1,
+      "is_survey": false
+    },
+    {
+      "title": "Automated Description Generation for Software Patches",
+      "authors": [
+        "Thanh Trong Vu",
+        "Tuan-Dung Bui",
+        "Thanh-Dat Do",
+        "Thu-Trang Nguyen",
+        "Hieu Dinh Vo",
+        "Son Nguyen"
+      ],
+      "year": 2024,
+      "abstract": "Software patches are pivotal in refining and evolving codebases, addressing bugs, vulnerabilities, and optimizations. Patch descriptions provide detailed accounts of changes, aiding comprehension and collaboration among developers. However, manual description creation poses challenges in terms of time consumption and variations in quality and detail. In this paper, we propose PATCHEXPLAINER, an approach that addresses these challenges by framing patch description generation as a machine translation task. In PATCHEXPLAINER, we leverage explicit representations of critical elements, historical context, and syntactic conventions. Moreover, the translation model in PATCHEXPLAINER is designed with an awareness of description similarity. Particularly, the model is explicitly trained to recognize and incorporate similarities present in patch descriptions clustered into groups, improving its ability to generate accurate and consistent descriptions across similar patches. The dual objectives maximize similarity and accurately predict affiliating groups. Our experimental results on a large dataset of real-world software patches show that PATCHEXPLAINER consistently outperforms existing methods, with improvements up to 189% in BLEU, 5.7X in Exact Match rate, and 154% in Semantic Similarity, affirming its effectiveness in generating software patch descriptions.",
+      "url": "http://arxiv.org/abs/2402.03805v2",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2024-02-06",
+      "source": "arxiv",
+      "doi": "10.1016/j.infsof.2024.107543",
+      "arxiv_id": "2402.03805",
+      "found_in": [
+        "arxiv"
+      ],
+      "relevance_score": 1,
+      "is_survey": false
+    },
+    {
+      "title": "AI Exposure and the Changing Responsibilities in Job Postings",
+      "authors": [
+        "Dora Zhao",
+        "Lin Ai",
+        "Pranav Khadpe",
+        "Siddharth Suri",
+        "Scott Counts"
+      ],
+      "year": 2026,
+      "abstract": "The growing adoption of artificial intelligence (AI) in the workplace has raised questions about how employer demand for different work activities is changing. We examine how the prevalence and content of work activities in online job postings change in association with activity-level measures of AI exposure, derived from Copilot and Claude usage. To enable systematic comparisons, we develop a pipeline that extracts the responsibilities from job advertisements and maps them onto O*NET's standardized taxonomy of Intermediate Work Activities (IWAs). We then apply this approach to 50,000 job advertisements from 33 firms between 2023 and 2025. From this analysis, we first find that explicit mentions of AI increased by 66%, although much of this growth occurs outside descriptions of the actual work activities associated with a job. Looking specifically at the advertised job responsibilities, activities with greater AI exposure tend to decline in advertised prevalence, but only mildly as a share of the total number of responsibilities. At the same time, more AI-exposed work activities increasingly are associated with explicitly AI-related responsibilities, suggesting that employers are looking to hire people who can perform these responsibilities with AI.",
+      "url": "http://arxiv.org/abs/2611.09870v1",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2026-11-06",
+      "source": "arxiv",
+      "doi": null,
+      "arxiv_id": "2611.09870",
+      "found_in": [
+        "arxiv"
+      ],
+      "relevance_score": 1,
+      "is_survey": false
+    },
+    {
+      "title": "Securing the Agent: Vendor-Neutral, Multitenant Enterprise Retrieval and Tool Use",
+      "authors": [
+        "Francisco Javier Arceo",
+        "Varsha Prasad Narsing"
+      ],
+      "year": 2026,
+      "abstract": "Retrieval-Augmented Generation (RAG) and agentic AI systems are increasingly prevalent in enterprise AI deployments. However, real enterprise environments introduce challenges largely absent from academic treatments and consumer-facing APIs: multiple tenants with heterogeneous data, strict access-control requirements, regulatory compliance, and cost pressures that demand shared infrastructure.\n  A fundamental problem underlies existing RAG architectures in these settings: retrieval systems rank documents by relevance--whether through semantic similarity, keyword matching, or hybrid approaches--not by authorization, so a query from one tenant can surface another tenant's confidential data simply because it scores highest. We formalize this gap and analyze additional shortcomings--including tool-mediated disclosure, context accumulation across turns, and client-side orchestration bypass--that arise when agentic systems conflate relevance with authorization. To address these challenges, we introduce a layered isolation architecture combining policy-aware ingestion, retrieval-time gating, and shared inference, enforced through server-side agentic orchestration. This approach centralizes security-critical operations--tool execution authorization, state isolation, and policy enforcement--on the server, creating natural enforcement points for multitenant isolation while allowing client-side frameworks to retain control over agent composition and latency-sensitive operations.\n  We validate the proposed architecture through an open-source implementation in OGX, a vendor-neutral framework that implements an OpenAI-compatible, open-source Responses API with server-side multi-turn orchestration. We evaluate it empirically and show that ABAC gating eliminates cross-tenant leakage while introducing negligible overhead.",
+      "url": "http://arxiv.org/abs/2605.05287v1",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2026-05-06",
+      "source": "arxiv",
+      "doi": "10.1145/3786335.3813145",
+      "arxiv_id": "2605.05287",
+      "found_in": [
+        "arxiv"
+      ],
+      "relevance_score": 1,
+      "is_survey": false
+    },
+    {
+      "title": "Why Johnny Can't Use Agents: Industry Aspirations vs. User Realities with AI Agents",
+      "authors": [
+        "Pradyumna Shome",
+        "Sashreek Krishnan",
+        "Sauvik Das"
+      ],
+      "year": 2025,
+      "abstract": "There is growing imprecision about what \"AI agents\" are, what they can do, and how effectively they can be used by their intended users. We pose two key research questions: (i) How does the tech industry conceive and market \"AI agents\"? (ii) What challenges do end-users face when attempting to use commercial AI agents for their advertised uses? We first performed a systematic review of marketed use cases for 102 commercial AI agents, finding that they fall into three umbrella categories: orchestration, creation, and insight. We then evaluated whether end-users could realize these marketed capabilities in practice: we conducted a usability assessment where N = 31 participants attempted representative tasks for each of these categories on two popular commercial AI agent tools: Operator and Manus. We found that users were generally impressed with these agents but faced significant usability challenges ranging from agent capabilities that were misaligned with user mental models to agents lacking the meta-cognitive abilities necessary for effective collaboration.",
+      "url": "http://arxiv.org/abs/2509.14528v2",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2025-09-18",
+      "source": "arxiv",
+      "doi": "10.1145/3786335.3813140",
+      "arxiv_id": "2509.14528",
+      "found_in": [
+        "arxiv"
+      ],
+      "relevance_score": 1,
+      "is_survey": false
+    },
+    {
+      "title": "Security, privacy, and agentic AI in a regulatory view: From definitions and distinctions to provisions and reflections",
+      "authors": [
+        "Shiliang Zhang",
+        "Sabita Maharjan"
+      ],
+      "year": 2026,
+      "abstract": "The rapid proliferation of artificial intelligence (AI) technologies has led to a dynamic regulatory landscape, where legislative frameworks strive to keep pace with technical advancements. As AI paradigms shift towards greater autonomy, specifically in the form of agentic AI, it becomes increasingly challenging to precisely articulate regulatory stipulations. This challenge is even more acute in the domains of security and privacy, where the capabilities of autonomous agents often blur traditional legal and technical boundaries. This paper reviews the evolving European Union (EU) AI regulatory provisions via analyzing 24 relevant documents published between 2024 and 2025. From this review, we provide a clarification of critical definitions. We deconstruct the regulatory interpretations of security, privacy, and agentic AI, distinguishing them from closely related concepts to resolve ambiguity. We synthesize the reviewed documents to articulate the current state of regulatory provisions targeting different types of AI, particularly those related to security and privacy aspects. We analyze and reflect on the existing provisions in the regulatory dimension to better align security and privacy obligations with AI and agentic behaviors. These insights serve to inform policymakers, developers, and researchers on the compliance and AI governance in the society with increasing algorithmic agencies.",
+      "url": "http://arxiv.org/abs/2603.18914v1",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2026-03-19",
+      "source": "arxiv",
+      "doi": null,
+      "arxiv_id": "2603.18914",
+      "found_in": [
+        "arxiv"
+      ],
+      "relevance_score": 1,
+      "is_survey": false
+    },
+    {
+      "title": "Patterns for Startup Pitch Video Creation with Generative AI Support",
+      "authors": [
+        "Marko Nakov",
+        "Xiaofeng Wang",
+        "Eduardo Guerra"
+      ],
+      "year": 2026,
+      "abstract": "",
+      "url": "https://doi.org/10.1007/978-3-032-04294-1_5",
+      "venue": "Advances in Software Startups",
+      "citation_count": 0,
+      "publication_date": "2026",
+      "source": "crossref",
+      "doi": "10.1007/978-3-032-04294-1_5",
+      "arxiv_id": null,
+      "crossref_metadata": {
+        "type": "book-chapter",
+        "is_review_of": []
+      },
+      "found_in": [
+        "crossref"
+      ],
+      "relevance_score": 1,
+      "is_survey": false
+    },
+    {
+      "title": "Summary and current trends",
+      "authors": [
+        "Miroslaw Staron"
+      ],
+      "year": 2026,
+      "abstract": "",
+      "url": "https://doi.org/10.1016/b978-0-44-327606-4.00019-2",
+      "venue": "Elsevier eBooks",
+      "citation_count": 0,
+      "publication_date": "2026-01-01",
+      "source": "open_alex",
+      "doi": "10.1016/b978-0-44-327606-4.00019-2",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W7124741281",
+          "doi": "https://doi.org/10.1016/b978-0-44-327606-4.00019-2",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": false,
+          "oa_status": "closed",
+          "authors": [
+            {
+              "raw_name": "Miroslaw Staron",
+              "display_name": "Miroslaw Staron",
+              "id": "https://openalex.org/A5074020697",
+              "orcid": "https://orcid.org/0000-0002-9052-0864"
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://doi.org/10.1016/b978-0-44-327606-4.00019-2",
+              "pdf_url": null,
+              "is_oa": false,
+              "license": null,
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S4306463230"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 0,
+      "is_survey": false
+    },
+    {
+      "title": "Faith in AI can narrow the futures individuals consider",
+      "authors": [
+        "Aoi Naito",
+        "Hirokazu Shirado"
+      ],
+      "year": 2026,
+      "abstract": "Artificial intelligence (AI) predictions are increasingly used to inform human decisions. Here, using a behavioral implementation of the classic Newcomb's paradox in 1,305 participants, we show that AI predictions can also shape the reasoning people use to make a decision. In this paradigm, perceived predictive authority can alter how people reason about their future actions, leading them to forgo a guaranteed reward. Over 40% of participants treated AI as such a predictive authority about their own behavior, significantly increasing the odds of forgoing the guaranteed reward by a factor of 3.39 (95% CI: 2.45-4.70) and reducing earnings by 10.7-42.9%. The effect appeared across AI presentations and decision contexts and remained detectable even when predictions repeatedly failed. When people perceive AI as capable of predicting their personal behavior, the mere presence of AI predictions may shape their decision-making, narrowing the futures they consider.",
+      "url": "http://arxiv.org/abs/2603.28944v2",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2026-03-30",
+      "source": "arxiv",
+      "doi": null,
+      "arxiv_id": "2603.28944",
+      "found_in": [
+        "arxiv"
+      ],
+      "relevance_score": 0,
+      "is_survey": false
+    },
+    {
+      "title": "Generative AI and the Future of Professional Software Development: Survey Findings from Finland",
+      "authors": [
+        "Samuli Määttä",
+        "Markus Kelanti",
+        "Burak Turhan"
+      ],
+      "year": 2026,
+      "abstract": "In recent years, it has become common for generative AI-based software development tools to be experimented with, adopted, and used in professional software development. To understand the effects of this generative AI transformation in the Finnish context, we conducted a survey targeting software professionals working in Finland. 163 survey responses were collected during two months, from December 2025 to February 2026. In this paper, we report a qualitative analysis of 100 respondents' perspectives on the future role of generative AI in professional software development, based on the responses to two optional open-ended questions in the survey. The results offer a practitioner-centred snapshot of how software professionals currently reason about the effects of generative AI on roles, skills, productivity, software quality, and the sustainability of expertise in the field.",
+      "url": "https://doi.org/10.1145/3803437.3805619",
+      "venue": "ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)",
+      "citation_count": 4,
+      "publication_date": "2026-07-05",
+      "source": "open_alex",
+      "doi": "10.1145/3803437.3805619",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W7169540935",
+          "doi": "https://doi.org/10.1145/3803437.3805619",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": true,
+          "oa_status": "hybrid",
+          "authors": [
+            {
+              "raw_name": "Samuli Määttä",
+              "display_name": "Samuli Määttä",
+              "id": "https://openalex.org/A5122880845",
+              "orcid": "https://orcid.org/0009-0006-0209-4057"
+            },
+            {
+              "raw_name": "Markus Kelanti",
+              "display_name": "Markus Kelanti",
+              "id": "https://openalex.org/A5063487722",
+              "orcid": "https://orcid.org/0000-0003-1886-8521"
+            },
+            {
+              "raw_name": "Burak Turhan",
+              "display_name": "Burak Turhan",
+              "id": "https://openalex.org/A5044710601",
+              "orcid": "https://orcid.org/0000-0003-1511-2163"
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://doi.org/10.1145/3803437.3805619",
+              "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3803437.3805619",
+              "is_oa": true,
+              "license": "cc-by",
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S4363608883"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 2,
+      "is_survey": true
+    },
+    {
+      "title": "Towards trustworthy agentic AI: a comprehensive survey of safety, robustness, privacy, and system security",
+      "authors": [
+        "Jinhu Qi",
+        "Muzhi Li",
+        "Jiahong Liu",
+        "Yuqin Shu",
+        "Dianzhi Yu",
+        "Shicheng Ma",
+        "Wenqian Cui",
+        "Yiyang Zhao",
+        "Yiyi Chen",
+        "Ruoxi Jiang",
+        "Irwin King",
+        "Zenglin Xu"
+      ],
+      "year": 2026,
+      "abstract": "Agentic AI systems -- Large Language Models (LLMs) augmented with planning, tool use, memory, and long-horizon interactions -- can execute complex tasks autonomously, but their multi-step trajectories introduce new failure modes that challenge trustworthiness. This survey provides a focused examination of trustworthy agentic AI through two core dimensions that are critical for high-risk deployments: Safety and Robustness, and Privacy and System Security. For each dimension, we clarify key concepts, identify where risks emerge along the agent workflow, and summarize stage-targeted mitigation strategies. Other trustworthiness aspects (value alignment, transparency, fairness, and accountability) are discussed as relevant context rather than parallel chapters. To support consistent comparison and deployment decisions, we consolidate evaluation into a unified metrics-and-benchmarks hub, emphasizing both outcome and process signals (e.g., constraint violations, trace completeness, and adversarial success rates) and offering scenario-to-metric guidance for release gating. We conclude by outlining open challenges such as self-evolving agents, runtime monitoring and verification, privacy-preserving personalization, and the trust-utility trade-off, and present a case study of real-world security failures in open-source agentic systems. Our goal is to serve as a practical reference for researchers and practitioners building trustworthy agentic systems in high-stakes environments.",
+      "url": "http://arxiv.org/abs/2605.23989v1",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2026-05-17",
+      "source": "arxiv",
+      "doi": "10.20935/AcadAI8260",
+      "arxiv_id": "2605.23989",
+      "found_in": [
+        "arxiv"
+      ],
+      "relevance_score": 1,
+      "is_survey": true
+    }
+  ]
+}
