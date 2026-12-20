@@ -10,8 +10,9 @@ Bu depo, **Yönetim Bilişim Sistemleri (YBS / MIS) son sınıf öğrencileri** 
 
 ## Hızlı Erişim (Öğrenciler İçin)
 
-| Ne Arıyorsun? | Dosya |
+| Ne Arıyorsun? | Dosya / Bağlantı |
 |---|---|
+| **0. Canlı Sunum (Tarayıcıda Tam Ekran Aç — `←/→`, `F`)** | **[sunum.html (Canlı GitHub Pages)](https://miracmenekse.github.io/ybs-kariyer-2026-2031/sunum.html)** · [Dosyayı İndir](sunum.html) |
 | **1. Nereye Başvuracağım? (22 Aday / Genç Yetenek Programı + Resmi Linkler)** | [aday-programlari-rehberi.md](aday-programlari-rehberi.md) |
 | **2. Sunum Slaytları (18 Slayt — Konuşmacı Notlarıyla)** | [sunum-mirac-final.md](sunum-mirac-final.md) |
 | **3. Hızlı Özet Rapor (Rol Tablosu, Öngörülebilirlik Matrisi, Yetkinlik Haritası, İnsanlar Ne Diyor?)** | [rapor.md](rapor.md) |

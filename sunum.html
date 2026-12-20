@@ -1,0 +1,997 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yapay Zekâ Çağında YBS Mezunu Olmak (2026–2031) — Miraç Menekşe</title>
+<style>
+  :root {
+    --bg: #090e1a;
+    --surface: #11192c;
+    --surface2: #17223b;
+    --border: rgba(148, 163, 184, 0.18);
+    --text: #f1f5f9;
+    --muted: #94a3b8;
+    --cyan: #38bdf8;
+    --indigo: #818cf8;
+    --green: #34d399;
+    --amber: #fbbf24;
+    --red: #f87171;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    overflow: hidden;
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .deck {
+    width: 100vw;
+    height: 100vh;
+    position: relative;
+  }
+  .slide {
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 100%;
+    height: 100%;
+    padding: 38px 56px 26px;
+    background: radial-gradient(circle at 85% 15%, rgba(56, 189, 248, 0.09), transparent 45%),
+                radial-gradient(circle at 12% 85%, rgba(129, 140, 248, 0.09), transparent 45%),
+                var(--bg);
+  }
+  .slide.active { display: flex; }
+  .kicker {
+    font-size: 12px;
+    letter-spacing: 1.6px;
+    font-weight: 700;
+    color: var(--cyan);
+    text-transform: uppercase;
+    margin-bottom: 8px;
+  }
+  h1 {
+    font-size: clamp(26px, 3.2vw, 42px);
+    line-height: 1.15;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+  }
+  .grad {
+    background: linear-gradient(90deg, var(--cyan), var(--indigo), var(--green));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  .subtitle {
+    font-size: clamp(15px, 1.5vw, 20px);
+    color: var(--muted);
+    margin-top: 8px;
+  }
+  .s-body {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 16px;
+    margin: 14px 0;
+  }
+  .s-foot {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid var(--border);
+    padding-top: 10px;
+    font-size: 12px;
+    color: var(--muted);
+  }
+  .pg { font-weight: 700; color: var(--text); }
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  .three-col { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .four-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+  .prog-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 18px 20px;
+  }
+  .card.good { border-color: rgba(52, 211, 153, 0.45); background: linear-gradient(180deg, rgba(52,211,153,0.06), var(--surface)); }
+  .card.danger { border-color: rgba(248, 113, 113, 0.45); background: linear-gradient(180deg, rgba(248,113,113,0.06), var(--surface)); }
+  .card.warn { border-color: rgba(251, 191, 36, 0.45); background: linear-gradient(180deg, rgba(251,191,36,0.06), var(--surface)); }
+  .card-tag {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: var(--cyan);
+    margin-bottom: 8px;
+  }
+  .card.good .card-tag { color: var(--green); }
+  .card.danger .card-tag { color: var(--red); }
+  .card.warn .card-tag { color: var(--amber); }
+  .card h3 { font-size: 18px; margin-bottom: 8px; line-height: 1.3; }
+  .card p { font-size: 14.5px; line-height: 1.5; color: #dbeafe; }
+  .muted { color: var(--muted) !important; font-size: 13.5px !important; }
+  .clean-list { list-style: none; display: flex; flex-direction: column; gap: 9px; }
+  .clean-list li { font-size: 14.5px; line-height: 1.45; padding-left: 16px; position: relative; color: #e2e8f0; }
+  .clean-list li::before { content: "▸"; position: absolute; left: 0; color: var(--cyan); font-weight: 700; }
+  .cover-grid, .closing-grid { display: grid; grid-template-columns: 1.45fr 0.85fr; gap: 28px; align-items: center; }
+  .speaker-card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 24px 28px; }
+  .speaker-name { font-size: 26px; font-weight: 800; margin-bottom: 6px; }
+  .speaker-role { font-size: 16px; color: var(--muted); margin-bottom: 4px; }
+  .pill-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+  .pill { background: var(--surface2); border: 1px solid var(--border); padding: 6px 12px; border-radius: 999px; font-size: 12.5px; color: var(--cyan); font-weight: 600; }
+  .qr-box {
+    background: var(--surface);
+    border: 1px solid rgba(56,189,248,0.4);
+    border-radius: 16px;
+    padding: 18px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+  }
+  .qr-frame { background: #ffffff; padding: 10px; border-radius: 12px; display: inline-flex; }
+  .qr-label { font-size: 13px; font-weight: 700; color: var(--text); }
+  .qr-url { font-size: 11.5px; font-family: ui-monospace, SFMono-Regular, monospace; color: var(--cyan); word-break: break-all; }
+  .timeline { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+  .t-item { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 16px; }
+  .t-item.accent { border-color: rgba(56,189,248,0.6); background: linear-gradient(180deg, rgba(56,189,248,0.10), var(--surface)); }
+  .t-year { font-size: 13px; font-weight: 800; color: var(--cyan); margin-bottom: 4px; }
+  .t-head { font-size: 15.5px; font-weight: 700; margin-bottom: 6px; }
+  .t-desc { font-size: 13.5px; color: var(--muted); line-height: 1.45; }
+  .quote-banner {
+    background: linear-gradient(90deg, rgba(56,189,248,0.12), rgba(129,140,248,0.12));
+    border-left: 4px solid var(--cyan);
+    padding: 14px 18px;
+    border-radius: 10px;
+    font-size: 15.5px;
+    line-height: 1.45;
+  }
+  .ask-box {
+    background: rgba(251, 191, 36, 0.10);
+    border: 1px solid rgba(251, 191, 36, 0.45);
+    border-radius: 12px;
+    padding: 12px 16px;
+    font-size: 14.5px;
+    line-height: 1.45;
+  }
+  .ask-badge {
+    display: inline-block;
+    background: var(--amber);
+    color: #090e1a;
+    font-weight: 800;
+    font-size: 11px;
+    padding: 2px 8px;
+    border-radius: 6px;
+    margin-right: 8px;
+    vertical-align: middle;
+  }
+  .kpi-list { display: flex; flex-direction: column; gap: 12px; margin-top: 6px; }
+  .kpi-row { display: flex; align-items: center; gap: 14px; font-size: 15px; }
+  .kpi-num { font-size: 28px; font-weight: 800; min-width: 82px; }
+  .big-stat { font-size: 56px; font-weight: 900; line-height: 1; margin: 6px 0 10px; }
+  .green, .green-txt { color: var(--green); }
+  .red { color: var(--red); }
+  .amber { color: var(--amber); }
+  .cyan, .cyan-txt { color: var(--cyan); }
+  .strip {
+    display: flex;
+    justify-content: space-between;
+    gap: 14px;
+    background: var(--surface2);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 12px 18px;
+    font-size: 13.5px;
+  }
+  .strip span { color: var(--muted); font-size: 12px; }
+  .bar-group { display: flex; flex-direction: column; gap: 7px; margin: 8px 0 12px; }
+  .bar-label { display: flex; justify-content: space-between; font-size: 13.5px; }
+  .bar { height: 9px; background: rgba(148,163,184,0.16); border-radius: 99px; overflow: hidden; }
+  .fill { height: 100%; border-radius: 99px; }
+  .red-bg { background: var(--red); }
+  .cyan-bg { background: var(--cyan); }
+  .amber-bg { background: var(--amber); }
+  .green-bg { background: var(--green); }
+  .highlight-note { background: rgba(52,211,153,0.12); border-radius: 8px; padding: 8px 12px; font-size: 13.5px !important; }
+  .split-cohort { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 6px; }
+  .cohort { border-radius: 10px; padding: 12px; font-size: 13px; }
+  .cohort.front { background: rgba(52,211,153,0.12); border: 1px solid rgba(52,211,153,0.4); }
+  .cohort.core { background: rgba(248,113,113,0.10); border: 1px solid rgba(248,113,113,0.35); }
+  .c-pct { font-size: 28px; font-weight: 900; }
+  .c-name { font-weight: 700; margin-bottom: 6px; }
+  .cohort ul { padding-left: 16px; line-height: 1.5; }
+  .data-table { width: 100%; border-collapse: collapse; background: var(--surface); border-radius: 12px; overflow: hidden; font-size: 14px; }
+  .data-table th { text-align: left; background: var(--surface2); color: var(--cyan); padding: 11px 14px; font-size: 12px; text-transform: uppercase; letter-spacing: 0.6px; }
+  .data-table td { padding: 11px 14px; border-top: 1px solid var(--border); line-height: 1.4; }
+  .quote-stack { display: flex; flex-direction: column; gap: 14px; }
+  .q-card { background: var(--surface); border: 1px solid var(--border); border-left-width: 5px; border-radius: 12px; padding: 16px 20px; }
+  .q-card p { font-size: 16px; line-height: 1.45; margin-top: 6px; }
+  .q-meta { font-size: 12px; font-weight: 700; color: var(--muted); }
+  .red-border { border-left-color: var(--red); }
+  .amber-border { border-left-color: var(--amber); }
+  .cyan-border { border-left-color: var(--cyan); }
+  .mini-q { background: var(--surface2); border-radius: 10px; padding: 12px 14px; font-size: 14px; line-height: 1.45; margin-bottom: 10px; }
+  .mini-q.good-tint { background: rgba(52,211,153,0.10); border: 1px solid rgba(52,211,153,0.3); }
+  .step-num { font-size: 26px; font-weight: 900; color: var(--cyan); margin-bottom: 6px; }
+  .mini-kpis { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .mini-kpis > div { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; display: flex; flex-direction: column; gap: 3px; }
+  .mini-kpis strong { font-size: 22px; }
+  .mini-kpis span { font-size: 12.5px; color: var(--muted); }
+  .contact-line { margin-top: 12px; font-size: 14px; color: var(--muted); }
+  code { font-family: ui-monospace, SFMono-Regular, monospace; background: rgba(56,189,248,0.12); padding: 1px 5px; border-radius: 4px; color: var(--cyan); }
+  /* Controls & Notes */
+  .progress { position: fixed; top: 0; left: 0; height: 3px; background: linear-gradient(90deg, var(--cyan), var(--indigo)); transition: width 0.25s; z-index: 20; }
+  .hud {
+    position: fixed; bottom: 14px; right: 56px;
+    display: flex; gap: 6px; opacity: 0.35; transition: opacity 0.2s; z-index: 30;
+  }
+  .hud:hover { opacity: 1; }
+  .hud button {
+    background: var(--surface2); color: var(--text); border: 1px solid var(--border);
+    border-radius: 8px; padding: 5px 10px; font-size: 12px; cursor: pointer;
+  }
+  .notes-drawer {
+    display: none; position: fixed; bottom: 52px; left: 56px; right: 56px;
+    background: rgba(15, 23, 42, 0.96); border: 1px solid var(--cyan);
+    border-radius: 12px; padding: 14px 18px; font-size: 14px; line-height: 1.5; z-index: 40;
+  }
+  .notes-drawer.open { display: block; }
+  @media print {
+    @page { size: 1280px 720px landscape; margin: 0; }
+    body { overflow: visible; height: auto; width: auto; background: var(--bg); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .slide { display: flex !important; page-break-after: always; break-after: page; height: 100vh; width: 100vw; }
+    .hud, .progress, .notes-drawer { display: none !important; }
+  }
+</style>
+</head>
+<body>
+<div class="progress" id="prog"></div>
+<div class="deck" id="deck">
+
+    <section class="slide active" data-index="1" data-note="00:00–01:30 | Salona enerjik bir açılış yapın: 'Bugün size sosyal medya efsaneleri ya da kendini geliştir klişesi değil; 55 binden fazla çalışanın anketi, milyonlarca bordro verisi ve kendi yaşadığım 6 yıllık yolculukla gerçek 5 yıllık haritayı getirdim.'">
+      <header class="s-head">
+        <div class="kicker">YBS (MIS) SON SINIF KARİYER KONUŞMASI · ARALIK 2026</div>
+        <h1>Yapay Zekâ Çağında<br><span class='grad'>YBS Mezunu Olmak</span></h1>
+        <p class="subtitle">Önümüzdeki 5 Yıl (2026–2031): Veri, Saha ve Yaşanmış Bir Kariyer Yolculuğu</p>
+      </header>
+      <main class="s-body">
+        <div class="cover-grid">
+          <div class="cover-left">
+            <div class="speaker-card">
+              <div class="speaker-name">Miraç Menekşe</div>
+              <div class="speaker-role">Kıdemli Teknik Ürün Sahibi · <strong>ETİYA</strong></div>
+              <div class="speaker-role">Yönetim Bilişim Sistemleri Doktora Adayı · <strong>Gazi Üniversitesi</strong></div>
+              <div class="pill-row">
+                <span class="pill">35–40 Dakika</span>
+                <span class="pill">MiR&amp;D Kanıta Dayalı (D1–D4)</span>
+                <span class="pill">5 Etkileşim Sorusu</span>
+              </div>
+            </div>
+          </div>
+          <div class="qr-box">
+            <div class="qr-frame"><svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="150" height="150" viewBox="0 0 29 29">
+	<!-- Created with https://api.qrserver.com (QR Code API, see goQR.me/api for information) -->
+	<title>QR Code</title>
+	<desc>https://github.com/miracmenekse/ybs-kariyer-2026-2031</desc>
+	<rect style="fill:rgb(255, 255, 255);fill-opacity:1" x="0" y="0" width="29" height="29" />
+	<g id="elements">
+		<path style="fill:rgb(0, 0, 0)" d="M 0,0 l 1,0 0,1 -1,0 z M 1,0 l 1,0 0,1 -1,0 z M 2,0 l 1,0 0,1 -1,0 z M 3,0 l 1,0 0,1 -1,0 z M 4,0 l 1,0 0,1 -1,0 z M 5,0 l 1,0 0,1 -1,0 z M 6,0 l 1,0 0,1 -1,0 z M 12,0 l 1,0 0,1 -1,0 z M 13,0 l 1,0 0,1 -1,0 z M 16,0 l 1,0 0,1 -1,0 z M 18,0 l 1,0 0,1 -1,0 z M 19,0 l 1,0 0,1 -1,0 z M 20,0 l 1,0 0,1 -1,0 z M 22,0 l 1,0 0,1 -1,0 z M 23,0 l 1,0 0,1 -1,0 z M 24,0 l 1,0 0,1 -1,0 z M 25,0 l 1,0 0,1 -1,0 z M 26,0 l 1,0 0,1 -1,0 z M 27,0 l 1,0 0,1 -1,0 z M 28,0 l 1,0 0,1 -1,0 z M 0,1 l 1,0 0,1 -1,0 z M 6,1 l 1,0 0,1 -1,0 z M 8,1 l 1,0 0,1 -1,0 z M 9,1 l 1,0 0,1 -1,0 z M 13,1 l 1,0 0,1 -1,0 z M 15,1 l 1,0 0,1 -1,0 z M 16,1 l 1,0 0,1 -1,0 z M 18,1 l 1,0 0,1 -1,0 z M 22,1 l 1,0 0,1 -1,0 z M 28,1 l 1,0 0,1 -1,0 z M 0,2 l 1,0 0,1 -1,0 z M 2,2 l 1,0 0,1 -1,0 z M 3,2 l 1,0 0,1 -1,0 z M 4,2 l 1,0 0,1 -1,0 z M 6,2 l 1,0 0,1 -1,0 z M 14,2 l 1,0 0,1 -1,0 z M 15,2 l 1,0 0,1 -1,0 z M 16,2 l 1,0 0,1 -1,0 z M 19,2 l 1,0 0,1 -1,0 z M 22,2 l 1,0 0,1 -1,0 z M 24,2 l 1,0 0,1 -1,0 z M 25,2 l 1,0 0,1 -1,0 z M 26,2 l 1,0 0,1 -1,0 z M 28,2 l 1,0 0,1 -1,0 z M 0,3 l 1,0 0,1 -1,0 z M 2,3 l 1,0 0,1 -1,0 z M 3,3 l 1,0 0,1 -1,0 z M 4,3 l 1,0 0,1 -1,0 z M 6,3 l 1,0 0,1 -1,0 z M 8,3 l 1,0 0,1 -1,0 z M 9,3 l 1,0 0,1 -1,0 z M 11,3 l 1,0 0,1 -1,0 z M 12,3 l 1,0 0,1 -1,0 z M 13,3 l 1,0 0,1 -1,0 z M 14,3 l 1,0 0,1 -1,0 z M 17,3 l 1,0 0,1 -1,0 z M 20,3 l 1,0 0,1 -1,0 z M 22,3 l 1,0 0,1 -1,0 z M 24,3 l 1,0 0,1 -1,0 z M 25,3 l 1,0 0,1 -1,0 z M 26,3 l 1,0 0,1 -1,0 z M 28,3 l 1,0 0,1 -1,0 z M 0,4 l 1,0 0,1 -1,0 z M 2,4 l 1,0 0,1 -1,0 z M 3,4 l 1,0 0,1 -1,0 z M 4,4 l 1,0 0,1 -1,0 z M 6,4 l 1,0 0,1 -1,0 z M 9,4 l 1,0 0,1 -1,0 z M 11,4 l 1,0 0,1 -1,0 z M 12,4 l 1,0 0,1 -1,0 z M 18,4 l 1,0 0,1 -1,0 z M 19,4 l 1,0 0,1 -1,0 z M 20,4 l 1,0 0,1 -1,0 z M 22,4 l 1,0 0,1 -1,0 z M 24,4 l 1,0 0,1 -1,0 z M 25,4 l 1,0 0,1 -1,0 z M 26,4 l 1,0 0,1 -1,0 z M 28,4 l 1,0 0,1 -1,0 z M 0,5 l 1,0 0,1 -1,0 z M 6,5 l 1,0 0,1 -1,0 z M 8,5 l 1,0 0,1 -1,0 z M 9,5 l 1,0 0,1 -1,0 z M 12,5 l 1,0 0,1 -1,0 z M 15,5 l 1,0 0,1 -1,0 z M 16,5 l 1,0 0,1 -1,0 z M 17,5 l 1,0 0,1 -1,0 z M 18,5 l 1,0 0,1 -1,0 z M 20,5 l 1,0 0,1 -1,0 z M 22,5 l 1,0 0,1 -1,0 z M 28,5 l 1,0 0,1 -1,0 z M 0,6 l 1,0 0,1 -1,0 z M 1,6 l 1,0 0,1 -1,0 z M 2,6 l 1,0 0,1 -1,0 z M 3,6 l 1,0 0,1 -1,0 z M 4,6 l 1,0 0,1 -1,0 z M 5,6 l 1,0 0,1 -1,0 z M 6,6 l 1,0 0,1 -1,0 z M 8,6 l 1,0 0,1 -1,0 z M 10,6 l 1,0 0,1 -1,0 z M 12,6 l 1,0 0,1 -1,0 z M 14,6 l 1,0 0,1 -1,0 z M 16,6 l 1,0 0,1 -1,0 z M 18,6 l 1,0 0,1 -1,0 z M 20,6 l 1,0 0,1 -1,0 z M 22,6 l 1,0 0,1 -1,0 z M 23,6 l 1,0 0,1 -1,0 z M 24,6 l 1,0 0,1 -1,0 z M 25,6 l 1,0 0,1 -1,0 z M 26,6 l 1,0 0,1 -1,0 z M 27,6 l 1,0 0,1 -1,0 z M 28,6 l 1,0 0,1 -1,0 z M 9,7 l 1,0 0,1 -1,0 z M 14,7 l 1,0 0,1 -1,0 z M 0,8 l 1,0 0,1 -1,0 z M 1,8 l 1,0 0,1 -1,0 z M 2,8 l 1,0 0,1 -1,0 z M 3,8 l 1,0 0,1 -1,0 z M 4,8 l 1,0 0,1 -1,0 z M 6,8 l 1,0 0,1 -1,0 z M 7,8 l 1,0 0,1 -1,0 z M 8,8 l 1,0 0,1 -1,0 z M 9,8 l 1,0 0,1 -1,0 z M 11,8 l 1,0 0,1 -1,0 z M 13,8 l 1,0 0,1 -1,0 z M 14,8 l 1,0 0,1 -1,0 z M 15,8 l 1,0 0,1 -1,0 z M 16,8 l 1,0 0,1 -1,0 z M 17,8 l 1,0 0,1 -1,0 z M 19,8 l 1,0 0,1 -1,0 z M 21,8 l 1,0 0,1 -1,0 z M 23,8 l 1,0 0,1 -1,0 z M 25,8 l 1,0 0,1 -1,0 z M 27,8 l 1,0 0,1 -1,0 z M 1,9 l 1,0 0,1 -1,0 z M 2,9 l 1,0 0,1 -1,0 z M 5,9 l 1,0 0,1 -1,0 z M 7,9 l 1,0 0,1 -1,0 z M 8,9 l 1,0 0,1 -1,0 z M 14,9 l 1,0 0,1 -1,0 z M 16,9 l 1,0 0,1 -1,0 z M 17,9 l 1,0 0,1 -1,0 z M 18,9 l 1,0 0,1 -1,0 z M 19,9 l 1,0 0,1 -1,0 z M 20,9 l 1,0 0,1 -1,0 z M 22,9 l 1,0 0,1 -1,0 z M 23,9 l 1,0 0,1 -1,0 z M 24,9 l 1,0 0,1 -1,0 z M 28,9 l 1,0 0,1 -1,0 z M 1,10 l 1,0 0,1 -1,0 z M 3,10 l 1,0 0,1 -1,0 z M 6,10 l 1,0 0,1 -1,0 z M 10,10 l 1,0 0,1 -1,0 z M 11,10 l 1,0 0,1 -1,0 z M 12,10 l 1,0 0,1 -1,0 z M 13,10 l 1,0 0,1 -1,0 z M 15,10 l 1,0 0,1 -1,0 z M 20,10 l 1,0 0,1 -1,0 z M 24,10 l 1,0 0,1 -1,0 z M 0,11 l 1,0 0,1 -1,0 z M 1,11 l 1,0 0,1 -1,0 z M 2,11 l 1,0 0,1 -1,0 z M 3,11 l 1,0 0,1 -1,0 z M 4,11 l 1,0 0,1 -1,0 z M 7,11 l 1,0 0,1 -1,0 z M 20,11 l 1,0 0,1 -1,0 z M 25,11 l 1,0 0,1 -1,0 z M 27,11 l 1,0 0,1 -1,0 z M 2,12 l 1,0 0,1 -1,0 z M 5,12 l 1,0 0,1 -1,0 z M 6,12 l 1,0 0,1 -1,0 z M 8,12 l 1,0 0,1 -1,0 z M 9,12 l 1,0 0,1 -1,0 z M 10,12 l 1,0 0,1 -1,0 z M 12,12 l 1,0 0,1 -1,0 z M 13,12 l 1,0 0,1 -1,0 z M 14,12 l 1,0 0,1 -1,0 z M 15,12 l 1,0 0,1 -1,0 z M 17,12 l 1,0 0,1 -1,0 z M 19,12 l 1,0 0,1 -1,0 z M 25,12 l 1,0 0,1 -1,0 z M 26,12 l 1,0 0,1 -1,0 z M 0,13 l 1,0 0,1 -1,0 z M 1,13 l 1,0 0,1 -1,0 z M 4,13 l 1,0 0,1 -1,0 z M 5,13 l 1,0 0,1 -1,0 z M 7,13 l 1,0 0,1 -1,0 z M 13,13 l 1,0 0,1 -1,0 z M 16,13 l 1,0 0,1 -1,0 z M 18,13 l 1,0 0,1 -1,0 z M 19,13 l 1,0 0,1 -1,0 z M 20,13 l 1,0 0,1 -1,0 z M 21,13 l 1,0 0,1 -1,0 z M 22,13 l 1,0 0,1 -1,0 z M 23,13 l 1,0 0,1 -1,0 z M 24,13 l 1,0 0,1 -1,0 z M 28,13 l 1,0 0,1 -1,0 z M 2,14 l 1,0 0,1 -1,0 z M 3,14 l 1,0 0,1 -1,0 z M 6,14 l 1,0 0,1 -1,0 z M 7,14 l 1,0 0,1 -1,0 z M 9,14 l 1,0 0,1 -1,0 z M 10,14 l 1,0 0,1 -1,0 z M 12,14 l 1,0 0,1 -1,0 z M 15,14 l 1,0 0,1 -1,0 z M 16,14 l 1,0 0,1 -1,0 z M 20,14 l 1,0 0,1 -1,0 z M 21,14 l 1,0 0,1 -1,0 z M 24,14 l 1,0 0,1 -1,0 z M 25,14 l 1,0 0,1 -1,0 z M 26,14 l 1,0 0,1 -1,0 z M 0,15 l 1,0 0,1 -1,0 z M 1,15 l 1,0 0,1 -1,0 z M 5,15 l 1,0 0,1 -1,0 z M 7,15 l 1,0 0,1 -1,0 z M 9,15 l 1,0 0,1 -1,0 z M 10,15 l 1,0 0,1 -1,0 z M 12,15 l 1,0 0,1 -1,0 z M 14,15 l 1,0 0,1 -1,0 z M 15,15 l 1,0 0,1 -1,0 z M 19,15 l 1,0 0,1 -1,0 z M 20,15 l 1,0 0,1 -1,0 z M 21,15 l 1,0 0,1 -1,0 z M 22,15 l 1,0 0,1 -1,0 z M 23,15 l 1,0 0,1 -1,0 z M 24,15 l 1,0 0,1 -1,0 z M 27,15 l 1,0 0,1 -1,0 z M 2,16 l 1,0 0,1 -1,0 z M 3,16 l 1,0 0,1 -1,0 z M 5,16 l 1,0 0,1 -1,0 z M 6,16 l 1,0 0,1 -1,0 z M 9,16 l 1,0 0,1 -1,0 z M 12,16 l 1,0 0,1 -1,0 z M 13,16 l 1,0 0,1 -1,0 z M 14,16 l 1,0 0,1 -1,0 z M 16,16 l 1,0 0,1 -1,0 z M 17,16 l 1,0 0,1 -1,0 z M 19,16 l 1,0 0,1 -1,0 z M 21,16 l 1,0 0,1 -1,0 z M 23,16 l 1,0 0,1 -1,0 z M 25,16 l 1,0 0,1 -1,0 z M 26,16 l 1,0 0,1 -1,0 z M 0,17 l 1,0 0,1 -1,0 z M 3,17 l 1,0 0,1 -1,0 z M 4,17 l 1,0 0,1 -1,0 z M 7,17 l 1,0 0,1 -1,0 z M 8,17 l 1,0 0,1 -1,0 z M 10,17 l 1,0 0,1 -1,0 z M 12,17 l 1,0 0,1 -1,0 z M 13,17 l 1,0 0,1 -1,0 z M 14,17 l 1,0 0,1 -1,0 z M 16,17 l 1,0 0,1 -1,0 z M 17,17 l 1,0 0,1 -1,0 z M 18,17 l 1,0 0,1 -1,0 z M 19,17 l 1,0 0,1 -1,0 z M 21,17 l 1,0 0,1 -1,0 z M 22,17 l 1,0 0,1 -1,0 z M 23,17 l 1,0 0,1 -1,0 z M 24,17 l 1,0 0,1 -1,0 z M 26,17 l 1,0 0,1 -1,0 z M 28,17 l 1,0 0,1 -1,0 z M 0,18 l 1,0 0,1 -1,0 z M 3,18 l 1,0 0,1 -1,0 z M 4,18 l 1,0 0,1 -1,0 z M 5,18 l 1,0 0,1 -1,0 z M 6,18 l 1,0 0,1 -1,0 z M 7,18 l 1,0 0,1 -1,0 z M 15,18 l 1,0 0,1 -1,0 z M 16,18 l 1,0 0,1 -1,0 z M 17,18 l 1,0 0,1 -1,0 z M 20,18 l 1,0 0,1 -1,0 z M 22,18 l 1,0 0,1 -1,0 z M 23,18 l 1,0 0,1 -1,0 z M 24,18 l 1,0 0,1 -1,0 z M 26,18 l 1,0 0,1 -1,0 z M 0,19 l 1,0 0,1 -1,0 z M 2,19 l 1,0 0,1 -1,0 z M 3,19 l 1,0 0,1 -1,0 z M 4,19 l 1,0 0,1 -1,0 z M 7,19 l 1,0 0,1 -1,0 z M 10,19 l 1,0 0,1 -1,0 z M 11,19 l 1,0 0,1 -1,0 z M 14,19 l 1,0 0,1 -1,0 z M 16,19 l 1,0 0,1 -1,0 z M 18,19 l 1,0 0,1 -1,0 z M 20,19 l 1,0 0,1 -1,0 z M 21,19 l 1,0 0,1 -1,0 z M 22,19 l 1,0 0,1 -1,0 z M 27,19 l 1,0 0,1 -1,0 z M 0,20 l 1,0 0,1 -1,0 z M 2,20 l 1,0 0,1 -1,0 z M 3,20 l 1,0 0,1 -1,0 z M 6,20 l 1,0 0,1 -1,0 z M 7,20 l 1,0 0,1 -1,0 z M 9,20 l 1,0 0,1 -1,0 z M 13,20 l 1,0 0,1 -1,0 z M 14,20 l 1,0 0,1 -1,0 z M 17,20 l 1,0 0,1 -1,0 z M 19,20 l 1,0 0,1 -1,0 z M 20,20 l 1,0 0,1 -1,0 z M 21,20 l 1,0 0,1 -1,0 z M 22,20 l 1,0 0,1 -1,0 z M 23,20 l 1,0 0,1 -1,0 z M 24,20 l 1,0 0,1 -1,0 z M 26,20 l 1,0 0,1 -1,0 z M 27,20 l 1,0 0,1 -1,0 z M 28,20 l 1,0 0,1 -1,0 z M 8,21 l 1,0 0,1 -1,0 z M 11,21 l 1,0 0,1 -1,0 z M 12,21 l 1,0 0,1 -1,0 z M 18,21 l 1,0 0,1 -1,0 z M 20,21 l 1,0 0,1 -1,0 z M 24,21 l 1,0 0,1 -1,0 z M 25,21 l 1,0 0,1 -1,0 z M 26,21 l 1,0 0,1 -1,0 z M 27,21 l 1,0 0,1 -1,0 z M 28,21 l 1,0 0,1 -1,0 z M 0,22 l 1,0 0,1 -1,0 z M 1,22 l 1,0 0,1 -1,0 z M 2,22 l 1,0 0,1 -1,0 z M 3,22 l 1,0 0,1 -1,0 z M 4,22 l 1,0 0,1 -1,0 z M 5,22 l 1,0 0,1 -1,0 z M 6,22 l 1,0 0,1 -1,0 z M 8,22 l 1,0 0,1 -1,0 z M 10,22 l 1,0 0,1 -1,0 z M 14,22 l 1,0 0,1 -1,0 z M 15,22 l 1,0 0,1 -1,0 z M 16,22 l 1,0 0,1 -1,0 z M 19,22 l 1,0 0,1 -1,0 z M 20,22 l 1,0 0,1 -1,0 z M 22,22 l 1,0 0,1 -1,0 z M 24,22 l 1,0 0,1 -1,0 z M 25,22 l 1,0 0,1 -1,0 z M 26,22 l 1,0 0,1 -1,0 z M 0,23 l 1,0 0,1 -1,0 z M 6,23 l 1,0 0,1 -1,0 z M 11,23 l 1,0 0,1 -1,0 z M 14,23 l 1,0 0,1 -1,0 z M 15,23 l 1,0 0,1 -1,0 z M 16,23 l 1,0 0,1 -1,0 z M 19,23 l 1,0 0,1 -1,0 z M 20,23 l 1,0 0,1 -1,0 z M 24,23 l 1,0 0,1 -1,0 z M 28,23 l 1,0 0,1 -1,0 z M 0,24 l 1,0 0,1 -1,0 z M 2,24 l 1,0 0,1 -1,0 z M 3,24 l 1,0 0,1 -1,0 z M 4,24 l 1,0 0,1 -1,0 z M 6,24 l 1,0 0,1 -1,0 z M 8,24 l 1,0 0,1 -1,0 z M 9,24 l 1,0 0,1 -1,0 z M 13,24 l 1,0 0,1 -1,0 z M 14,24 l 1,0 0,1 -1,0 z M 15,24 l 1,0 0,1 -1,0 z M 17,24 l 1,0 0,1 -1,0 z M 20,24 l 1,0 0,1 -1,0 z M 21,24 l 1,0 0,1 -1,0 z M 22,24 l 1,0 0,1 -1,0 z M 23,24 l 1,0 0,1 -1,0 z M 24,24 l 1,0 0,1 -1,0 z M 26,24 l 1,0 0,1 -1,0 z M 27,24 l 1,0 0,1 -1,0 z M 28,24 l 1,0 0,1 -1,0 z M 0,25 l 1,0 0,1 -1,0 z M 2,25 l 1,0 0,1 -1,0 z M 3,25 l 1,0 0,1 -1,0 z M 4,25 l 1,0 0,1 -1,0 z M 6,25 l 1,0 0,1 -1,0 z M 8,25 l 1,0 0,1 -1,0 z M 9,25 l 1,0 0,1 -1,0 z M 14,25 l 1,0 0,1 -1,0 z M 16,25 l 1,0 0,1 -1,0 z M 17,25 l 1,0 0,1 -1,0 z M 18,25 l 1,0 0,1 -1,0 z M 19,25 l 1,0 0,1 -1,0 z M 20,25 l 1,0 0,1 -1,0 z M 25,25 l 1,0 0,1 -1,0 z M 26,25 l 1,0 0,1 -1,0 z M 27,25 l 1,0 0,1 -1,0 z M 28,25 l 1,0 0,1 -1,0 z M 0,26 l 1,0 0,1 -1,0 z M 2,26 l 1,0 0,1 -1,0 z M 3,26 l 1,0 0,1 -1,0 z M 4,26 l 1,0 0,1 -1,0 z M 6,26 l 1,0 0,1 -1,0 z M 8,26 l 1,0 0,1 -1,0 z M 12,26 l 1,0 0,1 -1,0 z M 13,26 l 1,0 0,1 -1,0 z M 15,26 l 1,0 0,1 -1,0 z M 16,26 l 1,0 0,1 -1,0 z M 17,26 l 1,0 0,1 -1,0 z M 18,26 l 1,0 0,1 -1,0 z M 19,26 l 1,0 0,1 -1,0 z M 20,26 l 1,0 0,1 -1,0 z M 21,26 l 1,0 0,1 -1,0 z M 22,26 l 1,0 0,1 -1,0 z M 23,26 l 1,0 0,1 -1,0 z M 24,26 l 1,0 0,1 -1,0 z M 25,26 l 1,0 0,1 -1,0 z M 26,26 l 1,0 0,1 -1,0 z M 27,26 l 1,0 0,1 -1,0 z M 0,27 l 1,0 0,1 -1,0 z M 6,27 l 1,0 0,1 -1,0 z M 8,27 l 1,0 0,1 -1,0 z M 9,27 l 1,0 0,1 -1,0 z M 12,27 l 1,0 0,1 -1,0 z M 20,27 l 1,0 0,1 -1,0 z M 21,27 l 1,0 0,1 -1,0 z M 23,27 l 1,0 0,1 -1,0 z M 25,27 l 1,0 0,1 -1,0 z M 27,27 l 1,0 0,1 -1,0 z M 0,28 l 1,0 0,1 -1,0 z M 1,28 l 1,0 0,1 -1,0 z M 2,28 l 1,0 0,1 -1,0 z M 3,28 l 1,0 0,1 -1,0 z M 4,28 l 1,0 0,1 -1,0 z M 5,28 l 1,0 0,1 -1,0 z M 6,28 l 1,0 0,1 -1,0 z M 8,28 l 1,0 0,1 -1,0 z M 12,28 l 1,0 0,1 -1,0 z M 13,28 l 1,0 0,1 -1,0 z M 15,28 l 1,0 0,1 -1,0 z M 16,28 l 1,0 0,1 -1,0 z M 17,28 l 1,0 0,1 -1,0 z M 19,28 l 1,0 0,1 -1,0 z M 22,28 l 1,0 0,1 -1,0 z M 23,28 l 1,0 0,1 -1,0 z M 24,28 l 1,0 0,1 -1,0 z M 26,28 l 1,0 0,1 -1,0 z " />
+	</g>
+</svg></div>
+            <div class="qr-label">Tüm Rapor, Kaynakça &amp; 22 Aday Programı</div>
+            <div class="qr-url">github.com/miracmenekse/ybs-kariyer-2026-2031</div>
+          </div>
+        </div>
+        </main>
+      <footer class="s-foot">
+        <span class="src">MiR&D Doğrulanabilir Araştırma Protokolü · D1–D4 (YZ çıktısı kaynak sayılmamıştır)</span>
+        <span class="pg">1 / 18</span>
+      </footer>
+    </section>
+    
+    <section class="slide" data-index="2" data-note="01:30–03:30 | '6 yılda İş Analistliği → ERP → PO → YZ-Native Teknik PO hattından geçtim. Birazdan göstereceğim 2026–2031 dönüşümü bilim kurgu değil — ben ve ekibim bunu bu hafta Ankara'da yaşıyoruz.'">
+      <header class="s-head">
+        <div class="kicker">SLAYT 2 · KONUŞMACI HİKÂYESİ</div>
+        <h1>Ben Kimim? — Bir YBS / Hibrit Kariyer Yolculuğu</h1>
+        
+      </header>
+      <main class="s-body">
+        <div class="timeline">
+          <div class="t-item">
+            <div class="t-year">2020</div>
+            <div class="t-head">Ege Üniversitesi · İstatistik</div>
+            <div class="t-desc">Bilgisayar mühendisliği değil — veri, istatistik ve problem çözme temeli.</div>
+          </div>
+          <div class="t-item">
+            <div class="t-year">2021–2023</div>
+            <div class="t-head">HAVELSAN · İş Analisti</div>
+            <div class="t-desc">4,5M+ kullanıcılı finans dijital dönüşüm platformu &amp; 5.000 çalışanlı ERP bordro modülü.</div>
+          </div>
+          <div class="t-item">
+            <div class="t-year">2023–2026</div>
+            <div class="t-head">ETİYA · Ürün Sahibi (PO)</div>
+            <div class="t-desc">7 mikroservisli Loyalty, Agile (+%36 velocity), 40 takımda 1. RAG Chatbot (+%35 verimlilik).</div>
+          </div>
+          <div class="t-item accent">
+            <div class="t-year">2026–Bugün</div>
+            <div class="t-head">Kıdemli Teknik PO &amp; Gazi YBS Doktora</div>
+            <div class="t-desc">MCP &amp; YZ ajanlarıyla uçtan uca ürün teslimatı + doktora ürünü <strong>MDK</strong> (kanıt kapılı orkestrasyon).</div>
+          </div>
+        </div>
+        <div class="quote-banner">
+          “Kod ucuzladıkça kıtlaşan işe odaklanıyorum: <strong>doğru problemi seçmek</strong>, <strong>mimariyi kurmak</strong> ve YZ çıktısına <strong>doğrulama ve yönetişim katmanı</strong> eklemek.”
+        </div>
+        </main>
+      <footer class="s-foot">
+        <span class="src">Konuşmacı CV & LinkedIn Profili · Aralık 2026</span>
+        <span class="pg">2 / 18</span>
+      </footer>
+    </section>
+    
+    <section class="slide" data-index="3" data-note="03:30–06:00 | İlk soruda neredeyse herkes el kaldıracak, ikinci soruda ellerin yarısından fazlası inecek. 'İşte bütün konuşmamız tam o inen ellerin hikâyesi!'">
+      <header class="s-head">
+        <div class="kicker">SLAYT 3 · GERÇEKLİK KONTROLÜ</div>
+        <h1>İki Aşırı Efsane — İkisi de Yanlış</h1>
+        
+      </header>
+      <main class="s-body">
+        <div class="two-col">
+          <div class="card danger">
+            <div class="card-tag">EFSANE 1 · FELAKET ANLATISI</div>
+            <h3>“Yapay zekâ yazılımcıları, analistleri ve beyaz yakayı tamamen bitirecek.”</h3>
+            <p>Veriler ekonomi genelinde kitlesel işten çıkarma ya da mesleklerin toptan yok oluşunu <strong>desteklemiyor</strong>.</p>
+          </div>
+          <div class="card warn">
+            <div class="card-tag">EFSANE 2 · RAHATLIK ANLATISI</div>
+            <h3>“Hiçbir şey değişmeyecek, sadece daha hızlı çalışacağız.”</h3>
+            <p>Giriş seviyesi (junior) kapısındaki eşik <strong>sert biçimde yükseliyor</strong>; rutin görevler hızla buharlaşıyor.</p>
+          </div>
+        </div>
+        <div class="ask-box">
+          <span class="ask-badge">ETKİLEŞİM SORUSU 1</span>
+          Son 1 haftada ödev, kod veya sunumda YZ kullananlar el kaldırsın. Şimdi — elini indirmesin — YZ'nin çıktısında kendi fark edip düzelttiği <strong>kritik bir hata</strong> yakalayanlar elini havada tutsun!
+        </div>
+        </main>
+      <footer class="s-foot">
+        <span class="src">Dayanaklar: [D2-02] ILO WP140 (2025) · [D3-01] Stanford DEL (Ağu 2026, ön baskı)</span>
+        <span class="pg">3 / 18</span>
+      </footer>
+    </section>
+    
+    <section class="slide" data-index="4" data-note="06:00–09:00 | Stanford çalışmasının ön baskı (D3) ve ABD verisi olduğunu dürüstçe belirtin. 'YBS alanı daralmıyor, kapıdaki eleme sertleşiyor.'">
+      <header class="s-head">
+        <div class="kicker">SLAYT 4 · ÇELİŞKİLİ GÖRÜNEN İKİ BÜYÜK VERİ</div>
+        <h1>Makro Talep Güçlü — Ama Giriş Kapısı Daralıyor</h1>
+        
+      </header>
+      <main class="s-body">
+        <div class="two-col">
+          <div class="card good">
+            <div class="card-tag">ABD BLS 2025–2035 PROJEKSİYONU [D1-18]</div>
+            <div class="kpi-list">
+              <div class="kpi-row"><span class="kpi-num green">+%35</span><span><strong>Veri Bilimcileri</strong> (+95.400 net yeni iş)</span></div>
+              <div class="kpi-row"><span class="kpi-num green">+%10</span><span><strong>Yönetim &amp; İş Analistleri</strong> (1,07M iş)</span></div>
+              <div class="kpi-row"><span class="kpi-num green">+%8</span><span><strong>Bilgisayar Sistem Analistleri</strong> (544K iş)</span></div>
+            </div>
+          </div>
+          <div class="card danger">
+            <div class="card-tag">STANFORD DEL · AĞUSTOS 2026 (ÖN BASKI) [D3-01]</div>
+            <div class="big-stat red">-%19</div>
+            <p>YZ'ye en açık mesleklerde <strong>22–25 yaş genç istihdamı</strong> akranlarına göre %19 geride (Haziran 2026 ADP bordro verisi).</p>
+            <p class="muted">Deneyimli çalışanlarda düşüş yok. Neden: <strong>işten çıkarma değil, yeni mezun alımının daralması.</strong></p>
+          </div>
+        </div>
+        <div class="strip">
+          <div><strong>%86</strong> İşveren YZ'nin iş modelini dönüştürmesini bekliyor <span>[WEF 2025]</span></div>
+          <div><strong>%39</strong> Mevcut beceri 2030'a kadar değişecek <span>[WEF 2025]</span></div>
+          <div><strong>%34</strong> Yüksek gelirli ülkelerde GenAI maruziyeti <span>[ILO 2025]</span></div>
+        </div>
+        </main>
+      <footer class="s-foot">
+        <span class="src">[D1-18] U.S. BLS OOH (2025–2035) · [D2-01] WEF (2025) · [D2-02] ILO WP140 (2025) · [D3-01] Brynjolfsson vd. (Ağu 2026, ön baskı)</span>
+        <span class="pg">4 / 18</span>
+      </footer>
+    </section>
+    
+    <section class="slide" data-index="5" data-note="09:00–12:00 | 'Mezun olduğunuzda %14'lük Öncüler grubuna mı, yoksa %56'lık sıkışan çoğunluğa mı düşeceğinizi diplomanız değil, önümüzdeki 6–24 aydaki hamleleriniz belirleyecek.'">
+      <header class="s-head">
+        <div class="kicker">SLAYT 5 · BÜYÜK ÇALIŞAN ANKETLERİ (55.000+ İNSAN)</div>
+        <h1>İnsanlar Ne Hissediyor? — Büyük Ayrışma</h1>
+        
+      </header>
+      <main class="s-body">
+        <div class="two-col">
+          <div class="card">
+            <div class="card-tag">PEW RESEARCH CENTER (2025 · n = 5.273) [D2-06]</div>
+            <div class="bar-group">
+              <div class="bar-label"><span>Endişeli</span><strong>%52</strong></div>
+              <div class="bar"><div class="fill red-bg" style="width:52%"></div></div>
+              <div class="bar-label"><span>Umutlu</span><strong>%36</strong></div>
+              <div class="bar"><div class="fill cyan-bg" style="width:36%"></div></div>
+              <div class="bar-label"><span>Daha az iş fırsatı bekliyor</span><strong>%32</strong></div>
+              <div class="bar"><div class="fill amber-bg" style="width:32%"></div></div>
+              <div class="bar-label"><span>Daha fazla iş fırsatı bekliyor</span><strong>%6</strong></div>
+              <div class="bar"><div class="fill green-bg" style="width:12%"></div></div>
+            </div>
+            <p class="highlight-note"><strong>YBS Sürprizi:</strong> En iyimser iki sektör <strong>Bilgi/Teknoloji</strong> ve <strong>Finans/Bankacılık</strong>!</p>
+          </div>
+          <div class="card">
+            <div class="card-tag">PwC HOPES &amp; FEARS (2026 · n ≈ 50.000) [D2-07]</div>
+            <div class="split-cohort">
+              <div class="cohort front">
+                <div class="c-pct">%14</div>
+                <div class="c-name">Öncüler (Front-runners)</div>
+                <ul>
+                  <li>Günlük GenAI: <strong>%51</strong></li>
+                  <li>İş güvencesi güveni: <strong>%85</strong></li>
+                  <li>2/3'ü terfi/zam istemeye hazır</li>
+                </ul>
+              </div>
+              <div class="cohort core">
+                <div class="c-pct">%56</div>
+                <div class="c-name">Sıkışan Çoğunluk</div>
+                <ul>
+                  <li>Günlük GenAI: <strong>%11</strong></li>
+                  <li>Üst yönetime güven: <strong>%33</strong></li>
+                  <li>Değişimde geride kalmış hissediyor</li>
+                </ul>
+              </div>
+            </div>
+            <p class="muted" style="margin-top:10px"><strong>%88</strong> son 1 yılda yeni beceri uyguladı; ama sadece <strong>%49</strong> geleceğin becerilerini net biliyor.</p>
+          </div>
+        </div>
+        </main>
+      <footer class="s-foot">
+        <span class="src">[D2-06] Pew Research Center (Şubat 2025) · [D2-07] PwC Global Workforce Hopes & Fears Survey (2026)</span>
+        <span class="pg">5 / 18</span>
+      </footer>
+    </section>
+    
+    <section class="slide" data-index="6" data-note="12:00–15:00 | Öğrencilerin 'hatayı görebilmek için önce temeli bilmek gerekir' içgörüsüne kendilerinin ulaşmasını sağlayın.">
+      <header class="s-head">
+        <div class="kicker">SLAYT 6 · NEDEN YBS'NİN ALTIN FIRSATI?</div>
+        <h1>Tırtıklı Sınır & Kullanım–Güven Paradoksu</h1>
+        
+      </header>
+      <main class="s-body">
+        <div class="two-col">
+          <div class="card">
+            <div class="card-tag">TIRTIKLI TEKNOLOJİ SINIRI [D1-08]</div>
+            <h3>Dell'Acqua vd. (2026, Org. Science · 684 atıf)</h3>
+            <p>YZ aynı iş akışında benzer zorluktaki bir görevde performansı <strong>uçururken</strong>, sınırın hemen dışındaki başka bir görevde <strong>kaliteyi düşürüyor</strong>.</p>
+            <p class="muted">İkame edilen görevler daralıyor; insan yargısı ve doğrulamayla <strong>tamamlanan</strong> görevler büyüyor [D1-11].</p>
+          </div>
+          <div class="card warn">
+            <div class="card-tag">STACK OVERFLOW 2025 GELİŞTİRİCİ ANKETİ [D2-03]</div>
+            <div class="kpi-list">
+              <div class="kpi-row"><span class="kpi-num cyan">%84</span><span>YZ kullanıyor veya planlıyor (%51 her gün)</span></div>
+              <div class="kpi-row"><span class="kpi-num red">%46</span><span>Doğruluğuna <strong>aktif olarak güvenmiyor</strong></span></div>
+              <div class="kpi-row"><span class="kpi-num amber">%2,6</span><span>Kıdemli mühendislerde <strong>“yüksek güven”</strong></span></div>
+            </div>
+          </div>
+        </div>
+        <div class="quote-banner">
+          <strong>MDK Doktora Kuralım:</strong> “Bir YZ ajanının çıktısı ancak onu kontrol eden kapı kadar güvenilirdir: <em>metne bakan kapı taslağı geçirir; davranışı test eden kapı geçirmez.</em>”
+        </div>
+        <div class="ask-box">
+          <span class="ask-badge">ETKİLEŞİM SORUSU 2</span>
+          Neden yeni başlayanlar YZ çıktısına daha çok güvenirken, deneyimli mühendislerin sadece <strong>%2,6'sı</strong> yüksek güven duyuyor?
+        </div>
+        </main>
+      <footer class="s-foot">
+        <span class="src">[D1-08] Dell'Acqua vd. (2026) · [D1-11] Teutloff vd. (2025) · [D2-03] Stack Overflow (2025) · [D4-01] Sivasubramanian TED</span>
+        <span class="pg">6 / 18</span>
+      </footer>
+    </section>
+    
+    <section class="slide" data-index="7" data-note="15:00–18:00 | 2–3 öğrenciden söz alın. Genellikle 'müşteriyle konuşmak', 'veriyi doğrulamak', 'iş birimini ikna etmek' gelir — bunlar tam da tamamlayıcı görevlerdir.">
+      <header class="s-head">
+        <div class="kicker">SLAYT 7 · ROL DÖNÜŞÜM HARİTASI</div>
+        <h1>5 Klasik YBS Rolü Nasıl Dönüşüyor? (2026–2031)</h1>
+        
+      </header>
+      <main class="s-body">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Klasik YBS Rolü</th>
+              <th>Daralan Katman</th>
+              <th>Evrilen Çekirdek Rol</th>
+              <th>Yeni Doğan Bitişik Rol</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>1. İş Analisti</strong></td>
+              <td>Şablon doküman / tutanak</td>
+              <td class="cyan-txt">Sosyoteknik Süreç &amp; Ajan Tasarımcısı</td>
+              <td><em>AI Workflow Designer</em></td>
+            </tr>
+            <tr>
+              <td><strong>2. Product Owner / PM</strong></td>
+              <td>Mekanik backlog / PRD</td>
+              <td class="cyan-txt">Olasılıksal Ürün &amp; Hesap Verebilirlik Lideri</td>
+              <td><em>AI Product Manager / AI PO</em></td>
+            </tr>
+            <tr>
+              <td><strong>3. Veri / BI Analisti</strong></td>
+              <td>Rutin SQL / haftalık rapor</td>
+              <td class="cyan-txt">Karar Zekâsı &amp; Veri Yönetişimi</td>
+              <td><em>Analytics Engineer</em></td>
+            </tr>
+            <tr>
+              <td><strong>4. ERP Danışmanı</strong></td>
+              <td>Manuel destek / veri göçü</td>
+              <td class="cyan-txt">Ajan Destekli ERP &amp; Değişim Lideri</td>
+              <td><em>Agentic ERP Consultant</em></td>
+            </tr>
+            <tr>
+              <td><strong>5. Yazılım / Sistem</strong></td>
+              <td>Şablon CRUD / basit demo</td>
+              <td class="cyan-txt">Üretime Hazır Mimari &amp; Doğrulama</td>
+              <td><em>AI Systems Integrator</em></td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="ask-box">
+          <span class="ask-badge">ETKİLEŞİM SORUSU 3</span>
+          Hedeflediğiniz rolün ilk 6 ayındaki en rutin 3 işi bir YZ ajanı bugün %80 doğrulukla yapsa, <strong>masaya kalan hangi değerle</strong> oturacaksınız?
+        </div>
+        </main>
+      <footer class="s-foot">
+        <span class="src">[D1-02] · [D1-04] · [D1-08] · [D1-12] · [D1-18] · [D3-04] · [D4-02] · [D4-03]</span>
+        <span class="pg">7 / 18</span>
+      </footer>
+    </section>
+    
+    <section class="slide" data-index="8" data-note="18:00–20:30 | 'Artık sadece gereksinim yazan biri değilim; ama sadece kod yazan biri de değilim. 5 projeyi, paketlemeyi, KPI'ları ve YZ doğrulama kapılarını birleştiren kişiyim. İşte yeni YBS bu!'">
+      <header class="s-head">
+        <div class="kicker">SLAYT 8 · SAHADAN GERÇEK ÖRNEK (MİRAÇ'IN MASASINDAN)</div>
+        <h1>2026'da Bir Teknik PO Gerçekte Ne Yapıyor?</h1>
+        
+      </header>
+      <main class="s-body">
+        <div class="three-col">
+          <div class="card">
+            <div class="card-tag">ANALİZ HIZLANDIRMA</div>
+            <h3>Çoklu Model Spec Hattı</h3>
+            <p>Ham yol haritası içeriğini geliştirmeye hazır teknik spesifikasyona dönüştüren ajan hattı → <strong>günde ~2 saat analiz tasarrufu.</strong></p>
+          </div>
+          <div class="card good">
+            <div class="card-tag">İÇ ARAÇ ÜRETİMİ</div>
+            <h3>DBeaver-MM (50 Kullanıcı)</h3>
+            <p>YZ kodlama ajanlarıyla geliştirilen, federe SQL JOIN ve güvenlik uyarıları eklenmiş veritabanı aracı — <strong>ürün ekibinin çoğunluğu günlük kullanıyor.</strong></p>
+          </div>
+          <div class="card">
+            <div class="card-tag">AR-GE &amp; BAĞIMSIZLIK</div>
+            <h3>TuvAI (On-Premise LLM)</h3>
+            <p>Lisanslı bir kurumsal uygulamaya bağımlılığı, YZ destekli geliştirme ve şirket içi LLM ile <strong>şirket varlığı olarak yeniden kurarak</strong> kaldırmak.</p>
+          </div>
+        </div>
+        <div class="quote-banner">
+          <strong>Çıkarılan Ders:</strong> “İç araçlar, kullanıcının alışkanlığını değiştirmeden günlük bir sürtünmeyi ortadan kaldırdığında benimsenir.”
+        </div>
+        </main>
+      <footer class="s-foot">
+        <span class="src">ETİYA A.Ş. · Kıdemli Teknik Ürün Yönetimi & Ar-Ge Deneyimi (2024–2026)</span>
+        <span class="pg">8 / 18</span>
+      </footer>
+    </section>
+    
+    <section class="slide" data-index="9" data-note="20:30–23:00 | Salondan anında 'YBS uzmanına / PM'e' yanıtı gelir. Sorumluluk devredilemediği için insan denetimi ve yönetişim rolü kalıcıdır.">
+      <header class="s-head">
+        <div class="kicker">SLAYT 9 · DERİN BAKIŞ: SORUMLULUK & MİMARİ</div>
+        <h1>Hesap Verebilirlik & “Üretime Hazır” Olmak</h1>
+        
+      </header>
+      <main class="s-body">
+        <div class="two-col">
+          <div class="card">
+            <div class="card-tag">PM &amp; ÜRÜN YÖNETİMİ</div>
+            <ul class="clean-list">
+              <li><strong>ICSE 2026 Altın Kuralı [D1-02]:</strong> <em>“Accountability must not be delegated to non-human actors.”</em></li>
+              <li><strong>Olasılıksal Ürün [D4-02]:</strong> YZ çıktısı her seferinde aynı değildir → “Bitti” tanımı, UX ve hata yedek planı (<em>fallback</em>) değişir.</li>
+              <li><strong>Etik Sınırlar [D1-03]:</strong> PM'ler artık <em>guardrails</em> (koruyucu sınır) mimarı.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <div class="card-tag">ERP, VERİ &amp; SİSTEM MİMARİSİ</div>
+            <ul class="clean-list">
+              <li><strong>Demo vs. Üretim [D4-03]:</strong> Herkes 10 dk'da demo yapıyor; farkı <strong>ölçeklenebilir, güvenli ve sürdürülebilir</strong> üretim sistemi yaratıyor.</li>
+              <li><strong>Ajan Destekli ERP [D1-04][D3-04]:</strong> Klasik ERP istisnaları çözemiyor → Çoklu ajan + RAG + KOBİ sosyoteknik uyumu [D1-12].</li>
+              <li><strong>Veri/BI [D4-06]:</strong> 1 saniyede grafik çıkaran sesli ajanlar → Değer artık <strong>semantik katman ve doğrulamada</strong>.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="ask-box">
+          <span class="ask-badge">ETKİLEŞİM SORUSU 4</span>
+          ERP veya sipariş onay sürecine bağladığınız YZ ajanı %2 ihtimalle hatalı ödeme/sipariş geçirirse yönetim kurulu kime hesap sorar: <strong>modele mi, süreci tasarlayan YBS uzmanına mı?</strong>
+        </div>
+        </main>
+      <footer class="s-foot">
+        <span class="src">[D1-02] Ulloa vd. (2026) · [D1-03] Smith vd. (2026) · [D1-04] Sarferaz (2025) · [D1-12] · [D3-04] · [D4-02] · [D4-03]</span>
+        <span class="pg">9 / 18</span>
+      </footer>
+    </section>
+    
+    <section class="slide" data-index="10" data-note="23:00–25:00 | 'Bunlar 2030 hayali değil — bu hafta Türkiye ve Avrupa'da açık olan gerçek ilanlar! YBS ve İstatistik adını doğrudan yazıp RAG, MCP, ajan, yönetişim, etki ölçümü istiyorlar.'">
+      <header class="s-head">
+        <div class="kicker">SLAYT 10 · CANLI PİYASA KANITI (ARALIK 2026)</div>
+        <h1>Bugün Türkiye & Avrupa'da Gerçek İlanlar Ne İstiyor?</h1>
+        
+      </header>
+      <main class="s-body">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Şirket &amp; Rol</th>
+              <th>Lokasyon</th>
+              <th>İlanda Öne Çıkan Gerçek Şartlar</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Yıldız Tech</strong> · Senior PO</td>
+              <td>İstanbul (Hibrit)</td>
+              <td><strong>Claude / ajan / prototip</strong>; <span class="green-txt">İstatistik &amp; YBS özellikle sayılmış!</span></td>
+            </tr>
+            <tr>
+              <td><strong>Mavi</strong> · AI-First Strategy Dev. Mgr</td>
+              <td>İstanbul (Hibrit)</td>
+              <td>Günlük GenAI kullanımı + dönüşüm / PMO</td>
+            </tr>
+            <tr>
+              <td><strong>PMI Türkiye</strong> · AI Transformation Mgr</td>
+              <td>İstanbul</td>
+              <td>Fırsat → yol haritası → ölçek → <strong>etki ölçümü</strong></td>
+            </tr>
+            <tr>
+              <td><strong>EPAM</strong> · Solution Architect, AI SDLC</td>
+              <td>Türkiye (Uzaktan)</td>
+              <td><strong>Ajan, skill, talimat ve yeniden kullanılabilir YZ varlıkları</strong></td>
+            </tr>
+            <tr>
+              <td><strong>Allianz Tech</strong> · AI Platform PO</td>
+              <td>Barselona</td>
+              <td><strong>LLM, RAG, MCP, yönetişim, FinOps</strong></td>
+            </tr>
+            <tr>
+              <td><strong>Deutsche Bank</strong> · AI Acceleration TPO</td>
+              <td>Bükreş</td>
+              <td>Keşif → pilot → canlı → benimseme ölçümü; <strong>RAG, guardrails, HITL</strong></td>
+            </tr>
+          </tbody>
+        </table>
+        </main>
+      <footer class="s-foot">
+        <span class="src">Miraç Menekşe · Aralık 2026 Canlı LinkedIn İlan Taraması (D4 Piyasa Gözlemi)</span>
+        <span class="pg">10 / 18</span>
+      </footer>
+    </section>
+    
+    <section class="slide" data-index="11" data-note="25:00–27:00 | 'İstatistikler soğuktur; gelin bugün sektörde çalışan gerçek insanların ne konuştuğunu duyalım.'">
+      <header class="s-head">
+        <div class="kicker">SLAYT 11 · İNSANLAR NE DİYOR? (1/2 · HACKER NEWS 2025–2026)</div>
+        <h1>Masanın İki Tarafından Gerçek Sesler</h1>
+        
+      </header>
+      <main class="s-body">
+        <div class="quote-stack">
+          <div class="q-card red-border">
+            <div class="q-meta">İŞE ALIMCININ ACIMASIZ ROI HESABI · <code>comrade1234</code> (HN, 2025)</div>
+            <p>“Junior almak artık 2 yıl boyunca kıdemlilerin zamanını bağlayan bir lüks... Tam verim almaya başladığınızda daha kıdemli bir pozisyon için ayrılıyorlar.”</p>
+          </div>
+          <div class="q-card amber-border">
+            <div class="q-meta">KIDEMLİNİN ABARTIYA İTİRAZI · <code>exabrial</code> (HN, 2026)</div>
+            <p>“‘YZ yüzünden eskisi kadar personele ihtiyacımız yok’ demek, işten çıkarmalar için kulağa makul gelen harika bir bahane.”</p>
+          </div>
+          <div class="q-card cyan-border">
+            <div class="q-meta">YZ vs. İNSAN JUNIOR · <code>codr7</code> (HN, 2025)</div>
+            <p>“İnsan junior da saçmalayabilir ama <strong>öğrenir</strong>; o süslü YZ junior'ınız aynı saçmalığı tekrar tekrar yapar, <strong>hiçbir şey öğrenmez.</strong>”</p>
+          </div>
+        </div>
+        </main>
+      <footer class="s-foot">
+        <span class="src">[D4-06] Hacker News 2025–2026 (510+ yorumluk canlı başlıklar — D4 Saha/Topluluk Sesi)</span>
+        <span class="pg">11 / 18</span>
+      </footer>
+    </section>
+    
+    <section class="slide" data-index="12" data-note="27:00–29:00 | Uzaktan çalışma uyarısını YBS'ye bağlayın: 'YBS'cinin gücü finans, satış ve BT arasındaki görünmez dili anlamaktır. İlk işinizde iş birimleriyle yüz yüze temas kurmaktan kaçmayın!'">
+      <header class="s-head">
+        <div class="kicker">SLAYT 12 · İNSANLAR NE DİYOR? (2/2 · GİZLİ TUZAK & TÜRKİYE NABZI)</div>
+        <h1>Uzaktan Çalışma Kör Noktası, Umut & Türkiye YBS</h1>
+        
+      </header>
+      <main class="s-body">
+        <div class="two-col">
+          <div class="card">
+            <div class="card-tag">GLOBAL UYGULAYICI SESLERİ [D4-06]</div>
+            <div class="mini-q">
+              <strong>Uzaktan Çalışma Kör Noktası (<code>uxhacker</code>, 2026):</strong><br>
+              “Ofiste muhasebe veya satış ekibiyle öğle yemeğinde işin mantığını kaparsın; tamamen uzaktan başlayan junior bunu kaçırıyor.”
+            </div>
+            <div class="mini-q good-tint">
+              <strong>Motive Genç İçin Fırsat (<code>jonathanrmumm</code> &amp; <code>mattbrewsbytes</code>):</strong><br>
+              “Az kaynakla çok iş yapmanın tarihteki en verimli dönemindeyiz... Ama temeli bilmeden YZ'ye çıktı bastırmak uzun vadede patlar.”
+            </div>
+          </div>
+          <div class="card">
+            <div class="card-tag">TÜRKİYE YBS ÖĞRENCİ &amp; MEZUN NABZI [D4-07]</div>
+            <ul class="clean-list">
+              <li><strong>“Junior Enflasyonu”:</strong> İlanlara binlerce başvuru geliyor; diploma tek başına yetmiyor.</li>
+              <li><strong>“Kendini Geliştir” Yorgunluğu:</strong> Öğrenciler soyut klişe değil, somut rol ve portföy haritası istiyor.</li>
+              <li><strong>YBS'nin Hibrit Kalesi:</strong> Saf yazılım yarışına girmek yerine <strong>İş Analizi, BI, ERP ve Ürün Yönetimi</strong> belirgin avantaj sağlıyor.</li>
+              <li><strong>Zorunlu Staj Eksikliği:</strong> Gönüllü staj kovalamayanlar mezuniyette daha sert duvarla karşılaşıyor.</li>
+            </ul>
+          </div>
+        </div>
+        </main>
+      <footer class="s-foot">
+        <span class="src">[D4-06] Hacker News (2025–2026) · [D4-07] Türkiye YBS YouTube & Topluluk Nabzı</span>
+        <span class="pg">12 / 18</span>
+      </footer>
+    </section>
+    
+    <section class="slide" data-index="13" data-note="29:00–30:30 | Dürüstlük notu: 'Neyi bilmediğimizi bilmek, kariyer planında en az neyi bildiğimiz kadar değerlidir.'">
+      <header class="s-head">
+        <div class="kicker">SLAYT 13 · ÖNGÖRÜLEBİLİRLİK MATRİSİ (2026–2031)</div>
+        <h1>Neyi Yüksek Güvenle Biliyoruz, Neyi Bilmiyoruz?</h1>
+        
+      </header>
+      <main class="s-body">
+        <div class="two-col">
+          <div class="card good">
+            <div class="card-tag">YÜKSEK GÜVENLE BİLDİKLERİMİZ (YAPISAL TREND)</div>
+            <ul class="clean-list">
+              <li>Giriş seviyesi rutin işlerde daralma ve yükselen çıta [D3-01].</li>
+              <li>ERP, CRM ve iç araçlara gömülü RAG &amp; ajan akışları [D1-04][D4-04].</li>
+              <li>İnsan doğrulaması, <em>evals</em> ve hesap verebilirlik kalıcı [D1-02][D2-03].</li>
+              <li>Becerilerin ~%39'u dönüşecek; öğrenme sürekli olacak [D2-01][D2-07].</li>
+            </ul>
+          </div>
+          <div class="card warn">
+            <div class="card-tag">BELİRSİZ / SPEKÜLATİF ALANLAR</div>
+            <ul class="clean-list">
+              <li>2028–2031 arasında orta kademe yönetici kadroları ne kadar değişecek?</li>
+              <li>Tam otonom ajanlar kritik finans/ERP süreçlerinde ne zaman güvenilir olacak?</li>
+              <li>AGI takvimi ve yeni unvanların (<em>AI PM</em> vb.) ayrı meslek olarak kalıcılığı.</li>
+              <li>Otomasyon vergisi veya zorunlu insan-döngüsü yasalarının kesin biçimi.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="quote-banner">
+          <strong>Strateji [Yorum]:</strong> Spekülatif olan tek tek popüler uygulamalara değil, <strong>sol sütundaki kalıcı temellere</strong> yatırım yapın.
+        </div>
+        </main>
+      <footer class="s-foot">
+        <span class="src">[D1-02] · [D1-04] · [D2-01] · [D2-03] · [D2-07] · [D3-01] · [D4-04]</span>
+        <span class="pg">13 / 18</span>
+      </footer>
+    </section>
+    
+    <section class="slide" data-index="14" data-note="30:30–32:00 | 'ETİYA Hackathon'da 40 takım arasında 1.liği getiren şey sertifika değildi; net problem tanımı, ROI hesabı ve çalışan canlı demoydu.'">
+      <header class="s-head">
+        <div class="kicker">SLAYT 14 · EN YAYGIN ÖĞRENCİ TUZAĞI</div>
+        <h1>Tuzak Uyarısı: “Sertifika Koleksiyonculuğu”</h1>
+        
+      </header>
+      <main class="s-body">
+        <div class="q-card amber-border" style="margin-bottom:18px">
+          <div class="q-meta">AISHWARYA SRINIVASAN · Eski Google, Microsoft, IBM (2026) [D4-02]</div>
+          <p>“Most people who want to become AI PMs are going about it completely backwards. <strong>They're collecting certificates, taking courses after courses, and building zero real-world experience.</strong>”</p>
+        </div>
+        <div class="two-col">
+          <div class="card danger">
+            <div class="card-tag">ESKİ STRATEJİ (ELENEN ADAY)</div>
+            <ul class="clean-list">
+              <li>15 çevrim içi kurs sertifikası</li>
+              <li>Boş veya kopyala-yapıştır GitHub</li>
+              <li>“Hızlı öğrenirim, takım oyuncusuyum” CV'si</li>
+            </ul>
+          </div>
+          <div class="card good">
+            <div class="card-tag">YENİ STRATEJİ (ETİYA HACKATHON 1.LİK MODELİ)</div>
+            <ul class="clean-list">
+              <li>Problemi ve kök nedeni net tanımlama</li>
+              <li>Ölçülebilir iş metriği (+%35 verimlilik)</li>
+              <li>Kendi hata testleri yazılmış <strong>çalışan canlı demo</strong></li>
+            </ul>
+          </div>
+        </div>
+        </main>
+      <footer class="s-foot">
+        <span class="src">[D4-02] Srinivasan (2026) · ETİYA AI Hackathon 1.lik Deneyimi (40 takım, Kasım 2024)</span>
+        <span class="pg">14 / 18</span>
+      </footer>
+    </section>
+    
+    <section class="slide" data-index="15" data-note="32:00–33:30 | Öğrencilere somut hedef verin: 'Mezun olana kadar 2 çalışan proje + 1 ürün parçalama dokümanı = rakiplerin %90'ının önündesiniz.'">
+      <header class="s-head">
+        <div class="kicker">SLAYT 15 · SON SINIF EYLEM PLANI</div>
+        <h1>Mezuniyete Kadar (0–6 Ay): Eşiği Geçme Paketi</h1>
+        
+      </header>
+      <main class="s-body">
+        <div class="four-grid">
+          <div class="card">
+            <div class="step-num">01</div>
+            <h3>Temel Okuryazarlık</h3>
+            <p>YZ'nin yazdığı SQL &amp; Python'ı okuyup hata ayıklayabilecek temel + ER veri modelleme ve BPMN/UML [D1-16][D2-03].</p>
+          </div>
+          <div class="card">
+            <div class="step-num">02</div>
+            <h3>Olasılıksal Sistem &amp; Ajan</h3>
+            <p>LLM sınırları (halüsinasyon), RAG mantığı, API/MCP ile araç bağlama ve doğrulama (<em>evals</em>) [D1-17][D4-04].</p>
+          </div>
+          <div class="card">
+            <div class="step-num">03</div>
+            <h3>Analitik Düşünme</h3>
+            <p>WEF 2025'te işverenlerin <strong>%70'inin 1 numaralı becerisi</strong> [D2-01]. Araçtan önce iş problemini çerçevele.</p>
+          </div>
+          <div class="card good">
+            <div class="step-num">04</div>
+            <h3>Somut Portföy [Yorum]</h3>
+            <p>GitHub'da <strong>eval testli 2 çalışan proje</strong> + 1 gerçek şirketin YZ ürününü parçalayan vaka dokümanı.</p>
+          </div>
+        </div>
+        </main>
+      <footer class="s-foot">
+        <span class="src">[D1-16] France (2024) · [D1-17] Issues in IS (2025/2026) · [D2-01] WEF (2025) · [D2-03] · [D4-04]</span>
+        <span class="pg">15 / 18</span>
+      </footer>
+    </section>
+    
+    <section class="slide" data-index="16" data-note="33:30–35:00 | 'Fotoğraf çekmenize gerek yok, 22 programın tamamı tıklanabilir linkleriyle GitHub repomda! En az 3 sepete (Banka BT + Danışmanlık/ERP + Telekom/Ulusal) başvurun.'">
+      <header class="s-head">
+        <div class="kicker">SLAYT 16 · BAŞVURU HARİTASI (TÜRKİYE · 2026–2027)</div>
+        <h1>Nereye Başvuracaksınız? — 22 Aday Programı</h1>
+        
+      </header>
+      <main class="s-body">
+        <div class="prog-grid">
+          <div class="card good">
+            <div class="card-tag">BANKA &amp; FİNANS BT (EN GÜÇLÜ KAPI)</div>
+            <p>Softtech (<em>Yetenek Kuşağı</em>) · Garanti BBVA Teknoloji (<em>Tech Talent</em>) · Akbank (<em>Gençlik Akademisi</em>) · Yapı Kredi Teknoloji (<em>Future Squad</em>) · QNB</p>
+          </div>
+          <div class="card">
+            <div class="card-tag">DANIŞMANLIK &amp; ERP (HİBRİT KALE)</div>
+            <p>NTT DATA (<em>one Talent — SAP/ERP</em>) · Deloitte · EY · PwC (<em>Tech/Business Consulting Graduate</em>) · KoçSistem (<em>NewChapter / Koç Genç Yetenek</em>)</p>
+          </div>
+          <div class="card">
+            <div class="card-tag">TELEKOM &amp; BÜYÜK TEKNOLOJİ</div>
+            <p>Turkcell (<em>GNÇYTNK</em>) · Türk Telekom (<em>START</em>) · Vodafone (<em>Discover</em>) · <strong>ETİYA</strong> · Trendyol (<em>Early Careers</em>) · OBSS</p>
+          </div>
+          <div class="card warn">
+            <div class="card-tag">SAVUNMA &amp; ULUSAL AR-GE KAPILARI</div>
+            <p>HAVELSAN (<em>HİT/SUIT</em>) · ASELSAN (<em>a-Yetenek 3–4</em>) · TUSAŞ (<em>SKY</em>) · STM (<em>StarTeaM</em>) · <strong>Ulusal Staj Programı</strong> · <strong>TÜBİTAK 2247-C STAR</strong></p>
+          </div>
+        </div>
+        <div class="strip">
+          <div><strong>Zamanlama Kuralı:</strong> Çoğu <strong>Ocak–Mayıs</strong> arasında açılır — Haziran'ı beklemeyin!</div>
+          <div><strong>Tüm Tıklanabilir Linkler:</strong> <code>github.com/miracmenekse/ybs-kariyer-2026-2031</code></div>
+        </div>
+        </main>
+      <footer class="s-foot">
+        <span class="src">Resmi Kurumsal Kariyer Portalları & Kariyer Kapısı / TÜBİTAK (D4 · Aralık 2026 derlemesi)</span>
+        <span class="pg">16 / 18</span>
+      </footer>
+    </section>
+    
+    <section class="slide" data-index="17" data-note="35:00–37:00 | 1–2 öğrenciden gerçek bir problem fikri (kulüp/staj/KOBİ süreci) alıp kısa geri bildirim vererek konuşmayı aksiyona bağlayın.">
+      <header class="s-head">
+        <div class="kicker">SLAYT 17 · İLK 2 İŞ YILI (0–24 AY)</div>
+        <h1>Çıraklıktan Mimari Sahipliğe</h1>
+        
+      </header>
+      <main class="s-body">
+        <div class="two-col">
+          <div class="card">
+            <div class="card-tag">İŞ ŞEKİLLENDİRME &amp; ÜRETİM DÜZEYİ</div>
+            <ul class="clean-list">
+              <li><strong>Aktif İş Şekillendirme (<em>Job Crafting</em> — Mayer vd., 2025 BISE [D1-01]):</strong> Rutini otomatize et, açılan zamanda paydaş ve karar sorumluluğu iste.</li>
+              <li><strong>Günlük Sürtünmeyi Çöz (<code>DBeaver-MM</code> modeli):</strong> Ekibinin her gün vakit kaybettiği küçük bir iş için çalışan araç üret.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <div class="card-tag">SOSYOTEKNİK KÖPRÜ &amp; GÜVEN</div>
+            <ul class="clean-list">
+              <li><strong>Hibrit/Ofis Teması Kur [D4-06]:</strong> Finans, satış ve operasyonla yüz yüze konuş — YZ'nin göremediği bağlam orada.</li>
+              <li><strong>Demo'dan Üretime Geç [D4-03]:</strong> Güvenlik, gizlilik, erişim kontrolü ve ölçülebilir KPI sahipliği üstlen.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="ask-box">
+          <span class="ask-badge">ETKİLEŞİM SORUSU 5</span>
+          Bu salondan çıkınca önümüzdeki 30 günde tek bir şey yapacak olsanız: CV'ye yeni bir sertifika satırı mı eklersiniz, yoksa <strong>kendi hata testlerini yazdığınız küçük ama çalışan bir sistem</strong> mi kurarsınız?
+        </div>
+        </main>
+      <footer class="s-foot">
+        <span class="src">[D1-01] Mayer vd. (2025, BISE) · [D1-02] · [D4-03] Fu TEDx · [D4-06] HN (2026)</span>
+        <span class="pg">17 / 18</span>
+      </footer>
+    </section>
+    
+    <section class="slide" data-index="18" data-note="37:00–40:00 | QR kodu ekranda açık bırakın, soruları alın!">
+      <header class="s-head">
+        <div class="kicker">SLAYT 18 · KAPANIŞ & SORU-CEVAP</div>
+        <h1>5 Rakam, 1 İlke — ve Tüm Kaynaklar</h1>
+        
+      </header>
+      <main class="s-body">
+        <div class="closing-grid">
+          <div class="closing-left">
+            <div class="mini-kpis">
+              <div><strong class="red">-%19</strong><span>22–25 yaş giriş darboğazı (Stanford ön baskı)</span></div>
+              <div><strong class="green">+%35 / +%10 / +%8</strong><span>BLS 2025–2035 Veri / Yönetim / Sistem Analizi</span></div>
+              <div><strong class="amber">%84 vs %2,6</strong><span>YZ kullanımı vs. kıdemli yüksek güven (SO 2025)</span></div>
+              <div><strong class="cyan">%14 vs %56</strong><span>Öncüler (%85 güvence) vs. sıkışan çoğunluk (PwC 2026)</span></div>
+            </div>
+            <div class="quote-banner" style="margin-top:14px">
+              “Kod ucuzluyor; ama <strong>doğru problemi seçmek</strong>, <strong>mimariyi kurmak</strong>, YZ'nin nerede yanıldığını yakalamak ve <strong>kararın sorumluluğunu üstlenmek</strong> her zamankinden daha değerli. YBS'nin geleceği tam olarak burası.”
+            </div>
+            <div class="contact-line">
+              <strong>Miraç Menekşe</strong> · linkedin.com/in/miracmenekse · github.com/miracmenekse
+            </div>
+          </div>
+          <div class="qr-box big">
+            <div class="qr-frame"><svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="200" height="200" viewBox="0 0 29 29">
+	<!-- Created with https://api.qrserver.com (QR Code API, see goQR.me/api for information) -->
+	<title>QR Code</title>
+	<desc>https://github.com/miracmenekse/ybs-kariyer-2026-2031</desc>
+	<rect style="fill:rgb(255, 255, 255);fill-opacity:1" x="0" y="0" width="29" height="29" />
+	<g id="elements">
+		<path style="fill:rgb(0, 0, 0)" d="M 0,0 l 1,0 0,1 -1,0 z M 1,0 l 1,0 0,1 -1,0 z M 2,0 l 1,0 0,1 -1,0 z M 3,0 l 1,0 0,1 -1,0 z M 4,0 l 1,0 0,1 -1,0 z M 5,0 l 1,0 0,1 -1,0 z M 6,0 l 1,0 0,1 -1,0 z M 12,0 l 1,0 0,1 -1,0 z M 13,0 l 1,0 0,1 -1,0 z M 16,0 l 1,0 0,1 -1,0 z M 18,0 l 1,0 0,1 -1,0 z M 19,0 l 1,0 0,1 -1,0 z M 20,0 l 1,0 0,1 -1,0 z M 22,0 l 1,0 0,1 -1,0 z M 23,0 l 1,0 0,1 -1,0 z M 24,0 l 1,0 0,1 -1,0 z M 25,0 l 1,0 0,1 -1,0 z M 26,0 l 1,0 0,1 -1,0 z M 27,0 l 1,0 0,1 -1,0 z M 28,0 l 1,0 0,1 -1,0 z M 0,1 l 1,0 0,1 -1,0 z M 6,1 l 1,0 0,1 -1,0 z M 8,1 l 1,0 0,1 -1,0 z M 9,1 l 1,0 0,1 -1,0 z M 13,1 l 1,0 0,1 -1,0 z M 15,1 l 1,0 0,1 -1,0 z M 16,1 l 1,0 0,1 -1,0 z M 18,1 l 1,0 0,1 -1,0 z M 22,1 l 1,0 0,1 -1,0 z M 28,1 l 1,0 0,1 -1,0 z M 0,2 l 1,0 0,1 -1,0 z M 2,2 l 1,0 0,1 -1,0 z M 3,2 l 1,0 0,1 -1,0 z M 4,2 l 1,0 0,1 -1,0 z M 6,2 l 1,0 0,1 -1,0 z M 14,2 l 1,0 0,1 -1,0 z M 15,2 l 1,0 0,1 -1,0 z M 16,2 l 1,0 0,1 -1,0 z M 19,2 l 1,0 0,1 -1,0 z M 22,2 l 1,0 0,1 -1,0 z M 24,2 l 1,0 0,1 -1,0 z M 25,2 l 1,0 0,1 -1,0 z M 26,2 l 1,0 0,1 -1,0 z M 28,2 l 1,0 0,1 -1,0 z M 0,3 l 1,0 0,1 -1,0 z M 2,3 l 1,0 0,1 -1,0 z M 3,3 l 1,0 0,1 -1,0 z M 4,3 l 1,0 0,1 -1,0 z M 6,3 l 1,0 0,1 -1,0 z M 8,3 l 1,0 0,1 -1,0 z M 9,3 l 1,0 0,1 -1,0 z M 11,3 l 1,0 0,1 -1,0 z M 12,3 l 1,0 0,1 -1,0 z M 13,3 l 1,0 0,1 -1,0 z M 14,3 l 1,0 0,1 -1,0 z M 17,3 l 1,0 0,1 -1,0 z M 20,3 l 1,0 0,1 -1,0 z M 22,3 l 1,0 0,1 -1,0 z M 24,3 l 1,0 0,1 -1,0 z M 25,3 l 1,0 0,1 -1,0 z M 26,3 l 1,0 0,1 -1,0 z M 28,3 l 1,0 0,1 -1,0 z M 0,4 l 1,0 0,1 -1,0 z M 2,4 l 1,0 0,1 -1,0 z M 3,4 l 1,0 0,1 -1,0 z M 4,4 l 1,0 0,1 -1,0 z M 6,4 l 1,0 0,1 -1,0 z M 9,4 l 1,0 0,1 -1,0 z M 11,4 l 1,0 0,1 -1,0 z M 12,4 l 1,0 0,1 -1,0 z M 18,4 l 1,0 0,1 -1,0 z M 19,4 l 1,0 0,1 -1,0 z M 20,4 l 1,0 0,1 -1,0 z M 22,4 l 1,0 0,1 -1,0 z M 24,4 l 1,0 0,1 -1,0 z M 25,4 l 1,0 0,1 -1,0 z M 26,4 l 1,0 0,1 -1,0 z M 28,4 l 1,0 0,1 -1,0 z M 0,5 l 1,0 0,1 -1,0 z M 6,5 l 1,0 0,1 -1,0 z M 8,5 l 1,0 0,1 -1,0 z M 9,5 l 1,0 0,1 -1,0 z M 12,5 l 1,0 0,1 -1,0 z M 15,5 l 1,0 0,1 -1,0 z M 16,5 l 1,0 0,1 -1,0 z M 17,5 l 1,0 0,1 -1,0 z M 18,5 l 1,0 0,1 -1,0 z M 20,5 l 1,0 0,1 -1,0 z M 22,5 l 1,0 0,1 -1,0 z M 28,5 l 1,0 0,1 -1,0 z M 0,6 l 1,0 0,1 -1,0 z M 1,6 l 1,0 0,1 -1,0 z M 2,6 l 1,0 0,1 -1,0 z M 3,6 l 1,0 0,1 -1,0 z M 4,6 l 1,0 0,1 -1,0 z M 5,6 l 1,0 0,1 -1,0 z M 6,6 l 1,0 0,1 -1,0 z M 8,6 l 1,0 0,1 -1,0 z M 10,6 l 1,0 0,1 -1,0 z M 12,6 l 1,0 0,1 -1,0 z M 14,6 l 1,0 0,1 -1,0 z M 16,6 l 1,0 0,1 -1,0 z M 18,6 l 1,0 0,1 -1,0 z M 20,6 l 1,0 0,1 -1,0 z M 22,6 l 1,0 0,1 -1,0 z M 23,6 l 1,0 0,1 -1,0 z M 24,6 l 1,0 0,1 -1,0 z M 25,6 l 1,0 0,1 -1,0 z M 26,6 l 1,0 0,1 -1,0 z M 27,6 l 1,0 0,1 -1,0 z M 28,6 l 1,0 0,1 -1,0 z M 9,7 l 1,0 0,1 -1,0 z M 14,7 l 1,0 0,1 -1,0 z M 0,8 l 1,0 0,1 -1,0 z M 1,8 l 1,0 0,1 -1,0 z M 2,8 l 1,0 0,1 -1,0 z M 3,8 l 1,0 0,1 -1,0 z M 4,8 l 1,0 0,1 -1,0 z M 6,8 l 1,0 0,1 -1,0 z M 7,8 l 1,0 0,1 -1,0 z M 8,8 l 1,0 0,1 -1,0 z M 9,8 l 1,0 0,1 -1,0 z M 11,8 l 1,0 0,1 -1,0 z M 13,8 l 1,0 0,1 -1,0 z M 14,8 l 1,0 0,1 -1,0 z M 15,8 l 1,0 0,1 -1,0 z M 16,8 l 1,0 0,1 -1,0 z M 17,8 l 1,0 0,1 -1,0 z M 19,8 l 1,0 0,1 -1,0 z M 21,8 l 1,0 0,1 -1,0 z M 23,8 l 1,0 0,1 -1,0 z M 25,8 l 1,0 0,1 -1,0 z M 27,8 l 1,0 0,1 -1,0 z M 1,9 l 1,0 0,1 -1,0 z M 2,9 l 1,0 0,1 -1,0 z M 5,9 l 1,0 0,1 -1,0 z M 7,9 l 1,0 0,1 -1,0 z M 8,9 l 1,0 0,1 -1,0 z M 14,9 l 1,0 0,1 -1,0 z M 16,9 l 1,0 0,1 -1,0 z M 17,9 l 1,0 0,1 -1,0 z M 18,9 l 1,0 0,1 -1,0 z M 19,9 l 1,0 0,1 -1,0 z M 20,9 l 1,0 0,1 -1,0 z M 22,9 l 1,0 0,1 -1,0 z M 23,9 l 1,0 0,1 -1,0 z M 24,9 l 1,0 0,1 -1,0 z M 28,9 l 1,0 0,1 -1,0 z M 1,10 l 1,0 0,1 -1,0 z M 3,10 l 1,0 0,1 -1,0 z M 6,10 l 1,0 0,1 -1,0 z M 10,10 l 1,0 0,1 -1,0 z M 11,10 l 1,0 0,1 -1,0 z M 12,10 l 1,0 0,1 -1,0 z M 13,10 l 1,0 0,1 -1,0 z M 15,10 l 1,0 0,1 -1,0 z M 20,10 l 1,0 0,1 -1,0 z M 24,10 l 1,0 0,1 -1,0 z M 0,11 l 1,0 0,1 -1,0 z M 1,11 l 1,0 0,1 -1,0 z M 2,11 l 1,0 0,1 -1,0 z M 3,11 l 1,0 0,1 -1,0 z M 4,11 l 1,0 0,1 -1,0 z M 7,11 l 1,0 0,1 -1,0 z M 20,11 l 1,0 0,1 -1,0 z M 25,11 l 1,0 0,1 -1,0 z M 27,11 l 1,0 0,1 -1,0 z M 2,12 l 1,0 0,1 -1,0 z M 5,12 l 1,0 0,1 -1,0 z M 6,12 l 1,0 0,1 -1,0 z M 8,12 l 1,0 0,1 -1,0 z M 9,12 l 1,0 0,1 -1,0 z M 10,12 l 1,0 0,1 -1,0 z M 12,12 l 1,0 0,1 -1,0 z M 13,12 l 1,0 0,1 -1,0 z M 14,12 l 1,0 0,1 -1,0 z M 15,12 l 1,0 0,1 -1,0 z M 17,12 l 1,0 0,1 -1,0 z M 19,12 l 1,0 0,1 -1,0 z M 25,12 l 1,0 0,1 -1,0 z M 26,12 l 1,0 0,1 -1,0 z M 0,13 l 1,0 0,1 -1,0 z M 1,13 l 1,0 0,1 -1,0 z M 4,13 l 1,0 0,1 -1,0 z M 5,13 l 1,0 0,1 -1,0 z M 7,13 l 1,0 0,1 -1,0 z M 13,13 l 1,0 0,1 -1,0 z M 16,13 l 1,0 0,1 -1,0 z M 18,13 l 1,0 0,1 -1,0 z M 19,13 l 1,0 0,1 -1,0 z M 20,13 l 1,0 0,1 -1,0 z M 21,13 l 1,0 0,1 -1,0 z M 22,13 l 1,0 0,1 -1,0 z M 23,13 l 1,0 0,1 -1,0 z M 24,13 l 1,0 0,1 -1,0 z M 28,13 l 1,0 0,1 -1,0 z M 2,14 l 1,0 0,1 -1,0 z M 3,14 l 1,0 0,1 -1,0 z M 6,14 l 1,0 0,1 -1,0 z M 7,14 l 1,0 0,1 -1,0 z M 9,14 l 1,0 0,1 -1,0 z M 10,14 l 1,0 0,1 -1,0 z M 12,14 l 1,0 0,1 -1,0 z M 15,14 l 1,0 0,1 -1,0 z M 16,14 l 1,0 0,1 -1,0 z M 20,14 l 1,0 0,1 -1,0 z M 21,14 l 1,0 0,1 -1,0 z M 24,14 l 1,0 0,1 -1,0 z M 25,14 l 1,0 0,1 -1,0 z M 26,14 l 1,0 0,1 -1,0 z M 0,15 l 1,0 0,1 -1,0 z M 1,15 l 1,0 0,1 -1,0 z M 5,15 l 1,0 0,1 -1,0 z M 7,15 l 1,0 0,1 -1,0 z M 9,15 l 1,0 0,1 -1,0 z M 10,15 l 1,0 0,1 -1,0 z M 12,15 l 1,0 0,1 -1,0 z M 14,15 l 1,0 0,1 -1,0 z M 15,15 l 1,0 0,1 -1,0 z M 19,15 l 1,0 0,1 -1,0 z M 20,15 l 1,0 0,1 -1,0 z M 21,15 l 1,0 0,1 -1,0 z M 22,15 l 1,0 0,1 -1,0 z M 23,15 l 1,0 0,1 -1,0 z M 24,15 l 1,0 0,1 -1,0 z M 27,15 l 1,0 0,1 -1,0 z M 2,16 l 1,0 0,1 -1,0 z M 3,16 l 1,0 0,1 -1,0 z M 5,16 l 1,0 0,1 -1,0 z M 6,16 l 1,0 0,1 -1,0 z M 9,16 l 1,0 0,1 -1,0 z M 12,16 l 1,0 0,1 -1,0 z M 13,16 l 1,0 0,1 -1,0 z M 14,16 l 1,0 0,1 -1,0 z M 16,16 l 1,0 0,1 -1,0 z M 17,16 l 1,0 0,1 -1,0 z M 19,16 l 1,0 0,1 -1,0 z M 21,16 l 1,0 0,1 -1,0 z M 23,16 l 1,0 0,1 -1,0 z M 25,16 l 1,0 0,1 -1,0 z M 26,16 l 1,0 0,1 -1,0 z M 0,17 l 1,0 0,1 -1,0 z M 3,17 l 1,0 0,1 -1,0 z M 4,17 l 1,0 0,1 -1,0 z M 7,17 l 1,0 0,1 -1,0 z M 8,17 l 1,0 0,1 -1,0 z M 10,17 l 1,0 0,1 -1,0 z M 12,17 l 1,0 0,1 -1,0 z M 13,17 l 1,0 0,1 -1,0 z M 14,17 l 1,0 0,1 -1,0 z M 16,17 l 1,0 0,1 -1,0 z M 17,17 l 1,0 0,1 -1,0 z M 18,17 l 1,0 0,1 -1,0 z M 19,17 l 1,0 0,1 -1,0 z M 21,17 l 1,0 0,1 -1,0 z M 22,17 l 1,0 0,1 -1,0 z M 23,17 l 1,0 0,1 -1,0 z M 24,17 l 1,0 0,1 -1,0 z M 26,17 l 1,0 0,1 -1,0 z M 28,17 l 1,0 0,1 -1,0 z M 0,18 l 1,0 0,1 -1,0 z M 3,18 l 1,0 0,1 -1,0 z M 4,18 l 1,0 0,1 -1,0 z M 5,18 l 1,0 0,1 -1,0 z M 6,18 l 1,0 0,1 -1,0 z M 7,18 l 1,0 0,1 -1,0 z M 15,18 l 1,0 0,1 -1,0 z M 16,18 l 1,0 0,1 -1,0 z M 17,18 l 1,0 0,1 -1,0 z M 20,18 l 1,0 0,1 -1,0 z M 22,18 l 1,0 0,1 -1,0 z M 23,18 l 1,0 0,1 -1,0 z M 24,18 l 1,0 0,1 -1,0 z M 26,18 l 1,0 0,1 -1,0 z M 0,19 l 1,0 0,1 -1,0 z M 2,19 l 1,0 0,1 -1,0 z M 3,19 l 1,0 0,1 -1,0 z M 4,19 l 1,0 0,1 -1,0 z M 7,19 l 1,0 0,1 -1,0 z M 10,19 l 1,0 0,1 -1,0 z M 11,19 l 1,0 0,1 -1,0 z M 14,19 l 1,0 0,1 -1,0 z M 16,19 l 1,0 0,1 -1,0 z M 18,19 l 1,0 0,1 -1,0 z M 20,19 l 1,0 0,1 -1,0 z M 21,19 l 1,0 0,1 -1,0 z M 22,19 l 1,0 0,1 -1,0 z M 27,19 l 1,0 0,1 -1,0 z M 0,20 l 1,0 0,1 -1,0 z M 2,20 l 1,0 0,1 -1,0 z M 3,20 l 1,0 0,1 -1,0 z M 6,20 l 1,0 0,1 -1,0 z M 7,20 l 1,0 0,1 -1,0 z M 9,20 l 1,0 0,1 -1,0 z M 13,20 l 1,0 0,1 -1,0 z M 14,20 l 1,0 0,1 -1,0 z M 17,20 l 1,0 0,1 -1,0 z M 19,20 l 1,0 0,1 -1,0 z M 20,20 l 1,0 0,1 -1,0 z M 21,20 l 1,0 0,1 -1,0 z M 22,20 l 1,0 0,1 -1,0 z M 23,20 l 1,0 0,1 -1,0 z M 24,20 l 1,0 0,1 -1,0 z M 26,20 l 1,0 0,1 -1,0 z M 27,20 l 1,0 0,1 -1,0 z M 28,20 l 1,0 0,1 -1,0 z M 8,21 l 1,0 0,1 -1,0 z M 11,21 l 1,0 0,1 -1,0 z M 12,21 l 1,0 0,1 -1,0 z M 18,21 l 1,0 0,1 -1,0 z M 20,21 l 1,0 0,1 -1,0 z M 24,21 l 1,0 0,1 -1,0 z M 25,21 l 1,0 0,1 -1,0 z M 26,21 l 1,0 0,1 -1,0 z M 27,21 l 1,0 0,1 -1,0 z M 28,21 l 1,0 0,1 -1,0 z M 0,22 l 1,0 0,1 -1,0 z M 1,22 l 1,0 0,1 -1,0 z M 2,22 l 1,0 0,1 -1,0 z M 3,22 l 1,0 0,1 -1,0 z M 4,22 l 1,0 0,1 -1,0 z M 5,22 l 1,0 0,1 -1,0 z M 6,22 l 1,0 0,1 -1,0 z M 8,22 l 1,0 0,1 -1,0 z M 10,22 l 1,0 0,1 -1,0 z M 14,22 l 1,0 0,1 -1,0 z M 15,22 l 1,0 0,1 -1,0 z M 16,22 l 1,0 0,1 -1,0 z M 19,22 l 1,0 0,1 -1,0 z M 20,22 l 1,0 0,1 -1,0 z M 22,22 l 1,0 0,1 -1,0 z M 24,22 l 1,0 0,1 -1,0 z M 25,22 l 1,0 0,1 -1,0 z M 26,22 l 1,0 0,1 -1,0 z M 0,23 l 1,0 0,1 -1,0 z M 6,23 l 1,0 0,1 -1,0 z M 11,23 l 1,0 0,1 -1,0 z M 14,23 l 1,0 0,1 -1,0 z M 15,23 l 1,0 0,1 -1,0 z M 16,23 l 1,0 0,1 -1,0 z M 19,23 l 1,0 0,1 -1,0 z M 20,23 l 1,0 0,1 -1,0 z M 24,23 l 1,0 0,1 -1,0 z M 28,23 l 1,0 0,1 -1,0 z M 0,24 l 1,0 0,1 -1,0 z M 2,24 l 1,0 0,1 -1,0 z M 3,24 l 1,0 0,1 -1,0 z M 4,24 l 1,0 0,1 -1,0 z M 6,24 l 1,0 0,1 -1,0 z M 8,24 l 1,0 0,1 -1,0 z M 9,24 l 1,0 0,1 -1,0 z M 13,24 l 1,0 0,1 -1,0 z M 14,24 l 1,0 0,1 -1,0 z M 15,24 l 1,0 0,1 -1,0 z M 17,24 l 1,0 0,1 -1,0 z M 20,24 l 1,0 0,1 -1,0 z M 21,24 l 1,0 0,1 -1,0 z M 22,24 l 1,0 0,1 -1,0 z M 23,24 l 1,0 0,1 -1,0 z M 24,24 l 1,0 0,1 -1,0 z M 26,24 l 1,0 0,1 -1,0 z M 27,24 l 1,0 0,1 -1,0 z M 28,24 l 1,0 0,1 -1,0 z M 0,25 l 1,0 0,1 -1,0 z M 2,25 l 1,0 0,1 -1,0 z M 3,25 l 1,0 0,1 -1,0 z M 4,25 l 1,0 0,1 -1,0 z M 6,25 l 1,0 0,1 -1,0 z M 8,25 l 1,0 0,1 -1,0 z M 9,25 l 1,0 0,1 -1,0 z M 14,25 l 1,0 0,1 -1,0 z M 16,25 l 1,0 0,1 -1,0 z M 17,25 l 1,0 0,1 -1,0 z M 18,25 l 1,0 0,1 -1,0 z M 19,25 l 1,0 0,1 -1,0 z M 20,25 l 1,0 0,1 -1,0 z M 25,25 l 1,0 0,1 -1,0 z M 26,25 l 1,0 0,1 -1,0 z M 27,25 l 1,0 0,1 -1,0 z M 28,25 l 1,0 0,1 -1,0 z M 0,26 l 1,0 0,1 -1,0 z M 2,26 l 1,0 0,1 -1,0 z M 3,26 l 1,0 0,1 -1,0 z M 4,26 l 1,0 0,1 -1,0 z M 6,26 l 1,0 0,1 -1,0 z M 8,26 l 1,0 0,1 -1,0 z M 12,26 l 1,0 0,1 -1,0 z M 13,26 l 1,0 0,1 -1,0 z M 15,26 l 1,0 0,1 -1,0 z M 16,26 l 1,0 0,1 -1,0 z M 17,26 l 1,0 0,1 -1,0 z M 18,26 l 1,0 0,1 -1,0 z M 19,26 l 1,0 0,1 -1,0 z M 20,26 l 1,0 0,1 -1,0 z M 21,26 l 1,0 0,1 -1,0 z M 22,26 l 1,0 0,1 -1,0 z M 23,26 l 1,0 0,1 -1,0 z M 24,26 l 1,0 0,1 -1,0 z M 25,26 l 1,0 0,1 -1,0 z M 26,26 l 1,0 0,1 -1,0 z M 27,26 l 1,0 0,1 -1,0 z M 0,27 l 1,0 0,1 -1,0 z M 6,27 l 1,0 0,1 -1,0 z M 8,27 l 1,0 0,1 -1,0 z M 9,27 l 1,0 0,1 -1,0 z M 12,27 l 1,0 0,1 -1,0 z M 20,27 l 1,0 0,1 -1,0 z M 21,27 l 1,0 0,1 -1,0 z M 23,27 l 1,0 0,1 -1,0 z M 25,27 l 1,0 0,1 -1,0 z M 27,27 l 1,0 0,1 -1,0 z M 0,28 l 1,0 0,1 -1,0 z M 1,28 l 1,0 0,1 -1,0 z M 2,28 l 1,0 0,1 -1,0 z M 3,28 l 1,0 0,1 -1,0 z M 4,28 l 1,0 0,1 -1,0 z M 5,28 l 1,0 0,1 -1,0 z M 6,28 l 1,0 0,1 -1,0 z M 8,28 l 1,0 0,1 -1,0 z M 12,28 l 1,0 0,1 -1,0 z M 13,28 l 1,0 0,1 -1,0 z M 15,28 l 1,0 0,1 -1,0 z M 16,28 l 1,0 0,1 -1,0 z M 17,28 l 1,0 0,1 -1,0 z M 19,28 l 1,0 0,1 -1,0 z M 22,28 l 1,0 0,1 -1,0 z M 23,28 l 1,0 0,1 -1,0 z M 24,28 l 1,0 0,1 -1,0 z M 26,28 l 1,0 0,1 -1,0 z " />
+	</g>
+</svg></div>
+            <div class="qr-label">Okut &amp; Tüm Depoya Ulaş</div>
+            <div class="qr-url">github.com/miracmenekse/ybs-kariyer-2026-2031</div>
+          </div>
+        </div>
+        </main>
+      <footer class="s-foot">
+        <span class="src">Teşekkürler & Soru-Cevap · Tüm kaynaklar [kaynakca.md] dosyasında DOI/URL ile doğrulanmıştır.</span>
+        <span class="pg">18 / 18</span>
+      </footer>
+    </section>
+    
+</div>
+<div class="notes-drawer" id="notes"></div>
+<div class="hud">
+  <button onclick="go(-1)" title="Önceki (←)">←</button>
+  <button onclick="go(1)" title="Sonraki (→)">→</button>
+  <button onclick="toggleNotes()" title="Konuşmacı Notu (N)">Not (N)</button>
+  <button onclick="toggleFS()" title="Tam Ekran (F)">Tam Ekran (F)</button>
+  <button onclick="window.print()" title="PDF Olarak Kaydet">PDF</button>
+</div>
+<script>
+  const slides = Array.from(document.querySelectorAll('.slide'));
+  let cur = 0;
+  function show(i) {
+    cur = Math.max(0, Math.min(slides.length - 1, i));
+    slides.forEach((s, idx) => s.classList.toggle('active', idx === cur));
+    document.getElementById('prog').style.width = ((cur + 1) / slides.length * 100) + '%';
+    document.getElementById('notes').innerHTML = '<strong>Konuşmacı Notu (' + (cur + 1) + '/' + slides.length + '):</strong> ' + slides[cur].dataset.note;
+  }
+  function go(d) { show(cur + d); }
+  function toggleNotes() { document.getElementById('notes').classList.toggle('open'); }
+  function toggleFS() {
+    if (!document.fullscreenElement) document.documentElement.requestFullscreen();
+    else document.exitFullscreen();
+  }
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowRight' || e.key === ' ' || e.key === 'PageDown') { e.preventDefault(); go(1); }
+    else if (e.key === 'ArrowLeft' || e.key === 'PageUp') { e.preventDefault(); go(-1); }
+    else if (e.key === 'n' || e.key === 'N') toggleNotes();
+    else if (e.key === 'f' || e.key === 'F') toggleFS();
+  });
+  show(0);
+</script>
+</body>
+</html>
