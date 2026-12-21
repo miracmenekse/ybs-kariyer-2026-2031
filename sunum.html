@@ -495,11 +495,16 @@
     border-radius: 14px;
     padding: 14px 20px;
   }
+  .demo-btn-group { display: flex; gap: 10px; flex-wrap: wrap; }
   .demo-btn {
     background: linear-gradient(90deg, #00B5CB, #34d399);
     color: #061326; border: none; border-radius: 10px;
-    padding: 12px 22px; font-size: calc(18px * var(--font-scale)); font-weight: 900;
-    cursor: pointer; white-space: nowrap; box-shadow: 0 6px 20px rgba(0,181,203,0.45);
+    padding: 12px 20px; font-size: calc(17px * var(--font-scale)); font-weight: 900;
+    cursor: pointer; white-space: nowrap; box-shadow: 0 6px 20px rgba(0,181,203,0.4);
+  }
+  .demo-btn.amber {
+    background: linear-gradient(90deg, #ffb454, #f59e0b);
+    box-shadow: 0 6px 20px rgba(245,158,11,0.4);
   }
   .demo-btn:hover { filter: brightness(1.08); transform: translateY(-1px); }
   .demo-modal {
@@ -936,8 +941,11 @@
         </div>
 
         <div class="demo-launch-row">
-          <div><strong style="font-size:calc(19px * var(--font-scale));color:#67e8f9">ETİYA Ürün Ofisi — Canlı Karşılaştırma Demosu</strong><br><span class="muted">Eskiden (6 oda / 5 devir) vs. Şimdi (YZ-Native &amp; Onay Kapılı)</span></div>
-          <button class="demo-btn" onclick="openOfficeDemo()">▶ CANLI DEMOYU AÇ</button>
+          <div><strong style="font-size:calc(19px * var(--font-scale));color:#67e8f9">ETİYA Ürün Ofisi — Canlı Karşılaştırma Demoları</strong><br><span class="muted">Eskiden (Sıralı El Değiştirme) vs. Şimdi (YZ Robotu &amp; Kahve Molası)</span></div>
+          <div class="demo-btn-group">
+            <button class="demo-btn amber" onclick="openOfficeDemo('1')">▶ 1 · ESKİDEN</button>
+            <button class="demo-btn" onclick="openOfficeDemo('2')">▶ 2 · ŞİMDİ (YZ)</button>
+          </div>
         </div>
         <div class="card good">
           <div class="card-tag" style="color:var(--green)">KENDİ ARAÇLARIMIZI ÜRETİYORUZ</div>
@@ -1616,6 +1624,10 @@
     else document.exitFullscreen();
   }
   document.addEventListener('keydown', (e) => {
+    if (document.getElementById('demoModal').classList.contains('open')) {
+      if (e.key === 'Escape') closeOfficeDemo();
+      return;
+    }
     if (e.key === 'ArrowRight' || e.key === ' ' || e.key === 'PageDown') { e.preventDefault(); go(1); }
     else if (e.key === 'ArrowLeft' || e.key === 'PageUp') { e.preventDefault(); go(-1); }
     else if (e.key === 'n' || e.key === 'N') toggleNotes();
@@ -1624,7 +1636,12 @@
     else if (e.key === '-') scaleFont(-0.08);
     else if (e.key === 'Escape') closeOfficeDemo();
   });
-  function openOfficeDemo() { document.getElementById('demoFrame').src = 'ofis-demo.html'; document.getElementById('demoModal').classList.add('open'); }
+  function openOfficeDemo(mode) {
+    const frame = document.getElementById('demoFrame');
+    frame.src = 'ofis-demo-v2.html#mod=' + (mode || '1');
+    document.getElementById('demoModal').classList.add('open');
+    setTimeout(() => { try { frame.contentWindow.focus(); } catch {} }, 120);
+  }
   function closeOfficeDemo() { document.getElementById('demoModal').classList.remove('open'); document.getElementById('demoFrame').src = ''; }
   show(0);
 </script>
