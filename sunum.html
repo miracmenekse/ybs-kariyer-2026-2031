@@ -424,12 +424,54 @@
   .award-row > span:first-child { font-size: calc(26px * var(--font-scale)); }
   .hub-bar { font-size: calc(17.5px * var(--font-scale)); padding: 11px 16px; }
 
+
+  /* Slide 5 & 6 — BA vs PO and How I Work at ETİYA */
+  .role-q {
+    margin-top: 12px;
+    background: rgba(56,189,248,0.12);
+    border: 1px solid rgba(56,189,248,0.35);
+    border-radius: 10px;
+    padding: 10px 14px;
+    font-size: calc(18.5px * var(--font-scale));
+    font-weight: 700;
+    color: var(--cyan);
+  }
+  .card.good .role-q {
+    background: rgba(52,211,153,0.12);
+    border-color: rgba(52,211,153,0.4);
+    color: var(--green);
+  }
+  .work-flow {
+    display: grid;
+    grid-template-columns: 1fr 28px 1fr 28px 1fr 28px 1fr;
+    align-items: stretch;
+    gap: 6px;
+  }
+  .wf-step {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-top: 4px solid var(--cyan);
+    border-radius: 14px;
+    padding: 16px 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .wf-step.s2 { border-top-color: var(--indigo); }
+  .wf-step.s3 { border-top-color: var(--amber); }
+  .wf-step.s4 { border-top-color: var(--green); }
+  .wf-num { font-size: calc(28px * var(--font-scale)); font-weight: 900; color: var(--cyan); line-height: 1; }
+  .wf-step.s2 .wf-num { color: var(--indigo); }
+  .wf-step.s3 .wf-num { color: var(--amber); }
+  .wf-step.s4 .wf-num { color: var(--green); }
+  .wf-step h3 { font-size: calc(21px * var(--font-scale)); margin: 2px 0; }
+  .wf-step p { font-size: calc(17.5px * var(--font-scale)); line-height: 1.38; color: #f1f5f9; }
+
 </style>
 </head>
 <body>
 <div class="progress" id="prog"></div>
 <div class="deck" id="deck">
-
     <section class="slide active" data-index="1" data-note="00:00–01:30 | Salona enerjik bir açılış yapın: 'Bugün size sosyal medya efsaneleri ya da kendini geliştir klişesi değil; 55 binden fazla çalışanın anketi, milyonlarca bordro verisi ve kendi yaşadığım 6 yıllık yolculukla gerçek 5 yıllık haritayı getirdim.'">
       <header class="s-head">
         <div class="hero-badge"><span class="dot-live"></span> YBS (MIS) SON SINIF KARİYER KONUŞMASI · ARALIK 2026</div>
@@ -471,10 +513,10 @@
       </main>
       <footer class="s-foot">
         <span class="src">MiR&amp;D Doğrulanabilir Araştırma Protokolü · D1–D4 (YZ çıktısı kaynak sayılmamıştır)</span>
-        <span class="pg">1 / 21</span>
+        <span class="pg">1 / 22</span>
       </footer>
     </section>
-    
+
     <section class="slide" data-index="2" data-note="01:30–03:00 | Akademik yolculuğumu kısaca paylaşın: Ege İstatistik temeli, Gazi İstatistik yüksek lisans (NLP/Duygu Analizi) ve şimdi Gazi YBS doktorasında YZ ajanlı yazılım teslimatında doğrulama ve yönetişim (MDK).">
       <header class="s-head">
         <div class="kicker">SLAYT 2 · BEN KİMİM? (1/2)</div>
@@ -538,7 +580,7 @@
       </main>
       <footer class="s-foot">
         <span class="src">Miraç Menekşe · Akademik Özgeçmiş (Ege Üniv. &amp; Gazi Üniv.)</span>
-        <span class="pg">2 / 21</span>
+        <span class="pg">2 / 22</span>
       </footer>
     </section>
 
@@ -600,7 +642,7 @@
       </main>
       <footer class="s-foot">
         <span class="src">Miraç Menekşe · HAVELSAN A.Ş. &amp; ETİYA A.Ş. Deneyim Özeti</span>
-        <span class="pg">3 / 21</span>
+        <span class="pg">3 / 22</span>
       </footer>
     </section>
 
@@ -719,13 +761,101 @@
       </main>
       <footer class="s-foot">
         <span class="src">Kaynak: etiya.com · Kurumsal Tanıtım &amp; 2025–2026 Ödül Duyuruları</span>
-        <span class="pg">4 / 21</span>
+        <span class="pg">4 / 22</span>
       </footer>
     </section>
-    
-    <section class="slide" data-index="5" data-note="03:30–06:00 | İlk soruda neredeyse herkes el kaldıracak, ikinci soruda ellerin yarısından fazlası inecek. 'İşte bütün konuşmamız tam o inen ellerin hikâyesi!'">
+
+    <section class="slide" data-index="5" data-note="06:30–08:30 | Öğrencilerin en çok karıştırdığı iki rolü netleştirin: BA çözümün detayını ve iş kurallarını çıkarır ('Nasıl?'), PO ürün yönünü, önceliğini ve iş değerini sahiplenir ('Ne & Neden?').">
       <header class="s-head">
-        <div class="kicker">SLAYT 5 · GERÇEKLİK KONTROLÜ</div>
+        <div class="kicker">SLAYT 5 · İKİ TEMEL YBS ROLÜ</div>
+        <h1>Business Analyst Ne Yapar? · Product Owner Ne Yapar?</h1>
+      </header>
+      <main class="s-body">
+        <div class="two-col">
+          <div class="card">
+            <div class="card-tag">BUSINESS ANALYST (İŞ ANALİSTİ)</div>
+            <h3>Çözümün Detayı &amp; İş Kuralları</h3>
+            <ul class="clean-list">
+              <li>İş biriminin ihtiyacını analiz eder; <strong>mevcut (As-Is)</strong> ve <strong>hedef (To-Be)</strong> süreci çıkarır.</li>
+              <li>Gereksinimleri, veri/ER modellerini, ekran akışlarını ve <strong>kabul kriterlerini</strong> yazar.</li>
+              <li>İş birimi ile yazılım/test ekibi arasında <strong>teknik + iş çevirmenliği</strong> yapar.</li>
+            </ul>
+            <div class="role-q">Ana Sorusu: “Doğru şekilde mi yapıyoruz? Eksik senaryo var mı?”</div>
+          </div>
+
+          <div class="card good">
+            <div class="card-tag" style="color:var(--green)">PRODUCT OWNER (PO)</div>
+            <h3>Ürün Yönü, Öncelik &amp; İş Değeri</h3>
+            <ul class="clean-list">
+              <li><strong>Ürün vizyonu</strong>, yol haritası (roadmap) ve backlog önceliklendirmesinden sorumludur.</li>
+              <li>Müşteri, satış, pazarlama ve projelerden gelen talepleri <strong>iş değerine göre</strong> dengeler.</li>
+              <li>Teslimat kalitesini, <strong>KPI'ları</strong> ve nihai ürün sonucunu sahiplenir.</li>
+            </ul>
+            <div class="role-q">Ana Sorusu: “Doğru şeyi mi yapıyoruz? En yüksek değeri ne üretir?”</div>
+          </div>
+        </div>
+        <div class="strip">
+          <div><strong>YBS Bağlantısı:</strong> İş Analistliği ile başlayıp <strong>Product Owner</strong>'lığa geçmek, YBS mezunları için sektördeki en doğal ve en güçlü kariyer hattıdır.</div>
+        </div>
+      </main>
+      <footer class="s-foot">
+        <span class="src">YBS Çekirdek Roller · Uygulama &amp; Sektör Çerçevesi</span>
+        <span class="pg">5 / 22</span>
+      </footer>
+    </section>
+
+    <section class="slide" data-index="6" data-note="08:30–11:00 | ETİYA'da bir haftamın nasıl geçtiğini 4 adımda anlatın: Talep -> Analiz/Mimari/Prototip -> MCP & YZ Ajanlarıyla Pod Geliştirme -> 5 Projeye Paket Teslimi.">
+      <header class="s-head">
+        <div class="kicker">SLAYT 6 · SAHADAN GERÇEK AKIŞ</div>
+        <h1>Ben ETİYA'da Ne Yapıyorum? Nasıl Yapıyorum?</h1>
+      </header>
+      <main class="s-body">
+        <div class="work-flow">
+          <div class="wf-step s1">
+            <div class="wf-num">01</div>
+            <h3>Talep &amp; Yol Haritası</h3>
+            <p>Projeler ve pazarlama taleplerini iş değerine göre önceliklendirip <strong>yol haritasına (RM)</strong> çeviriyorum.</p>
+          </div>
+          <div class="arrow-col"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></div>
+          <div class="wf-step s2">
+            <div class="wf-num">02</div>
+            <h3>Analiz, Mimari &amp; UI/UX</h3>
+            <p>Her RM'nin iş analizini, çözüm mimarisini, ekran tasarımını ve <strong>YZ ile canlı prototipini</strong> çıkarıyorum.</p>
+          </div>
+          <div class="arrow-col"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></div>
+          <div class="wf-step s3">
+            <div class="wf-num">03</div>
+            <h3>Ajan + Pod Geliştirme</h3>
+            <p>Yazdığım <strong>MCP sunucuları ve skill'lerle</strong> kendi RM'lerimi kodluyor; 3–4 mühendislik pod ile diğerlerini geliştiriyorum.</p>
+          </div>
+          <div class="arrow-col"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#34d399" stroke-width="2.5"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></div>
+          <div class="wf-step s4">
+            <div class="wf-num">04</div>
+            <h3>Paket &amp; KPI Teslimi</h3>
+            <p>2'si canlıda <strong>5 projeyi</strong> besleyen <strong>Sipariş Yönetimi (OMS)</strong> paketlerini yeniden kullanılabilirlik ve hata KPI'larıyla teslim ediyorum.</p>
+          </div>
+        </div>
+
+        <div class="two-col">
+          <div class="card">
+            <div class="card-tag">NASIL HIZLANIYORUZ?</div>
+            <p><strong>Çoklu model spec hattı</strong> (günde ~2 saat analiz tasarrufu) + <strong>veri odaklı Agile metrikleri</strong> (velocity +%36, güvenilirlik +%28).</p>
+          </div>
+          <div class="card good">
+            <div class="card-tag" style="color:var(--green)">KENDİ ARAÇLARIMIZI ÜRETİYORUZ</div>
+            <p><strong>DBeaver-MM</strong> (50 kişi kullanıyor) · <strong>TuvAI</strong> (on-premise LLM) · <strong>Kanıt kapılı doğrulama</strong> (taslağa değil, çalışan davranışa onay).</p>
+          </div>
+        </div>
+      </main>
+      <footer class="s-foot">
+        <span class="src">ETİYA A.Ş. · Sipariş Yönetimi (OMS) Pod'u · Gerçek Çalışma Akışı (2026)</span>
+        <span class="pg">6 / 22</span>
+      </footer>
+    </section>
+
+    <section class="slide" data-index="7" data-note="03:30–06:00 | İlk soruda neredeyse herkes el kaldıracak, ikinci soruda ellerin yarısından fazlası inecek. 'İşte bütün konuşmamız tam o inen ellerin hikâyesi!'">
+      <header class="s-head">
+        <div class="kicker">SLAYT 7 · GERÇEKLİK KONTROLÜ</div>
         <h1>İki Aşırı Efsane — İkisi de Yanlış</h1>
         
       </header>
@@ -749,13 +879,13 @@
         </main>
       <footer class="s-foot">
         <span class="src">Dayanaklar: [D2-02] ILO WP140 (2025) · [D3-01] Stanford DEL (Ağu 2026, ön baskı)</span>
-        <span class="pg">5 / 21</span>
+        <span class="pg">7 / 22</span>
       </footer>
     </section>
-    
-    <section class="slide" data-index="6" data-note="06:00–09:00 | Stanford çalışmasının ön baskı (D3) ve ABD verisi olduğunu dürüstçe belirtin. 'YBS alanı daralmıyor, kapıdaki eleme sertleşiyor.'">
+
+    <section class="slide" data-index="8" data-note="06:00–09:00 | Stanford çalışmasının ön baskı (D3) ve ABD verisi olduğunu dürüstçe belirtin. 'YBS alanı daralmıyor, kapıdaki eleme sertleşiyor.'">
       <header class="s-head">
-        <div class="kicker">SLAYT 6 · ÇELİŞKİLİ GÖRÜNEN İKİ BÜYÜK VERİ</div>
+        <div class="kicker">SLAYT 8 · ÇELİŞKİLİ GÖRÜNEN İKİ BÜYÜK VERİ</div>
         <h1>Makro Talep Güçlü — Ama Giriş Kapısı Daralıyor</h1>
         
       </header>
@@ -784,13 +914,13 @@
         </main>
       <footer class="s-foot">
         <span class="src">[D1-18] U.S. BLS OOH (2025–2035) · [D2-01] WEF (2025) · [D2-02] ILO WP140 (2025) · [D3-01] Brynjolfsson vd. (Ağu 2026, ön baskı)</span>
-        <span class="pg">6 / 21</span>
+        <span class="pg">8 / 22</span>
       </footer>
     </section>
-    
-    <section class="slide" data-index="7" data-note="09:00–12:00 | 'Mezun olduğunuzda %14'lük Öncüler grubuna mı, yoksa %56'lık sıkışan çoğunluğa mı düşeceğinizi diplomanız değil, önümüzdeki 6–24 aydaki hamleleriniz belirleyecek.'">
+
+    <section class="slide" data-index="9" data-note="09:00–12:00 | 'Mezun olduğunuzda %14'lük Öncüler grubuna mı, yoksa %56'lık sıkışan çoğunluğa mı düşeceğinizi diplomanız değil, önümüzdeki 6–24 aydaki hamleleriniz belirleyecek.'">
       <header class="s-head">
-        <div class="kicker">SLAYT 7 · BÜYÜK ÇALIŞAN ANKETLERİ (55.000+ İNSAN)</div>
+        <div class="kicker">SLAYT 9 · BÜYÜK ÇALIŞAN ANKETLERİ (55.000+ İNSAN)</div>
         <h1>İnsanlar Ne Hissediyor? — Büyük Ayrışma</h1>
         
       </header>
@@ -838,13 +968,13 @@
         </main>
       <footer class="s-foot">
         <span class="src">[D2-06] Pew Research Center (Şubat 2025) · [D2-07] PwC Global Workforce Hopes & Fears Survey (2026)</span>
-        <span class="pg">7 / 21</span>
+        <span class="pg">9 / 22</span>
       </footer>
     </section>
-    
-    <section class="slide" data-index="8" data-note="12:00–15:00 | Öğrencilerin 'hatayı görebilmek için önce temeli bilmek gerekir' içgörüsüne kendilerinin ulaşmasını sağlayın.">
+
+    <section class="slide" data-index="10" data-note="12:00–15:00 | Öğrencilerin 'hatayı görebilmek için önce temeli bilmek gerekir' içgörüsüne kendilerinin ulaşmasını sağlayın.">
       <header class="s-head">
-        <div class="kicker">SLAYT 8 · NEDEN YBS'NİN ALTIN FIRSATI?</div>
+        <div class="kicker">SLAYT 10 · NEDEN YBS'NİN ALTIN FIRSATI?</div>
         <h1>Tırtıklı Sınır & Kullanım–Güven Paradoksu</h1>
         
       </header>
@@ -875,13 +1005,13 @@
         </main>
       <footer class="s-foot">
         <span class="src">[D1-08] Dell'Acqua vd. (2026) · [D1-11] Teutloff vd. (2025) · [D2-03] Stack Overflow (2025) · [D4-01] Sivasubramanian TED</span>
-        <span class="pg">8 / 21</span>
+        <span class="pg">10 / 22</span>
       </footer>
     </section>
-    
-    <section class="slide" data-index="9" data-note="15:00–18:00 | 2–3 öğrenciden söz alın. Genellikle 'müşteriyle konuşmak', 'veriyi doğrulamak', 'iş birimini ikna etmek' gelir — bunlar tam da tamamlayıcı görevlerdir.">
+
+    <section class="slide" data-index="11" data-note="15:00–18:00 | 2–3 öğrenciden söz alın. Genellikle 'müşteriyle konuşmak', 'veriyi doğrulamak', 'iş birimini ikna etmek' gelir — bunlar tam da tamamlayıcı görevlerdir.">
       <header class="s-head">
-        <div class="kicker">SLAYT 9 · ROL DÖNÜŞÜM HARİTASI</div>
+        <div class="kicker">SLAYT 11 · ROL DÖNÜŞÜM HARİTASI</div>
         <h1>5 Klasik YBS Rolü Nasıl Dönüşüyor? (2026–2031)</h1>
         
       </header>
@@ -935,47 +1065,13 @@
         </main>
       <footer class="s-foot">
         <span class="src">[D1-02] · [D1-04] · [D1-08] · [D1-12] · [D1-18] · [D3-04] · [D4-02] · [D4-03]</span>
-        <span class="pg">9 / 21</span>
+        <span class="pg">11 / 22</span>
       </footer>
     </section>
-    
-    <section class="slide" data-index="10" data-note="18:00–20:30 | 'Artık sadece gereksinim yazan biri değilim; ama sadece kod yazan biri de değilim. 5 projeyi, paketlemeyi, KPI'ları ve YZ doğrulama kapılarını birleştiren kişiyim. İşte yeni YBS bu!'">
+
+    <section class="slide" data-index="12" data-note="20:30–23:00 | Salondan anında 'YBS uzmanına / PM'e' yanıtı gelir. Sorumluluk devredilemediği için insan denetimi ve yönetişim rolü kalıcıdır.">
       <header class="s-head">
-        <div class="kicker">SLAYT 10 · SAHADAN GERÇEK ÖRNEK (MİRAÇ'IN MASASINDAN)</div>
-        <h1>2026'da Bir Teknik PO Gerçekte Ne Yapıyor?</h1>
-        
-      </header>
-      <main class="s-body">
-        <div class="three-col">
-          <div class="card">
-            <div class="card-tag">ANALİZ HIZLANDIRMA</div>
-            <h3>Çoklu Model Spec Hattı</h3>
-            <p>Ham yol haritası içeriğini geliştirmeye hazır teknik spesifikasyona dönüştüren ajan hattı → <strong>günde ~2 saat analiz tasarrufu.</strong></p>
-          </div>
-          <div class="card good">
-            <div class="card-tag">İÇ ARAÇ ÜRETİMİ</div>
-            <h3>DBeaver-MM (50 Kullanıcı)</h3>
-            <p>YZ kodlama ajanlarıyla geliştirilen, federe SQL JOIN ve güvenlik uyarıları eklenmiş veritabanı aracı — <strong>ürün ekibinin çoğunluğu günlük kullanıyor.</strong></p>
-          </div>
-          <div class="card">
-            <div class="card-tag">AR-GE &amp; BAĞIMSIZLIK</div>
-            <h3>TuvAI (On-Premise LLM)</h3>
-            <p>Lisanslı bir kurumsal uygulamaya bağımlılığı, YZ destekli geliştirme ve şirket içi LLM ile <strong>şirket varlığı olarak yeniden kurarak</strong> kaldırmak.</p>
-          </div>
-        </div>
-        <div class="quote-banner">
-          <strong>Çıkarılan Ders:</strong> “İç araçlar, kullanıcının alışkanlığını değiştirmeden günlük bir sürtünmeyi ortadan kaldırdığında benimsenir.”
-        </div>
-        </main>
-      <footer class="s-foot">
-        <span class="src">ETİYA A.Ş. · Kıdemli Teknik Ürün Yönetimi & Ar-Ge Deneyimi (2024–2026)</span>
-        <span class="pg">10 / 21</span>
-      </footer>
-    </section>
-    
-    <section class="slide" data-index="11" data-note="20:30–23:00 | Salondan anında 'YBS uzmanına / PM'e' yanıtı gelir. Sorumluluk devredilemediği için insan denetimi ve yönetişim rolü kalıcıdır.">
-      <header class="s-head">
-        <div class="kicker">SLAYT 11 · DERİN BAKIŞ: SORUMLULUK & MİMARİ</div>
+        <div class="kicker">SLAYT 12 · DERİN BAKIŞ: SORUMLULUK & MİMARİ</div>
         <h1>Hesap Verebilirlik & “Üretime Hazır” Olmak</h1>
         
       </header>
@@ -1005,13 +1101,13 @@
         </main>
       <footer class="s-foot">
         <span class="src">[D1-02] Ulloa vd. (2026) · [D1-03] Smith vd. (2026) · [D1-04] Sarferaz (2025) · [D1-12] · [D3-04] · [D4-02] · [D4-03]</span>
-        <span class="pg">11 / 21</span>
+        <span class="pg">12 / 22</span>
       </footer>
     </section>
-    
-    <section class="slide" data-index="12" data-note="23:00–25:00 | 'Bunlar 2030 hayali değil — bu hafta Türkiye ve Avrupa'da açık olan gerçek ilanlar! YBS ve İstatistik adını doğrudan yazıp RAG, MCP, ajan, yönetişim, etki ölçümü istiyorlar.'">
+
+    <section class="slide" data-index="13" data-note="23:00–25:00 | 'Bunlar 2030 hayali değil — bu hafta Türkiye ve Avrupa'da açık olan gerçek ilanlar! YBS ve İstatistik adını doğrudan yazıp RAG, MCP, ajan, yönetişim, etki ölçümü istiyorlar.'">
       <header class="s-head">
-        <div class="kicker">SLAYT 12 · CANLI PİYASA KANITI (ARALIK 2026)</div>
+        <div class="kicker">SLAYT 13 · CANLI PİYASA KANITI (ARALIK 2026)</div>
         <h1>Bugün Türkiye & Avrupa'da Gerçek İlanlar Ne İstiyor?</h1>
         
       </header>
@@ -1060,13 +1156,13 @@
         </main>
       <footer class="s-foot">
         <span class="src">Miraç Menekşe · Aralık 2026 Canlı LinkedIn İlan Taraması (D4 Piyasa Gözlemi)</span>
-        <span class="pg">12 / 21</span>
+        <span class="pg">13 / 22</span>
       </footer>
     </section>
-    
-    <section class="slide" data-index="13" data-note="25:00–27:00 | 'İstatistikler soğuktur; gelin bugün sektörde çalışan gerçek insanların ne konuştuğunu duyalım.'">
+
+    <section class="slide" data-index="14" data-note="25:00–27:00 | 'İstatistikler soğuktur; gelin bugün sektörde çalışan gerçek insanların ne konuştuğunu duyalım.'">
       <header class="s-head">
-        <div class="kicker">SLAYT 13 · İNSANLAR NE DİYOR? (1/2 · HACKER NEWS 2025–2026)</div>
+        <div class="kicker">SLAYT 14 · İNSANLAR NE DİYOR? (1/2 · HACKER NEWS 2025–2026)</div>
         <h1>Masanın İki Tarafından Gerçek Sesler</h1>
         
       </header>
@@ -1088,13 +1184,13 @@
         </main>
       <footer class="s-foot">
         <span class="src">[D4-06] Hacker News 2025–2026 (510+ yorumluk canlı başlıklar — D4 Saha/Topluluk Sesi)</span>
-        <span class="pg">13 / 21</span>
+        <span class="pg">14 / 22</span>
       </footer>
     </section>
-    
-    <section class="slide" data-index="14" data-note="27:00–29:00 | Uzaktan çalışma uyarısını YBS'ye bağlayın: 'YBS'cinin gücü finans, satış ve BT arasındaki görünmez dili anlamaktır. İlk işinizde iş birimleriyle yüz yüze temas kurmaktan kaçmayın!'">
+
+    <section class="slide" data-index="15" data-note="27:00–29:00 | Uzaktan çalışma uyarısını YBS'ye bağlayın: 'YBS'cinin gücü finans, satış ve BT arasındaki görünmez dili anlamaktır. İlk işinizde iş birimleriyle yüz yüze temas kurmaktan kaçmayın!'">
       <header class="s-head">
-        <div class="kicker">SLAYT 14 · İNSANLAR NE DİYOR? (2/2 · GİZLİ TUZAK & TÜRKİYE NABZI)</div>
+        <div class="kicker">SLAYT 15 · İNSANLAR NE DİYOR? (2/2 · GİZLİ TUZAK & TÜRKİYE NABZI)</div>
         <h1>Uzaktan Çalışma Kör Noktası, Umut & Türkiye YBS</h1>
         
       </header>
@@ -1124,13 +1220,13 @@
         </main>
       <footer class="s-foot">
         <span class="src">[D4-06] Hacker News (2025–2026) · [D4-07] Türkiye YBS YouTube & Topluluk Nabzı</span>
-        <span class="pg">14 / 21</span>
+        <span class="pg">15 / 22</span>
       </footer>
     </section>
-    
-    <section class="slide" data-index="15" data-note="29:00–30:30 | Dürüstlük notu: 'Neyi bilmediğimizi bilmek, kariyer planında en az neyi bildiğimiz kadar değerlidir.'">
+
+    <section class="slide" data-index="16" data-note="29:00–30:30 | Dürüstlük notu: 'Neyi bilmediğimizi bilmek, kariyer planında en az neyi bildiğimiz kadar değerlidir.'">
       <header class="s-head">
-        <div class="kicker">SLAYT 15 · ÖNGÖRÜLEBİLİRLİK MATRİSİ (2026–2031)</div>
+        <div class="kicker">SLAYT 16 · ÖNGÖRÜLEBİLİRLİK MATRİSİ (2026–2031)</div>
         <h1>Neyi Yüksek Güvenle Biliyoruz, Neyi Bilmiyoruz?</h1>
         
       </header>
@@ -1161,14 +1257,13 @@
         </main>
       <footer class="s-foot">
         <span class="src">[D1-02] · [D1-04] · [D2-01] · [D2-03] · [D2-07] · [D3-01] · [D4-04]</span>
-        <span class="pg">15 / 21</span>
+        <span class="pg">16 / 22</span>
       </footer>
     </section>
-    
-    
-    <section class="slide" data-index="16" data-note="30:00–32:00 | Tuzak: 'Her şeyden biraz biliyorum' diyen sığ çizgi profili! Hedef: Mezuniyette Pi-tipi (1 alan bacağı + 1 veri/YZ bacağı), ilk 2 iş yılında A-tipi (iki bacağı orkestrasyon ve doğrulama köprüsüyle birleştiren YBS profesyoneli).">
+
+    <section class="slide" data-index="17" data-note="30:00–32:00 | Tuzak: 'Her şeyden biraz biliyorum' diyen sığ çizgi profili! Hedef: Mezuniyette Pi-tipi (1 alan bacağı + 1 veri/YZ bacağı), ilk 2 iş yılında A-tipi (iki bacağı orkestrasyon ve doğrulama köprüsüyle birleştiren YBS profesyoneli).">
       <header class="s-head">
-        <div class="kicker">SLAYT 16 · YETKİNLİK PROFİLLERİNİN EVRİMİ</div>
+        <div class="kicker">SLAYT 17 · YETKİNLİK PROFİLLERİNİN EVRİMİ</div>
         <h1>Geçmiş (<span class="muted" style="font-size:inherit">I → T</span>) → Bugün (<span class="cyan-txt">π / M</span>) → Yarın (<span class="grad">A-Tipi</span>)</h1>
       </header>
       <main class="s-body">
@@ -1198,13 +1293,13 @@
       </main>
       <footer class="s-foot">
         <span class="src">[D1-19] Annapureddy vd. (2025) · [D1-20] Bluemelhuber &amp; Langer (2026) · [D1-21] Ucucu, Gök &amp; Gökçen (2025) · [D1-24] IS2020 · [D4-08]</span>
-        <span class="pg">16 / 21</span>
+        <span class="pg">17 / 22</span>
       </footer>
     </section>
 
-    <section class="slide" data-index="17" data-note="30:30–32:00 | 'ETİYA Hackathon'da 40 takım arasında 1.liği getiren şey sertifika değildi; net problem tanımı, ROI hesabı ve çalışan canlı demoydu.'">
+    <section class="slide" data-index="18" data-note="30:30–32:00 | 'ETİYA Hackathon'da 40 takım arasında 1.liği getiren şey sertifika değildi; net problem tanımı, ROI hesabı ve çalışan canlı demoydu.'">
       <header class="s-head">
-        <div class="kicker">SLAYT 17 · EN YAYGIN ÖĞRENCİ TUZAĞI</div>
+        <div class="kicker">SLAYT 18 · EN YAYGIN ÖĞRENCİ TUZAĞI</div>
         <h1>Tuzak Uyarısı: “Sertifika Koleksiyonculuğu”</h1>
         
       </header>
@@ -1234,13 +1329,13 @@
         </main>
       <footer class="s-foot">
         <span class="src">[D4-02] Srinivasan (2026) · ETİYA AI Hackathon 1.lik Deneyimi (40 takım, Kasım 2024)</span>
-        <span class="pg">17 / 21</span>
+        <span class="pg">18 / 22</span>
       </footer>
     </section>
-    
-    <section class="slide" data-index="18" data-note="32:00–33:30 | Öğrencilere somut hedef verin: 'Mezun olana kadar 2 çalışan proje + 1 ürün parçalama dokümanı = rakiplerin %90'ının önündesiniz.'">
+
+    <section class="slide" data-index="19" data-note="32:00–33:30 | Öğrencilere somut hedef verin: 'Mezun olana kadar 2 çalışan proje + 1 ürün parçalama dokümanı = rakiplerin %90'ının önündesiniz.'">
       <header class="s-head">
-        <div class="kicker">SLAYT 18 · SON SINIF EYLEM PLANI</div>
+        <div class="kicker">SLAYT 19 · SON SINIF EYLEM PLANI</div>
         <h1>Mezuniyete Kadar (0–6 Ay): Eşiği Geçme Paketi</h1>
         
       </header>
@@ -1270,13 +1365,13 @@
         </main>
       <footer class="s-foot">
         <span class="src">[D1-16] France (2024) · [D1-17] Issues in IS (2025/2026) · [D2-01] WEF (2025) · [D2-03] · [D4-04]</span>
-        <span class="pg">18 / 21</span>
+        <span class="pg">19 / 22</span>
       </footer>
     </section>
-    
-    <section class="slide" data-index="19" data-note="33:30–35:00 | 'Fotoğraf çekmenize gerek yok, 22 programın tamamı tıklanabilir linkleriyle GitHub repomda! En az 3 sepete (Banka BT + Danışmanlık/ERP + Telekom/Ulusal) başvurun.'">
+
+    <section class="slide" data-index="20" data-note="33:30–35:00 | 'Fotoğraf çekmenize gerek yok, 22 programın tamamı tıklanabilir linkleriyle GitHub repomda! En az 3 sepete (Banka BT + Danışmanlık/ERP + Telekom/Ulusal) başvurun.'">
       <header class="s-head">
-        <div class="kicker">SLAYT 19 · BAŞVURU HARİTASI (TÜRKİYE · 2026–2027)</div>
+        <div class="kicker">SLAYT 20 · BAŞVURU HARİTASI (TÜRKİYE · 2026–2027)</div>
         <h1>Nereye Başvuracaksınız? — 22 Aday Programı</h1>
         
       </header>
@@ -1306,13 +1401,13 @@
         </main>
       <footer class="s-foot">
         <span class="src">Resmi Kurumsal Kariyer Portalları & Kariyer Kapısı / TÜBİTAK (D4 · Aralık 2026 derlemesi)</span>
-        <span class="pg">19 / 21</span>
+        <span class="pg">20 / 22</span>
       </footer>
     </section>
-    
-    <section class="slide" data-index="20" data-note="35:00–37:00 | 1–2 öğrenciden gerçek bir problem fikri (kulüp/staj/KOBİ süreci) alıp kısa geri bildirim vererek konuşmayı aksiyona bağlayın.">
+
+    <section class="slide" data-index="21" data-note="35:00–37:00 | 1–2 öğrenciden gerçek bir problem fikri (kulüp/staj/KOBİ süreci) alıp kısa geri bildirim vererek konuşmayı aksiyona bağlayın.">
       <header class="s-head">
-        <div class="kicker">SLAYT 20 · İLK 2 İŞ YILI (0–24 AY)</div>
+        <div class="kicker">SLAYT 21 · İLK 2 İŞ YILI (0–24 AY)</div>
         <h1>Çıraklıktan Mimari Sahipliğe</h1>
         
       </header>
@@ -1340,13 +1435,13 @@
         </main>
       <footer class="s-foot">
         <span class="src">[D1-01] Mayer vd. (2025, BISE) · [D1-02] · [D4-03] Fu TEDx · [D4-06] HN (2026)</span>
-        <span class="pg">20 / 21</span>
+        <span class="pg">21 / 22</span>
       </footer>
     </section>
-    
-    <section class="slide" data-index="21" data-note="37:00–40:00 | QR kodu ekranda açık bırakın, soruları alın!">
+
+    <section class="slide" data-index="22" data-note="37:00–40:00 | QR kodu ekranda açık bırakın, soruları alın!">
       <header class="s-head">
-        <div class="kicker">SLAYT 21 · KAPANIŞ & SORU-CEVAP</div>
+        <div class="kicker">SLAYT 22 · KAPANIŞ & SORU-CEVAP</div>
         <h1>5 Rakam, 1 İlke — ve Tüm Kaynaklar</h1>
         
       </header>
@@ -1383,10 +1478,9 @@
         </main>
       <footer class="s-foot">
         <span class="src">Teşekkürler & Soru-Cevap · Tüm kaynaklar [kaynakca.md] dosyasında DOI/URL ile doğrulanmıştır.</span>
-        <span class="pg">21 / 21</span>
+        <span class="pg">22 / 22</span>
       </footer>
     </section>
-    
 </div>
 <div class="notes-drawer" id="notes"></div>
 <div class="hud">
