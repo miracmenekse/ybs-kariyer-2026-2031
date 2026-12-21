@@ -17,18 +17,34 @@ Kıdemli Teknik Ürün Sahibi (ETİYA) · YBS Doktora Adayı (Gazi Üniversitesi
 
 ---
 
-## Slayt 2: Ben Kimim? — Bir YBS / Hibrit Kariyer Yolculuğu
+## Slayt 2: Ben Kimim? (1/2) — Akademik Geçmişim
 
-- **2020:** Ege Üniversitesi **İstatistik** (Lisans) → *Bilgisayar mühendisliği değil!*
-- **2021–2023 (HAVELSAN — İş Analisti):** 4,5M+ kullanıcılı finans dijital dönüşüm platformu & 5.000 çalışanlı **ERP bordro modülü** uyarlama.
-- **2023–2026 (ETİYA — Ürün Sahibi):** Loyalty ürünü (7 mikroservis), Agile dönüşüm (**velocity +%36, güvenilirlik +%28**), 40 takımda **1. olan RAG Chatbot** (6 ayda analist verimliliği **+%35**).
-- **2026–Günümüz (Kıdemli Teknik PO & Gazi YBS Doktora):** 3–4 mühendislik pod'da **MCP sunucuları ve YZ kodlama ajanlarıyla** kendi yol haritası işlerini uçtan uca canlıya alma; doktora ürünü **MDK** (kanıt kapılı çoklu ajan orkestrasyonu).
+- **2020 · Lisans:** Ege Üniversitesi — **İstatistik** (İzmir)
+- **2021–2024 · Yüksek Lisans:** Gazi Üniversitesi — **İstatistik (Veri Analitiği / YZ)** · Tez: *YouTube Üzerinde Sözlük Tabanlı Duygu Analizi (NLP)*
+- **2025–Günümüz · Doktora:** Gazi Üniversitesi — **Yönetim Bilişim Sistemleri (YBS)** · Araştırma odağı: YZ ajanlı yazılım teslimatında yönetişim ve doğrulama (**MDK**)
 
-> **Miraç'ın Çekirdek İlkesi (Ekranda Büyük Vurgu):**  
-> *"Kod ucuzladıkça kıtlaşan işe odaklanıyorum: doğru problemi seçmek, mimariyi kurmak ve YZ'nin ürettiği çıktıya doğrulama ve yönetişim katmanı eklemek."*
+---
 
-> **Konuşmacı Notu (01:30–03:30):**  
-> *"Bakın, 6 yılda İş Analistliği → ERP → Ürün Sahipliği → YZ-Native Teknik Ürün Sahipliği hattından geçtim. Birazdan göstereceğim 2026–2031 dönüşümü geleceğe dair bir tahmin değil — ben ve ekibim bunu bu hafta Ankara'da yaşıyoruz."*
+## Slayt 3: Ben Kimim? (2/2) — İş Deneyimim & Projelerim
+
+- **HAVELSAN A.Ş. (2021–2023):**
+  - İş Geliştirme Direktörlüğü — Çözüm Mühendisliği
+  - Proje Gözetleme Ofisi (PMO)
+  - İş Süreçleri Mühendisi (**CMMI Seviye 3** dokümantasyon hazırlama)
+  - **Projelerim:** Hazine ve Maliye Bakanlığı Dijital Dönüşüm (4,5M+ kullanıcı) · KOVAN ERP İK / Bordro Modülü (5.000+ çalışan)
+- **ETİYA A.Ş. (2023–Günümüz):**
+  - **Loyalty Ürünü** (fikirden lansmana, 7 mikroservisli Open API mimarisi)
+  - **YZ Hackathon (40 takımda 1.lik)** (RAG tabanlı kurumsal chatbot platformu, +%35 analist verimliliği)
+  - **Sipariş Altyapısı (OMS)** (E-ticaret satış ve sipariş platformu, 5 proje / 2 canlı)
+  - **Yaptığım Projeler:** **DBeaver-MM** (50 kullanıcı) · **TuvAI** (on-premise LLM Ar-Ge) · **NexusOS** (TM Forum Catalyst — Moonshot Ödülü) · **adımadım** (sesten kullanım kılavuzu)
+
+---
+
+## Slayt 4: ETİYA Kimdir?
+
+- **2004 Kuruluş** · **3 Kıta, 7 Ülke** (İstanbul, Ankara, İzmir · Amsterdam, Montreal, Dubai, Singapur, Lviv, ABD) · **1.600+ Teknoloji Uzmanı**
+- **Odak:** Telekom BSS, finans ve perakende için **Autonomous BSS, Agentic AI, Müşterinin Dijital İkizi (DoTC)** ve **TM Forum ODA** uyumlu mikroservis platformları.
+- **2025–2026 Uluslararası Ödüller:** *Gartner Magic Quadrant (2026)* **Visionary** · *The Fast Mode Awards (2026)* **AI Gamechanger for Growth** · *Pipeline Innovation Awards (2025)* **5 büyük ödül**.
 
 ---
 
