@@ -342,111 +342,87 @@
 
 
   
-  /* Auditorium Large-Hall Readability Override (Back-Row Contrast & Scale) */
+  
+  /* Auditorium Large-Hall Readability Override (40-Person Conference Hall Back-Row Standard) */
   :root {
-    --muted: #cbd5e1;
+    --muted: #e2e8f0;
     --font-scale: 1;
   }
-  .deck { font-size: calc(16px * var(--font-scale)); }
-  .slide { padding: 22px 38px 16px; }
-  .co-logo-img {
-    height: 48px; min-width: 118px; max-width: 150px;
-    background: #ffffff; border-radius: 10px; padding: 6px 12px;
+  .deck { font-size: calc(18px * var(--font-scale)); }
+  .slide { padding: 20px 36px 14px; }
+  /* MUCH BIGGER institution logos & symbols */
+  .uni-logo-box {
+    width: 96px; height: 96px; border-radius: 18px;
+    background: #ffffff; padding: 8px;
     display: flex; align-items: center; justify-content: center;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.35); flex-shrink: 0;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.45);
+    margin-bottom: 14px;
+  }
+  .co-logo-img {
+    height: 66px; min-width: 165px; max-width: 210px;
+    background: #ffffff; border-radius: 12px; padding: 8px 14px;
+    display: flex; align-items: center; justify-content: center;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.4); flex-shrink: 0;
   }
   .co-logo-img img { max-height: 100%; max-width: 100%; object-fit: contain; display: block; }
-  .kicker { font-size: calc(15px * var(--font-scale)); letter-spacing: 1.5px; margin-bottom: 6px; }
-  h1 { font-size: calc(clamp(38px, 4.2vw, 54px) * var(--font-scale)); line-height: 1.1; }
-  .subtitle { font-size: calc(clamp(20px, 2vw, 26px) * var(--font-scale)); margin-top: 6px; }
+  .icon-box { width: 62px; height: 62px; border-radius: 14px; }
+  .arrow-col { width: 42px; }
+  .acad-flow { grid-template-columns: 1fr 44px 1fr 44px 1.12fr; gap: 8px; }
+  /* Conference-hall readable typography */
+  .kicker { font-size: calc(16px * var(--font-scale)); letter-spacing: 1.5px; margin-bottom: 6px; }
+  h1 { font-size: calc(clamp(40px, 4.4vw, 56px) * var(--font-scale)); line-height: 1.08; }
+  .subtitle { font-size: calc(clamp(22px, 2.2vw, 28px) * var(--font-scale)); margin-top: 8px; }
   .s-body { gap: 14px; margin: 10px 0; }
-  .s-foot { font-size: calc(14px * var(--font-scale)); padding-top: 8px; }
-  .pg { font-size: calc(18px * var(--font-scale)); }
+  .s-foot { font-size: calc(15px * var(--font-scale)); padding-top: 8px; }
+  .pg { font-size: calc(19px * var(--font-scale)); }
   .card { padding: 18px 22px; }
-  .card-tag { font-size: calc(14px * var(--font-scale)); letter-spacing: 0.9px; margin-bottom: 7px; }
-  .card h3 { font-size: calc(25px * var(--font-scale)); margin-bottom: 8px; }
-  .card p { font-size: calc(20px * var(--font-scale)); line-height: 1.4; color: #f8fafc; }
-  .muted { font-size: calc(17px * var(--font-scale)) !important; color: #cbd5e1 !important; }
+  .card-tag { font-size: calc(15.5px * var(--font-scale)); letter-spacing: 0.9px; margin-bottom: 8px; }
+  .card h3 { font-size: calc(27px * var(--font-scale)); margin-bottom: 8px; }
+  .card p { font-size: calc(21px * var(--font-scale)); line-height: 1.38; color: #ffffff; }
+  .muted { font-size: calc(18.5px * var(--font-scale)) !important; color: #e2e8f0 !important; }
   .clean-list { gap: 10px; }
-  .clean-list li { font-size: calc(20px * var(--font-scale)); line-height: 1.38; padding-left: 22px; color: #f8fafc; }
-  .speaker-name { font-size: calc(36px * var(--font-scale)); }
-  .speaker-role { font-size: calc(21px * var(--font-scale)); }
-  .pill { font-size: calc(16px * var(--font-scale)); padding: 7px 14px; }
-  .qr-label { font-size: calc(17px * var(--font-scale)); }
-  .qr-url { font-size: calc(15px * var(--font-scale)); }
-  .quote-banner { font-size: calc(21px * var(--font-scale)); padding: 14px 20px; line-height: 1.38; }
-  .ask-box { font-size: calc(20px * var(--font-scale)); padding: 13px 18px; line-height: 1.38; }
-  .ask-badge { font-size: calc(14px * var(--font-scale)); padding: 3px 10px; }
-  .kpi-row { font-size: calc(20px * var(--font-scale)); }
-  .kpi-num { font-size: calc(38px * var(--font-scale)); min-width: 104px; }
-  .big-stat { font-size: calc(74px * var(--font-scale)); }
-  .strip { font-size: calc(18px * var(--font-scale)); padding: 12px 18px; }
-  .strip span { font-size: calc(15px * var(--font-scale)); }
-  .bar-label { font-size: calc(18px * var(--font-scale)); }
-  .bar { height: 12px; }
-  .highlight-note { font-size: calc(18px * var(--font-scale)) !important; padding: 10px 14px; }
-  .cohort { font-size: calc(17px * var(--font-scale)); padding: 14px; }
-  .c-pct { font-size: calc(38px * var(--font-scale)); }
-  .data-table { font-size: calc(18.5px * var(--font-scale)); }
-  .data-table th { font-size: calc(15px * var(--font-scale)); padding: 11px 14px; }
-  .data-table td { padding: 11px 14px; line-height: 1.35; }
-  .q-card p { font-size: calc(22px * var(--font-scale)); line-height: 1.38; }
-  .q-meta { font-size: calc(15px * var(--font-scale)); }
-  .mini-q { font-size: calc(18.5px * var(--font-scale)); padding: 13px 16px; }
-  .step-num { font-size: calc(34px * var(--font-scale)); }
-  .mini-kpis strong { font-size: calc(30px * var(--font-scale)); }
-  .mini-kpis span { font-size: calc(16px * var(--font-scale)); }
-  .contact-line { font-size: calc(19px * var(--font-scale)); }
-  .hero-badge { font-size: calc(15px * var(--font-scale)); padding: 6px 14px; }
-  .acad-card { padding: 20px 22px; }
-  .chip { font-size: calc(15.5px * var(--font-scale)); padding: 5px 11px; }
-  .role-pill { font-size: calc(17.5px * var(--font-scale)); padding: 8px 12px; }
-  .proj-tile { font-size: calc(16px * var(--font-scale)); padding: 10px 12px; }
-  .proj-tile strong { font-size: calc(17.5px * var(--font-scale)); }
-  .proj-tile .m-badge { font-size: calc(15px * var(--font-scale)); }
-  .e-kpi-num { font-size: calc(38px * var(--font-scale)); }
-  .e-kpi-lbl { font-size: calc(16.5px * var(--font-scale)); }
-  .stack-layer { font-size: calc(18.5px * var(--font-scale)); padding: 11px 14px; }
-  .award-row { font-size: calc(18px * var(--font-scale)); padding: 10px 14px; }
-  .hub-bar { font-size: calc(16.5px * var(--font-scale)); padding: 11px 16px; }
-
-
-  /* Slide 4 — Telecom Network & Fiber-Optic Background (ETİYA) */
-  .slide.telecom-bg {
-    position: relative;
-    overflow: hidden;
-    background:
-      radial-gradient(circle at 82% 22%, rgba(0, 181, 203, 0.22), transparent 46%),
-      radial-gradient(circle at 14% 78%, rgba(56, 189, 248, 0.16), transparent 48%),
-      linear-gradient(135deg, #050d1d 0%, #071930 52%, #061326 100%);
-  }
-  .telecom-art {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    pointer-events: none;
-    z-index: 0;
-    opacity: 0.72;
-  }
-  .slide.telecom-bg > header,
-  .slide.telecom-bg > main,
-  .slide.telecom-bg > footer {
-    position: relative;
-    z-index: 2;
-  }
-  .slide.telecom-bg .card,
-  .slide.telecom-bg .e-kpi,
-  .slide.telecom-bg .hub-bar {
-    background: rgba(9, 21, 41, 0.82);
-    backdrop-filter: blur(8px);
-    -webkit-backdrop-filter: blur(8px);
-    border-color: rgba(0, 181, 203, 0.34);
-  }
-  .slide.telecom-bg .card.good {
-    background: linear-gradient(180deg, rgba(0, 181, 203, 0.12), rgba(9, 21, 41, 0.86));
-    border-color: rgba(52, 211, 153, 0.45);
-  }
+  .clean-list li { font-size: calc(21px * var(--font-scale)); line-height: 1.36; padding-left: 24px; color: #ffffff; }
+  .speaker-name { font-size: calc(40px * var(--font-scale)); }
+  .speaker-role { font-size: calc(23px * var(--font-scale)); }
+  .pill { font-size: calc(17.5px * var(--font-scale)); padding: 8px 15px; }
+  .qr-label { font-size: calc(18px * var(--font-scale)); }
+  .qr-url { font-size: calc(15.5px * var(--font-scale)); }
+  .quote-banner { font-size: calc(22px * var(--font-scale)); padding: 14px 20px; line-height: 1.36; }
+  .ask-box { font-size: calc(21px * var(--font-scale)); padding: 14px 18px; line-height: 1.36; }
+  .ask-badge { font-size: calc(15px * var(--font-scale)); padding: 4px 11px; }
+  .kpi-row { font-size: calc(21px * var(--font-scale)); }
+  .kpi-num { font-size: calc(42px * var(--font-scale)); min-width: 112px; }
+  .big-stat { font-size: calc(80px * var(--font-scale)); }
+  .strip { font-size: calc(19.5px * var(--font-scale)); padding: 12px 18px; }
+  .strip span { font-size: calc(16px * var(--font-scale)); }
+  .bar-label { font-size: calc(19.5px * var(--font-scale)); }
+  .bar { height: 14px; }
+  .highlight-note { font-size: calc(19px * var(--font-scale)) !important; padding: 10px 14px; }
+  .cohort { font-size: calc(18.5px * var(--font-scale)); padding: 14px; }
+  .c-pct { font-size: calc(42px * var(--font-scale)); }
+  .data-table { font-size: calc(19.5px * var(--font-scale)); }
+  .data-table th { font-size: calc(16px * var(--font-scale)); padding: 11px 14px; }
+  .data-table td { padding: 11px 14px; line-height: 1.34; }
+  .q-card p { font-size: calc(23px * var(--font-scale)); line-height: 1.36; }
+  .q-meta { font-size: calc(16px * var(--font-scale)); }
+  .mini-q { font-size: calc(19.5px * var(--font-scale)); padding: 13px 16px; }
+  .step-num { font-size: calc(38px * var(--font-scale)); }
+  .mini-kpis strong { font-size: calc(32px * var(--font-scale)); }
+  .mini-kpis span { font-size: calc(17px * var(--font-scale)); }
+  .contact-line { font-size: calc(20px * var(--font-scale)); }
+  .hero-badge { font-size: calc(16px * var(--font-scale)); padding: 7px 16px; }
+  .acad-card { padding: 22px 24px; }
+  .chip { font-size: calc(16.5px * var(--font-scale)); padding: 6px 12px; }
+  .role-pill { font-size: calc(19px * var(--font-scale)); padding: 9px 13px; }
+  .proj-tile { font-size: calc(17.5px * var(--font-scale)); padding: 11px 13px; }
+  .proj-tile strong { font-size: calc(18.5px * var(--font-scale)); }
+  .proj-tile .m-badge { font-size: calc(16px * var(--font-scale)); }
+  .e-kpi-num { font-size: calc(40px * var(--font-scale)); }
+  .e-kpi-lbl { font-size: calc(17.5px * var(--font-scale)); }
+  .stack-layer { font-size: calc(19.5px * var(--font-scale)); padding: 11px 14px; }
+  .award-row { font-size: calc(19px * var(--font-scale)); padding: 10px 14px; }
+  .award-row > span:first-child { font-size: calc(26px * var(--font-scale)); }
+  .hub-bar { font-size: calc(17.5px * var(--font-scale)); padding: 11px 16px; }
 
 </style>
 </head>
@@ -465,10 +441,9 @@
           <div class="cover-left">
             <div class="speaker-card" style="position:relative;overflow:hidden">
               <div style="display:flex;align-items:center;gap:14px;margin-bottom:12px">
-                <div class="co-logo eti" style="width:52px;height:52px;font-size:20px;border-radius:14px">MM</div>
                 <div>
                   <div class="speaker-name" style="margin-bottom:2px">Miraç Menekşe</div>
-                  <div class="speaker-role">Kıdemli Teknik Ürün Sahibi · <strong>ETİYA</strong></div>
+                  <div class="speaker-role">Kıdemli Teknik Product Owner · <strong>ETİYA</strong></div>
                   <div class="speaker-role">YBS Doktora Adayı · <strong>Gazi Üniversitesi</strong></div>
                 </div>
               </div>
@@ -523,7 +498,7 @@
           </div>
 
           <div class="arrow-col">
-            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
           </div>
 
           <div class="acad-card">
@@ -542,7 +517,7 @@
           </div>
 
           <div class="arrow-col">
-            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#34d399" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#34d399" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
           </div>
 
           <div class="acad-card phd">
@@ -559,10 +534,6 @@
               <span class="chip">Strateji</span>
             </div>
           </div>
-        </div>
-        <div class="hub-bar" style="justify-content:space-between">
-          <span><strong>Akademik Yörünge:</strong> Nicel Temel (İstatistik) → Yapay Zekâ &amp; NLP → Sosyoteknik Sistemler &amp; Ajan Yönetişimi (YBS)</span>
-          <span class="chip cyan-c">Ankara · Gazi Üniv.</span>
         </div>
       </main>
       <footer class="s-foot">
@@ -613,9 +584,9 @@
               </div>
             </div>
             <div class="role-pills">
-              <div class="role-pill"><span><strong>Loyalty Ürünü</strong></span><span class="chip">İş Analisti</span></div>
-              <div class="role-pill"><span><strong>Loyalty Ürünü</strong></span><span class="chip green-c">Product Owner · 7 Mikroservis</span></div>
-              <div class="role-pill"><span><strong>Sipariş Yönetimi (OMS)</strong></span><span class="chip cyan-c">Sistem Mimarı &amp; Ürün Sahibi</span></div>
+              <div class="role-pill"><span><strong>Sadakat Uygulaması</strong></span><span class="chip">İş Analisti</span></div>
+              <div class="role-pill"><span><strong>Sadakat Uygulaması</strong></span><span class="chip green-c">Product Owner · 7 Mikroservis</span></div>
+              <div class="role-pill"><span><strong>Sipariş Yönetimi (OMS)</strong></span><span class="chip cyan-c">Sistem Mimarı &amp; Product Owner</span></div>
             </div>
             <div class="card-tag" style="color:var(--green)">YAPTIĞIM PROJELER</div>
             <div class="proj-grid-2">
@@ -697,19 +668,19 @@
         <div class="etiya-kpis">
           <div class="e-kpi">
             <div class="icon-box" style="margin:0">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+              <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
             </div>
             <div><div class="e-kpi-num cyan">2004</div><div class="e-kpi-lbl">Türkiye merkezli küresel yazılım şirketi</div></div>
           </div>
           <div class="e-kpi">
             <div class="icon-box" style="margin:0;background:rgba(52,211,153,0.14);border-color:rgba(52,211,153,0.4)">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#34d399" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+              <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#34d399" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
             </div>
             <div><div class="e-kpi-num green">3 Kıta · 7 Ülke</div><div class="e-kpi-lbl">Küresel ofis ve teslimat ağı</div></div>
           </div>
           <div class="e-kpi">
             <div class="icon-box" style="margin:0;background:rgba(251,191,36,0.14);border-color:rgba(251,191,36,0.4)">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fbbf24" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#fbbf24" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
             </div>
             <div><div class="e-kpi-num amber">1.600+</div><div class="e-kpi-lbl">Teknoloji ve dönüşüm uzmanı</div></div>
           </div>

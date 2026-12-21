@@ -8,7 +8,7 @@ paginate: true
 ## Veri, Saha ve Yaşanmış Bir Kariyer Yolculuğu
 
 **Konuşmacı:** Miraç Menekşe  
-Kıdemli Teknik Ürün Sahibi (ETİYA) · YBS Doktora Adayı (Gazi Üniversitesi)  
+Kıdemli Teknik Product Owner (ETİYA) · YBS Doktora Adayı (Gazi Üniversitesi)  
 **Hedef Kitle:** Yönetim Bilişim Sistemleri (YBS / MIS) 4. Sınıf Öğrencileri | **Süre:** 35–40 Dakika  
 **Tüm Araştırma, Kaynakça & Aday Programları Linkleri:** `github.com/miracmenekse/ybs-kariyer-2026-2031` *(QR kod buraya)*
 
@@ -33,9 +33,9 @@ Kıdemli Teknik Ürün Sahibi (ETİYA) · YBS Doktora Adayı (Gazi Üniversitesi
   - **Mühendislik Direktörlüğü** — **İş Süreçleri Mühendisi** (*CMMI Seviye 3* dokümantasyon hazırlama)
   - **Projelerim:** **Hazine ve Maliye Bakanlığı Kamu Personeli Bordro Dönüşüm Projesi** (4,5M+ kullanıcı, 10+ modül) · **KOVAN ERP** (5.000+ çalışan, İK / Bordro)
 - **ETİYA A.Ş. (2023–Günümüz · Ürün Geliştirme Direktörlüğü):**
-  - **Loyalty Ürünü** — İş Analisti
-  - **Loyalty Ürünü** — Product Owner (7 mikroservis, Open API)
-  - **Sipariş Yönetimi (OMS)** — Sistem Mimarı & Ürün Sahibi (5 proje / 2 canlı)
+  - **Sadakat Uygulaması** — İş Analisti
+  - **Sadakat Uygulaması** — Product Owner (7 mikroservis, Open API)
+  - **Sipariş Yönetimi (OMS)** — Sistem Mimarı & Product Owner (5 proje / 2 canlı)
   - **Yaptığım Projeler:** **Hackathon & TM Forum Catalyst (2×)** (**Moonshot Award** & **2.lik** · YZ Hackathon 1.lik / RAG Chatbot) · **DBeaver-MM** (50 kullanıcı) · **TuvAI** (on-premise LLM Ar-Ge) · **NexusOS** · **adımadım** (sesten kullanım kılavuzu)
 
 ---
