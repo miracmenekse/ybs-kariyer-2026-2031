@@ -467,6 +467,25 @@
   .wf-step h3 { font-size: calc(21px * var(--font-scale)); margin: 2px 0; }
   .wf-step p { font-size: calc(17.5px * var(--font-scale)); line-height: 1.38; color: #f1f5f9; }
 
+
+  .wf-art {
+    width: 100%;
+    height: 82px;
+    background: rgba(15, 23, 42, 0.72);
+    border: 1px solid rgba(148, 163, 184, 0.2);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 6px;
+  }
+  .wf-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 2px;
+  }
+
 </style>
 </head>
 <body>
@@ -804,7 +823,7 @@
       </footer>
     </section>
 
-    <section class="slide" data-index="6" data-note="08:30–11:00 | ETİYA'da bir haftamın nasıl geçtiğini 4 adımda anlatın: Talep -> Analiz/Mimari/Prototip -> MCP & YZ Ajanlarıyla Pod Geliştirme -> 5 Projeye Paket Teslimi.">
+    <section class="slide" data-index="6" data-note="08:30–11:00 | ETİYA'da bir haftamın nasıl geçtiğini 4 görsel adımda anlatın: Talep & Yol Haritası -> Analiz/Mimari/Prototip -> MCP & YZ Ajanlarıyla Pod Geliştirme -> 5 Projeye Paket Teslimi.">
       <header class="s-head">
         <div class="kicker">SLAYT 6 · SAHADAN GERÇEK AKIŞ</div>
         <h1>Ben ETİYA'da Ne Yapıyorum? Nasıl Yapıyorum?</h1>
@@ -812,39 +831,82 @@
       <main class="s-body">
         <div class="work-flow">
           <div class="wf-step s1">
-            <div class="wf-num">01</div>
+            <div class="wf-art">
+              <svg width="110" height="68" viewBox="0 0 110 68" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="14" cy="14" r="6" fill="#38bdf8" fill-opacity="0.25" stroke="#38bdf8" stroke-width="2"/>
+                <circle cx="14" cy="34" r="6" fill="#38bdf8" fill-opacity="0.25" stroke="#38bdf8" stroke-width="2"/>
+                <circle cx="14" cy="54" r="6" fill="#38bdf8" fill-opacity="0.25" stroke="#38bdf8" stroke-width="2"/>
+                <path d="M22 14 L44 26 M22 34 L44 34 M22 54 L44 42" stroke="#38bdf8" stroke-width="2" stroke-linecap="round"/>
+                <rect x="48" y="12" width="54" height="12" rx="4" fill="#38bdf8" fill-opacity="0.28" stroke="#38bdf8" stroke-width="1.8"/>
+                <rect x="48" y="28" width="44" height="12" rx="4" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8" stroke-width="1.5"/>
+                <rect x="48" y="44" width="34" height="12" rx="4" fill="#38bdf8" fill-opacity="0.10" stroke="#38bdf8" stroke-width="1.3"/>
+              </svg>
+            </div>
+            <div class="wf-head"><span class="wf-num">01</span></div>
             <h3>Talep &amp; Yol Haritası</h3>
             <p>Projeler ve pazarlama taleplerini iş değerine göre önceliklendirip <strong>yol haritasına (RM)</strong> çeviriyorum.</p>
           </div>
-          <div class="arrow-col"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></div>
+
+          <div class="arrow-col"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="2.5"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></div>
+
           <div class="wf-step s2">
-            <div class="wf-num">02</div>
+            <div class="wf-art">
+              <svg width="110" height="68" viewBox="0 0 110 68" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="8" y="8" width="54" height="52" rx="6" fill="#818cf8" fill-opacity="0.15" stroke="#818cf8" stroke-width="2"/>
+                <path d="M8 20 H62" stroke="#818cf8" stroke-width="1.6"/>
+                <circle cx="15" cy="14" r="2" fill="#818cf8"/><circle cx="22" cy="14" r="2" fill="#818cf8"/>
+                <rect x="14" y="26" width="22" height="12" rx="2" fill="#818cf8" fill-opacity="0.35"/>
+                <rect x="40" y="26" width="16" height="28" rx="2" fill="#38bdf8" fill-opacity="0.25" stroke="#38bdf8" stroke-width="1.4"/>
+                <rect x="14" y="42" width="22" height="12" rx="2" fill="#818cf8" fill-opacity="0.2"/>
+                <rect x="74" y="12" width="28" height="16" rx="4" stroke="#38bdf8" stroke-width="1.8" fill="#38bdf8" fill-opacity="0.15"/>
+                <rect x="74" y="40" width="28" height="16" rx="4" stroke="#818cf8" stroke-width="1.8" fill="#818cf8" fill-opacity="0.2"/>
+                <path d="M62 34 H74 M88 28 V40" stroke="#818cf8" stroke-width="1.8"/>
+              </svg>
+            </div>
+            <div class="wf-head"><span class="wf-num">02</span></div>
             <h3>Analiz, Mimari &amp; UI/UX</h3>
             <p>Her RM'nin iş analizini, çözüm mimarisini, ekran tasarımını ve <strong>YZ ile canlı prototipini</strong> çıkarıyorum.</p>
           </div>
-          <div class="arrow-col"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></div>
+
+          <div class="arrow-col"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#fbbf24" stroke-width="2.5"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></div>
+
           <div class="wf-step s3">
-            <div class="wf-num">03</div>
+            <div class="wf-art">
+              <svg width="110" height="68" viewBox="0 0 110 68" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="10" y="18" width="34" height="32" rx="8" fill="#fbbf24" fill-opacity="0.2" stroke="#fbbf24" stroke-width="2"/>
+                <text x="27" y="39" text-anchor="middle" fill="#fbbf24" font-size="13" font-weight="800" font-family="sans-serif">MCP</text>
+                <path d="M44 34 H66 M66 16 V52 M66 16 H78 M66 34 H78 M66 52 H78" stroke="#fbbf24" stroke-width="2" stroke-linecap="round"/>
+                <circle cx="88" cy="16" r="8" fill="#38bdf8" fill-opacity="0.22" stroke="#38bdf8" stroke-width="2"/>
+                <circle cx="88" cy="34" r="8" fill="#fbbf24" fill-opacity="0.25" stroke="#fbbf24" stroke-width="2"/>
+                <circle cx="88" cy="52" r="8" fill="#34d399" fill-opacity="0.22" stroke="#34d399" stroke-width="2"/>
+              </svg>
+            </div>
+            <div class="wf-head"><span class="wf-num">03</span></div>
             <h3>Ajan + Pod Geliştirme</h3>
             <p>Yazdığım <strong>MCP sunucuları ve skill'lerle</strong> kendi RM'lerimi kodluyor; 3–4 mühendislik pod ile diğerlerini geliştiriyorum.</p>
           </div>
-          <div class="arrow-col"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#34d399" stroke-width="2.5"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></div>
+
+          <div class="arrow-col"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#34d399" stroke-width="2.5"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></div>
+
           <div class="wf-step s4">
-            <div class="wf-num">04</div>
+            <div class="wf-art">
+              <svg width="110" height="68" viewBox="0 0 110 68" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M32 14 L52 24 V44 L32 54 L12 44 V24 Z" fill="#34d399" fill-opacity="0.18" stroke="#34d399" stroke-width="2"/>
+                <path d="M12 24 L32 34 L52 24 M32 34 V54" stroke="#34d399" stroke-width="1.6"/>
+                <path d="M54 34 H72" stroke="#34d399" stroke-width="2" stroke-dasharray="3 3"/>
+                <circle cx="86" cy="34" r="16" fill="#34d399" fill-opacity="0.22" stroke="#34d399" stroke-width="2.2"/>
+                <path d="M79 34 L84 39 L94 28" stroke="#34d399" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <div class="wf-head"><span class="wf-num">04</span></div>
             <h3>Paket &amp; KPI Teslimi</h3>
             <p>2'si canlıda <strong>5 projeyi</strong> besleyen <strong>Sipariş Yönetimi (OMS)</strong> paketlerini yeniden kullanılabilirlik ve hata KPI'larıyla teslim ediyorum.</p>
           </div>
         </div>
 
-        <div class="two-col">
-          <div class="card">
-            <div class="card-tag">NASIL HIZLANIYORUZ?</div>
-            <p><strong>Çoklu model spec hattı</strong> (günde ~2 saat analiz tasarrufu) + <strong>veri odaklı Agile metrikleri</strong> (velocity +%36, güvenilirlik +%28).</p>
-          </div>
-          <div class="card good">
-            <div class="card-tag" style="color:var(--green)">KENDİ ARAÇLARIMIZI ÜRETİYORUZ</div>
-            <p><strong>DBeaver-MM</strong> (50 kişi kullanıyor) · <strong>TuvAI</strong> (on-premise LLM) · <strong>Kanıt kapılı doğrulama</strong> (taslağa değil, çalışan davranışa onay).</p>
-          </div>
+        <div class="card good">
+          <div class="card-tag" style="color:var(--green)">KENDİ ARAÇLARIMIZI ÜRETİYORUZ</div>
+          <p><strong>DBeaver-MM</strong> (50 kişi kullanıyor) · <strong>TuvAI</strong> (on-premise LLM) · <strong>Kanıt kapılı doğrulama</strong> (taslağa değil, çalışan davranışa onay).</p>
         </div>
       </main>
       <footer class="s-foot">
