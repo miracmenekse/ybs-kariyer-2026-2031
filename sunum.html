@@ -487,6 +487,80 @@
   }
 
 
+
+  /* Section Transition: AI on Trial Courtroom Slide */
+  .slide.court-transition {
+    padding: 0;
+    background: #070b18;
+    position: relative;
+    overflow: hidden;
+  }
+  .court-bg {
+    position: absolute; inset: 0;
+    width: 100%; height: 100%;
+    object-fit: cover; object-position: center 42%;
+    filter: brightness(0.92) contrast(1.06);
+  }
+  .court-vignette {
+    position: absolute; inset: 0;
+    background:
+      linear-gradient(180deg, rgba(7,11,24,0.88) 0%, rgba(7,11,24,0.22) 26%, rgba(7,11,24,0.12) 64%, rgba(7,11,24,0.94) 100%);
+  }
+  .court-content {
+    position: relative; z-index: 2;
+    height: 100%; width: 100%;
+    display: flex; flex-direction: column; justify-content: space-between;
+    padding: 36px 56px 26px;
+  }
+  .court-top .kicker {
+    color: #fbbf24;
+    font-size: calc(16px * var(--font-scale));
+    letter-spacing: 0.16em;
+    font-weight: 800;
+    text-shadow: 0 2px 12px rgba(0,0,0,0.8);
+  }
+  .court-top h1 {
+    font-size: calc(52px * var(--font-scale));
+    line-height: 1.08;
+    margin-top: 6px;
+    color: #f8fafc;
+    text-shadow: 0 4px 24px rgba(0,0,0,0.9);
+  }
+  .court-bottom {
+    display: flex; flex-direction: column; gap: 14px;
+  }
+  .court-quote {
+    font-size: calc(28px * var(--font-scale));
+    font-weight: 800;
+    color: #fef3c7;
+    text-shadow: 0 2px 18px rgba(0,0,0,0.95);
+  }
+  .court-sub {
+    font-size: calc(20px * var(--font-scale));
+    color: #cbd5e1;
+    max-width: 900px;
+    text-shadow: 0 2px 12px rgba(0,0,0,0.95);
+  }
+  .court-pills {
+    display: flex; gap: 12px; flex-wrap: wrap; align-items: center;
+  }
+  .court-pill {
+    padding: 8px 18px; border-radius: 999px;
+    background: rgba(15,23,42,0.82);
+    border: 1.5px solid rgba(251,191,36,0.55);
+    color: #f8fafc; font-weight: 800;
+    font-size: calc(16px * var(--font-scale));
+    backdrop-filter: blur(6px);
+  }
+  .court-pill.cyan { border-color: rgba(34,211,238,0.65); color: #cffafe; }
+  .court-foot {
+    display: flex; justify-content: space-between; align-items: center;
+    padding-top: 8px;
+    border-top: 1px solid rgba(148,163,184,0.25);
+    font-size: calc(14px * var(--font-scale));
+    color: #94a3b8;
+  }
+
   /* Live Office Demo Modal inside Presentation */
   .demo-launch-row {
     display: flex; align-items: center; justify-content: space-between; gap: 16px;
@@ -571,7 +645,7 @@
       </main>
       <footer class="s-foot">
         <span class="src">MiR&amp;D Doğrulanabilir Araştırma Protokolü · D1–D4 (YZ çıktısı kaynak sayılmamıştır)</span>
-        <span class="pg">1 / 22</span>
+        <span class="pg">1 / 23</span>
       </footer>
     </section>
 
@@ -638,7 +712,7 @@
       </main>
       <footer class="s-foot">
         <span class="src">Miraç Menekşe · Akademik Özgeçmiş (Ege Üniv. &amp; Gazi Üniv.)</span>
-        <span class="pg">2 / 22</span>
+        <span class="pg">2 / 23</span>
       </footer>
     </section>
 
@@ -700,7 +774,7 @@
       </main>
       <footer class="s-foot">
         <span class="src">Miraç Menekşe · HAVELSAN A.Ş. &amp; ETİYA A.Ş. Deneyim Özeti</span>
-        <span class="pg">3 / 22</span>
+        <span class="pg">3 / 23</span>
       </footer>
     </section>
 
@@ -819,7 +893,7 @@
       </main>
       <footer class="s-foot">
         <span class="src">Kaynak: etiya.com · Kurumsal Tanıtım &amp; 2025–2026 Ödül Duyuruları</span>
-        <span class="pg">4 / 22</span>
+        <span class="pg">4 / 23</span>
       </footer>
     </section>
 
@@ -855,7 +929,7 @@
       </main>
       <footer class="s-foot">
         <span class="src">YBS Çekirdek Roller · Uygulama &amp; Sektör Çerçevesi</span>
-        <span class="pg">5 / 22</span>
+        <span class="pg">5 / 23</span>
       </footer>
     </section>
 
@@ -954,11 +1028,35 @@
       </main>
       <footer class="s-foot">
         <span class="src">ETİYA A.Ş. · Sipariş Yönetimi (OMS) Pod'u · Gerçek Çalışma Akışı (2026)</span>
-        <span class="pg">6 / 22</span>
+        <span class="pg">6 / 23</span>
       </footer>
     </section>
 
-    <section class="slide" data-index="7" data-note="03:30–06:00 | İlk soruda neredeyse herkes el kaldıracak, ikinci soruda ellerin yarısından fazlası inecek. 'İşte bütün konuşmamız tam o inen ellerin hikâyesi!'">
+    <section class="slide court-transition" data-index="7" data-note="Geçiş (03:00–03:30) | 'Kendi masamda ve ETİYA'da işin nasıl dönüştüğünü canlı gördünüz. Peki bu sadece benim hikâyem mi, yoksa bütün sektör mü dönüşüyor? Şimdi yapay zekâyı sanık sandalyesine oturtalım: söylentileri değil, akademik ve resmi kanıtları dinleyelim.'">
+      <img class="court-bg" src="gorseller/yz-mahkeme.jpg" alt="Yapay Zekâ Sanık Sandalyesinde — Hâkim ve Robot" />
+      <div class="court-vignette"></div>
+      <div class="court-content">
+        <div class="court-top">
+          <div class="kicker">BÖLÜM 2 · SEKTÖRDE YAPAY ZEKÂ ETKİSİ</div>
+          <h1>Yapay Zekâ Sanık Sandalyesinde</h1>
+        </div>
+        <div class="court-bottom">
+          <div class="court-quote">“İşleri bitiriyor mu, yoksa oyunun kurallarını mı değiştiriyor?”</div>
+          <div class="court-sub">Kendi ofisimizdeki dönüşümü gördük — şimdi manşetleri bırakıp <strong>akademik ve resmi kanıtları</strong> masaya koyalım.</div>
+          <div class="court-pills">
+            <span class="court-pill">⚖️ İddia vs. Kanıt</span>
+            <span class="court-pill cyan">📊 2025–2026 Küresel Veriler</span>
+            <span class="court-pill">🧭 2026–2031 YBS Etkisi</span>
+          </div>
+          <div class="court-foot">
+            <span>Bölüm Geçişi · Kanıta Dayalı Sektör Değerlendirmesi</span>
+            <span class="pg">7 / 23</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide" data-index="8" data-note="03:30–06:00 | İlk soruda neredeyse herkes el kaldıracak, ikinci soruda ellerin yarısından fazlası inecek. 'İşte bütün konuşmamız tam o inen ellerin hikâyesi!'">
       <header class="s-head">
         <div class="kicker">GERÇEKLİK KONTROLÜ</div>
         <h1>İki Aşırı Efsane — İkisi de Yanlış</h1>
@@ -984,11 +1082,11 @@
         </main>
       <footer class="s-foot">
         <span class="src">Dayanaklar: [D2-02] ILO WP140 (2025) · [D3-01] Stanford DEL (Ağu 2026, ön baskı)</span>
-        <span class="pg">7 / 22</span>
+        <span class="pg">8 / 23</span>
       </footer>
     </section>
 
-    <section class="slide" data-index="8" data-note="06:00–09:00 | Stanford çalışmasının ön baskı (D3) ve ABD verisi olduğunu dürüstçe belirtin. 'YBS alanı daralmıyor, kapıdaki eleme sertleşiyor.'">
+    <section class="slide" data-index="9" data-note="06:00–09:00 | Stanford çalışmasının ön baskı (D3) ve ABD verisi olduğunu dürüstçe belirtin. 'YBS alanı daralmıyor, kapıdaki eleme sertleşiyor.'">
       <header class="s-head">
         <div class="kicker">ÇELİŞKİLİ GÖRÜNEN İKİ BÜYÜK VERİ</div>
         <h1>Makro Talep Güçlü — Ama Giriş Kapısı Daralıyor</h1>
@@ -1019,11 +1117,11 @@
         </main>
       <footer class="s-foot">
         <span class="src">[D1-18] U.S. BLS OOH (2025–2035) · [D2-01] WEF (2025) · [D2-02] ILO WP140 (2025) · [D3-01] Brynjolfsson vd. (Ağu 2026, ön baskı)</span>
-        <span class="pg">8 / 22</span>
+        <span class="pg">9 / 23</span>
       </footer>
     </section>
 
-    <section class="slide" data-index="9" data-note="09:00–12:00 | 'Mezun olduğunuzda %14'lük Öncüler grubuna mı, yoksa %56'lık sıkışan çoğunluğa mı düşeceğinizi diplomanız değil, önümüzdeki 6–24 aydaki hamleleriniz belirleyecek.'">
+    <section class="slide" data-index="10" data-note="09:00–12:00 | 'Mezun olduğunuzda %14'lük Öncüler grubuna mı, yoksa %56'lık sıkışan çoğunluğa mı düşeceğinizi diplomanız değil, önümüzdeki 6–24 aydaki hamleleriniz belirleyecek.'">
       <header class="s-head">
         <div class="kicker">BÜYÜK ÇALIŞAN ANKETLERİ (55.000+ İNSAN)</div>
         <h1>İnsanlar Ne Hissediyor? — Büyük Ayrışma</h1>
@@ -1073,11 +1171,11 @@
         </main>
       <footer class="s-foot">
         <span class="src">[D2-06] Pew Research Center (Şubat 2025) · [D2-07] PwC Global Workforce Hopes & Fears Survey (2026)</span>
-        <span class="pg">9 / 22</span>
+        <span class="pg">10 / 23</span>
       </footer>
     </section>
 
-    <section class="slide" data-index="10" data-note="12:00–15:00 | Öğrencilerin 'hatayı görebilmek için önce temeli bilmek gerekir' içgörüsüne kendilerinin ulaşmasını sağlayın.">
+    <section class="slide" data-index="11" data-note="12:00–15:00 | Öğrencilerin 'hatayı görebilmek için önce temeli bilmek gerekir' içgörüsüne kendilerinin ulaşmasını sağlayın.">
       <header class="s-head">
         <div class="kicker">NEDEN YBS'NİN ALTIN FIRSATI?</div>
         <h1>Tırtıklı Sınır & Kullanım–Güven Paradoksu</h1>
@@ -1110,11 +1208,11 @@
         </main>
       <footer class="s-foot">
         <span class="src">[D1-08] Dell'Acqua vd. (2026) · [D1-11] Teutloff vd. (2025) · [D2-03] Stack Overflow (2025) · [D4-01] Sivasubramanian TED</span>
-        <span class="pg">10 / 22</span>
+        <span class="pg">11 / 23</span>
       </footer>
     </section>
 
-    <section class="slide" data-index="11" data-note="15:00–18:00 | 2–3 öğrenciden söz alın. Genellikle 'müşteriyle konuşmak', 'veriyi doğrulamak', 'iş birimini ikna etmek' gelir — bunlar tam da tamamlayıcı görevlerdir.">
+    <section class="slide" data-index="12" data-note="15:00–18:00 | 2–3 öğrenciden söz alın. Genellikle 'müşteriyle konuşmak', 'veriyi doğrulamak', 'iş birimini ikna etmek' gelir — bunlar tam da tamamlayıcı görevlerdir.">
       <header class="s-head">
         <div class="kicker">ROL DÖNÜŞÜM HARİTASI</div>
         <h1>5 Klasik YBS Rolü Nasıl Dönüşüyor? (2026–2031)</h1>
@@ -1170,11 +1268,11 @@
         </main>
       <footer class="s-foot">
         <span class="src">[D1-02] · [D1-04] · [D1-08] · [D1-12] · [D1-18] · [D3-04] · [D4-02] · [D4-03]</span>
-        <span class="pg">11 / 22</span>
+        <span class="pg">12 / 23</span>
       </footer>
     </section>
 
-    <section class="slide" data-index="12" data-note="20:30–23:00 | Salondan anında 'YBS uzmanına / PM'e' yanıtı gelir. Sorumluluk devredilemediği için insan denetimi ve yönetişim rolü kalıcıdır.">
+    <section class="slide" data-index="13" data-note="20:30–23:00 | Salondan anında 'YBS uzmanına / PM'e' yanıtı gelir. Sorumluluk devredilemediği için insan denetimi ve yönetişim rolü kalıcıdır.">
       <header class="s-head">
         <div class="kicker">DERİN BAKIŞ: SORUMLULUK & MİMARİ</div>
         <h1>Hesap Verebilirlik & “Üretime Hazır” Olmak</h1>
@@ -1206,11 +1304,11 @@
         </main>
       <footer class="s-foot">
         <span class="src">[D1-02] Ulloa vd. (2026) · [D1-03] Smith vd. (2026) · [D1-04] Sarferaz (2025) · [D1-12] · [D3-04] · [D4-02] · [D4-03]</span>
-        <span class="pg">12 / 22</span>
+        <span class="pg">13 / 23</span>
       </footer>
     </section>
 
-    <section class="slide" data-index="13" data-note="23:00–25:00 | 'Bunlar 2030 hayali değil — bu hafta Türkiye ve Avrupa'da açık olan gerçek ilanlar! YBS ve İstatistik adını doğrudan yazıp RAG, MCP, ajan, yönetişim, etki ölçümü istiyorlar.'">
+    <section class="slide" data-index="14" data-note="23:00–25:00 | 'Bunlar 2030 hayali değil — bu hafta Türkiye ve Avrupa'da açık olan gerçek ilanlar! YBS ve İstatistik adını doğrudan yazıp RAG, MCP, ajan, yönetişim, etki ölçümü istiyorlar.'">
       <header class="s-head">
         <div class="kicker">CANLI PİYASA KANITI (ARALIK 2026)</div>
         <h1>Bugün Türkiye & Avrupa'da Gerçek İlanlar Ne İstiyor?</h1>
@@ -1261,11 +1359,11 @@
         </main>
       <footer class="s-foot">
         <span class="src">Miraç Menekşe · Aralık 2026 Canlı LinkedIn İlan Taraması (D4 Piyasa Gözlemi)</span>
-        <span class="pg">13 / 22</span>
+        <span class="pg">14 / 23</span>
       </footer>
     </section>
 
-    <section class="slide" data-index="14" data-note="25:00–27:00 | 'İstatistikler soğuktur; gelin bugün sektörde çalışan gerçek insanların ne konuştuğunu duyalım.'">
+    <section class="slide" data-index="15" data-note="25:00–27:00 | 'İstatistikler soğuktur; gelin bugün sektörde çalışan gerçek insanların ne konuştuğunu duyalım.'">
       <header class="s-head">
         <div class="kicker">İNSANLAR NE DİYOR? (1/2 · HACKER NEWS 2025–2026)</div>
         <h1>Masanın İki Tarafından Gerçek Sesler</h1>
@@ -1289,11 +1387,11 @@
         </main>
       <footer class="s-foot">
         <span class="src">[D4-06] Hacker News 2025–2026 (510+ yorumluk canlı başlıklar — D4 Saha/Topluluk Sesi)</span>
-        <span class="pg">14 / 22</span>
+        <span class="pg">15 / 23</span>
       </footer>
     </section>
 
-    <section class="slide" data-index="15" data-note="27:00–29:00 | Uzaktan çalışma uyarısını YBS'ye bağlayın: 'YBS'cinin gücü finans, satış ve BT arasındaki görünmez dili anlamaktır. İlk işinizde iş birimleriyle yüz yüze temas kurmaktan kaçmayın!'">
+    <section class="slide" data-index="16" data-note="27:00–29:00 | Uzaktan çalışma uyarısını YBS'ye bağlayın: 'YBS'cinin gücü finans, satış ve BT arasındaki görünmez dili anlamaktır. İlk işinizde iş birimleriyle yüz yüze temas kurmaktan kaçmayın!'">
       <header class="s-head">
         <div class="kicker">İNSANLAR NE DİYOR? (2/2 · GİZLİ TUZAK & TÜRKİYE NABZI)</div>
         <h1>Uzaktan Çalışma Kör Noktası, Umut & Türkiye YBS</h1>
@@ -1325,11 +1423,11 @@
         </main>
       <footer class="s-foot">
         <span class="src">[D4-06] Hacker News (2025–2026) · [D4-07] Türkiye YBS YouTube & Topluluk Nabzı</span>
-        <span class="pg">15 / 22</span>
+        <span class="pg">16 / 23</span>
       </footer>
     </section>
 
-    <section class="slide" data-index="16" data-note="29:00–30:30 | Dürüstlük notu: 'Neyi bilmediğimizi bilmek, kariyer planında en az neyi bildiğimiz kadar değerlidir.'">
+    <section class="slide" data-index="17" data-note="29:00–30:30 | Dürüstlük notu: 'Neyi bilmediğimizi bilmek, kariyer planında en az neyi bildiğimiz kadar değerlidir.'">
       <header class="s-head">
         <div class="kicker">ÖNGÖRÜLEBİLİRLİK MATRİSİ (2026–2031)</div>
         <h1>Neyi Yüksek Güvenle Biliyoruz, Neyi Bilmiyoruz?</h1>
@@ -1362,11 +1460,11 @@
         </main>
       <footer class="s-foot">
         <span class="src">[D1-02] · [D1-04] · [D2-01] · [D2-03] · [D2-07] · [D3-01] · [D4-04]</span>
-        <span class="pg">16 / 22</span>
+        <span class="pg">17 / 23</span>
       </footer>
     </section>
 
-    <section class="slide" data-index="17" data-note="30:00–32:00 | Tuzak: 'Her şeyden biraz biliyorum' diyen sığ çizgi profili! Hedef: Mezuniyette Pi-tipi (1 alan bacağı + 1 veri/YZ bacağı), ilk 2 iş yılında A-tipi (iki bacağı orkestrasyon ve doğrulama köprüsüyle birleştiren YBS profesyoneli).">
+    <section class="slide" data-index="18" data-note="30:00–32:00 | Tuzak: 'Her şeyden biraz biliyorum' diyen sığ çizgi profili! Hedef: Mezuniyette Pi-tipi (1 alan bacağı + 1 veri/YZ bacağı), ilk 2 iş yılında A-tipi (iki bacağı orkestrasyon ve doğrulama köprüsüyle birleştiren YBS profesyoneli).">
       <header class="s-head">
         <div class="kicker">YETKİNLİK PROFİLLERİNİN EVRİMİ</div>
         <h1>Geçmiş (<span class="muted" style="font-size:inherit">I → T</span>) → Bugün (<span class="cyan-txt">π / M</span>) → Yarın (<span class="grad">A-Tipi</span>)</h1>
@@ -1398,11 +1496,11 @@
       </main>
       <footer class="s-foot">
         <span class="src">[D1-19] Annapureddy vd. (2025) · [D1-20] Bluemelhuber &amp; Langer (2026) · [D1-21] Ucucu, Gök &amp; Gökçen (2025) · [D1-24] IS2020 · [D4-08]</span>
-        <span class="pg">17 / 22</span>
+        <span class="pg">18 / 23</span>
       </footer>
     </section>
 
-    <section class="slide" data-index="18" data-note="30:30–32:00 | 'ETİYA Hackathon'da 40 takım arasında 1.liği getiren şey sertifika değildi; net problem tanımı, ROI hesabı ve çalışan canlı demoydu.'">
+    <section class="slide" data-index="19" data-note="30:30–32:00 | 'ETİYA Hackathon'da 40 takım arasında 1.liği getiren şey sertifika değildi; net problem tanımı, ROI hesabı ve çalışan canlı demoydu.'">
       <header class="s-head">
         <div class="kicker">EN YAYGIN ÖĞRENCİ TUZAĞI</div>
         <h1>Tuzak Uyarısı: “Sertifika Koleksiyonculuğu”</h1>
@@ -1434,11 +1532,11 @@
         </main>
       <footer class="s-foot">
         <span class="src">[D4-02] Srinivasan (2026) · ETİYA AI Hackathon 1.lik Deneyimi (40 takım, Kasım 2024)</span>
-        <span class="pg">18 / 22</span>
+        <span class="pg">19 / 23</span>
       </footer>
     </section>
 
-    <section class="slide" data-index="19" data-note="32:00–33:30 | Öğrencilere somut hedef verin: 'Mezun olana kadar 2 çalışan proje + 1 ürün parçalama dokümanı = rakiplerin %90'ının önündesiniz.'">
+    <section class="slide" data-index="20" data-note="32:00–33:30 | Öğrencilere somut hedef verin: 'Mezun olana kadar 2 çalışan proje + 1 ürün parçalama dokümanı = rakiplerin %90'ının önündesiniz.'">
       <header class="s-head">
         <div class="kicker">SON SINIF EYLEM PLANI</div>
         <h1>Mezuniyete Kadar (0–6 Ay): Eşiği Geçme Paketi</h1>
@@ -1470,11 +1568,11 @@
         </main>
       <footer class="s-foot">
         <span class="src">[D1-16] France (2024) · [D1-17] Issues in IS (2025/2026) · [D2-01] WEF (2025) · [D2-03] · [D4-04]</span>
-        <span class="pg">19 / 22</span>
+        <span class="pg">20 / 23</span>
       </footer>
     </section>
 
-    <section class="slide" data-index="20" data-note="33:30–35:00 | 'Fotoğraf çekmenize gerek yok, 22 programın tamamı tıklanabilir linkleriyle GitHub repomda! En az 3 sepete (Banka BT + Danışmanlık/ERP + Telekom/Ulusal) başvurun.'">
+    <section class="slide" data-index="21" data-note="33:30–35:00 | 'Fotoğraf çekmenize gerek yok, 22 programın tamamı tıklanabilir linkleriyle GitHub repomda! En az 3 sepete (Banka BT + Danışmanlık/ERP + Telekom/Ulusal) başvurun.'">
       <header class="s-head">
         <div class="kicker">BAŞVURU HARİTASI (TÜRKİYE · 2026–2027)</div>
         <h1>Nereye Başvuracaksınız? — 22 Aday Programı</h1>
@@ -1506,11 +1604,11 @@
         </main>
       <footer class="s-foot">
         <span class="src">Resmi Kurumsal Kariyer Portalları & Kariyer Kapısı / TÜBİTAK (D4 · Aralık 2026 derlemesi)</span>
-        <span class="pg">20 / 22</span>
+        <span class="pg">21 / 23</span>
       </footer>
     </section>
 
-    <section class="slide" data-index="21" data-note="35:00–37:00 | 1–2 öğrenciden gerçek bir problem fikri (kulüp/staj/KOBİ süreci) alıp kısa geri bildirim vererek konuşmayı aksiyona bağlayın.">
+    <section class="slide" data-index="22" data-note="35:00–37:00 | 1–2 öğrenciden gerçek bir problem fikri (kulüp/staj/KOBİ süreci) alıp kısa geri bildirim vererek konuşmayı aksiyona bağlayın.">
       <header class="s-head">
         <div class="kicker">İLK 2 İŞ YILI (0–24 AY)</div>
         <h1>Çıraklıktan Mimari Sahipliğe</h1>
@@ -1540,11 +1638,11 @@
         </main>
       <footer class="s-foot">
         <span class="src">[D1-01] Mayer vd. (2025, BISE) · [D1-02] · [D4-03] Fu TEDx · [D4-06] HN (2026)</span>
-        <span class="pg">21 / 22</span>
+        <span class="pg">22 / 23</span>
       </footer>
     </section>
 
-    <section class="slide" data-index="22" data-note="37:00–40:00 | QR kodu ekranda açık bırakın, soruları alın!">
+    <section class="slide" data-index="23" data-note="37:00–40:00 | QR kodu ekranda açık bırakın, soruları alın!">
       <header class="s-head">
         <div class="kicker">KAPANIŞ & SORU-CEVAP</div>
         <h1>5 Rakam, 1 İlke — ve Tüm Kaynaklar</h1>
@@ -1583,7 +1681,7 @@
         </main>
       <footer class="s-foot">
         <span class="src">Teşekkürler & Soru-Cevap · Tüm kaynaklar [kaynakca.md] dosyasında DOI/URL ile doğrulanmıştır.</span>
-        <span class="pg">22 / 22</span>
+        <span class="pg">23 / 23</span>
       </footer>
     </section>
 </div>
