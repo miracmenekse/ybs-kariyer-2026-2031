@@ -3,23 +3,18 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ETİYA — Ürün Ofisi Demosu (Eskiden vs. Şimdi)</title>
+<title>ETİYA — Etkileşimli Ürün Ofisi Demosu (Eskiden vs. Şimdi)</title>
 <style>
   :root {
-    --bg: #0b0e18;
-    --bar: #131829;
-    --panel: #101524;
-    --border: rgba(148, 163, 184, 0.22);
+    --bg: #080c17;
+    --bar: #111728;
+    --border: rgba(148, 163, 184, 0.24);
     --text: #f8fafc;
     --muted: #cbd5e1;
-    --mkt: #a78bfa;
-    --pm: #38bdf8;
-    --mirac: #00B5CB;
-    --ux: #f472b6;
-    --mimar: #fb923c;
-    --dev: #34d399;
-    --proj: #e2e8f0;
-    --ai: #fbbf24;
+    --cyan: #00B5CB;
+    --green: #34d399;
+    --amber: #fbbf24;
+    --red: #f87171;
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body {
@@ -32,453 +27,553 @@
     display: flex;
     flex-direction: column;
   }
-  /* Top NexusOS-style Window Bar */
+  /* Top Control Bar */
   .topbar {
-    height: 54px;
+    height: 58px;
     background: var(--bar);
     border-bottom: 1px solid var(--border);
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 0 20px;
+    padding: 0 22px;
     gap: 14px;
     flex-shrink: 0;
   }
-  .dots { display: flex; gap: 7px; align-items: center; }
+  .brand { display: flex; align-items: center; gap: 10px; }
+  .dots { display: flex; gap: 6px; }
   .dot { width: 12px; height: 12px; border-radius: 50%; }
   .dot.r { background: #ef4444; } .dot.y { background: #f59e0b; } .dot.g { background: #22c55e; }
-  .win-title {
-    font-size: 14px; letter-spacing: 1.8px; font-weight: 800; color: #cbd5e1;
-    margin-left: 10px;
-  }
+  .win-title { font-size: 15px; letter-spacing: 1.6px; font-weight: 800; color: #e2e8f0; }
+
   .mode-tabs {
-    display: flex; gap: 8px; background: #090d18; padding: 4px;
-    border-radius: 10px; border: 1px solid var(--border);
+    display: flex; gap: 8px; background: #070b14; padding: 4px;
+    border-radius: 11px; border: 1px solid var(--border);
   }
   .mode-btn {
-    border: none; background: transparent; color: var(--muted);
-    padding: 7px 16px; border-radius: 7px; font-size: 14.5px; font-weight: 800;
+    border: 1px solid transparent; background: transparent; color: var(--muted);
+    padding: 8px 18px; border-radius: 8px; font-size: 15.5px; font-weight: 800;
     cursor: pointer; transition: all 0.2s;
   }
-  .mode-btn.active.old { background: rgba(248,113,113,0.22); color: #fca5a5; border: 1px solid rgba(248,113,113,0.5); }
-  .mode-btn.active.now { background: rgba(0,181,203,0.22); color: #67e8f9; border: 1px solid rgba(0,181,203,0.6); }
-  .ctrl-group { display: flex; align-items: center; gap: 8px; }
-  .ctrl-btn {
-    background: #1a2238; color: #fff; border: 1px solid var(--border);
-    border-radius: 8px; padding: 6px 13px; font-size: 14px; font-weight: 700;
-    cursor: pointer;
-  }
-  .ctrl-btn:hover { border-color: var(--mirac); }
+  .mode-btn.active.old { background: rgba(248,113,113,0.22); color: #fecaca; border-color: rgba(248,113,113,0.55); }
+  .mode-btn.active.now { background: rgba(0,181,203,0.22); color: #67e8f9; border-color: rgba(0,181,203,0.65); }
 
-  /* Timeline Scrubber */
-  .timeline-bar {
-    height: 44px;
-    background: #0e1322;
-    border-bottom: 1px solid var(--border);
-    display: flex;
-    align-items: center;
-    gap: 14px;
-    padding: 0 20px;
-    flex-shrink: 0;
-  }
-  .scrubber {
-    flex: 1;
-    -webkit-appearance: none;
-    height: 8px;
-    border-radius: 99px;
-    background: #1e293b;
-    outline: none;
+  .ctrls { display: flex; gap: 8px; align-items: center; }
+  .btn {
+    background: #1a233a; color: #fff; border: 1px solid var(--border);
+    border-radius: 8px; padding: 8px 14px; font-size: 14.5px; font-weight: 800;
     cursor: pointer;
   }
-  .scrubber::-webkit-slider-thumb {
-    -webkit-appearance: none;
-    width: 18px; height: 18px; border-radius: 50%;
-    background: #ffffff; border: 3px solid var(--mirac);
-    cursor: pointer;
-  }
-  .time-txt { font-family: ui-monospace, monospace; font-size: 14px; font-weight: 700; color: var(--muted); min-width: 92px; text-align: right; }
-  .kpi-chip {
-    font-size: 13px; font-weight: 800; padding: 4px 11px; border-radius: 999px;
-    background: rgba(56,189,248,0.14); border: 1px solid rgba(56,189,248,0.35); color: #7dd3fc;
-    white-space: nowrap;
-  }
-  .kpi-chip.old { background: rgba(248,113,113,0.14); border-color: rgba(248,113,113,0.4); color: #fca5a5; }
-  .kpi-chip.now { background: rgba(52,211,153,0.14); border-color: rgba(52,211,153,0.45); color: #6ee7b7; }
+  .btn:hover { border-color: var(--cyan); }
+  .btn.primary { background: linear-gradient(90deg, #00B5CB, #34d399); color: #051120; border: none; }
 
-  /* Main Split Workspace */
-  .main {
-    flex: 1;
-    display: grid;
-    grid-template-columns: 1fr 390px;
-    min-height: 0;
-  }
-  /* Left Isometric Stage */
+  /* Fullscreen Office Stage (NO right sidebar!) */
   .stage-wrap {
-    position: relative;
-    background: #0c1021;
+    flex: 1;
+    min-height: 0;
     display: flex;
     align-items: center;
     justify-content: center;
-    overflow: hidden;
-    padding: 12px;
+    background: #0c1021;
+    padding: 10px 18px;
+    position: relative;
   }
   .stage {
     position: relative;
-    width: 100%;
+    height: 100%;
     max-width: 100%;
     aspect-ratio: 16 / 9;
-    max-height: 100%;
-    border-radius: 12px;
+    border-radius: 14px;
     overflow: hidden;
-    box-shadow: 0 18px 48px rgba(0,0,0,0.55);
+    box-shadow: 0 20px 56px rgba(0,0,0,0.65);
+    border: 1px solid rgba(148,163,184,0.2);
   }
   .office-img {
     position: absolute; inset: 0; width: 100%; height: 100%;
     object-fit: cover; transition: opacity 0.45s ease;
   }
   .office-img.hidden { opacity: 0; }
-  /* Active Room Pulse Ring */
-  .room-ring {
+
+  /* Subtle glowing active room pad */
+  .room-glow {
     position: absolute;
-    width: 12%; aspect-ratio: 1 / 1;
+    width: 11%; aspect-ratio: 1 / 1;
     transform: translate(-50%, -50%);
     border-radius: 50%;
-    border: 3px solid var(--mirac);
-    box-shadow: 0 0 28px rgba(0,181,203,0.75), inset 0 0 18px rgba(0,181,203,0.35);
+    background: radial-gradient(circle, rgba(0,181,203,0.38) 0%, rgba(0,181,203,0) 72%);
+    border: 2.5px dashed rgba(103,232,249,0.85);
     pointer-events: none;
-    transition: left 0.55s cubic-bezier(.22,.9,.32,1), top 0.55s cubic-bezier(.22,.9,.32,1), border-color 0.3s;
-    animation: pulse 1.6s infinite ease-in-out;
-    z-index: 4;
+    transition: left 0.55s ease, top 0.55s ease, border-color 0.3s;
+    z-index: 3;
   }
-  @keyframes pulse {
-    0%, 100% { transform: translate(-50%, -50%) scale(0.95); opacity: 0.9; }
-    50% { transform: translate(-50%, -50%) scale(1.12); opacity: 0.45; }
-  }
-  /* Travelling Work Packet Orb */
-  .packet {
+
+  /* Moving Character & Robot Sprites */
+  .actor {
     position: absolute;
-    transform: translate(-50%, -50%);
-    background: #0f172a;
-    border: 2.5px solid #38bdf8;
-    color: #fff;
-    font-size: 13px;
-    font-weight: 900;
-    padding: 5px 11px;
-    border-radius: 999px;
-    box-shadow: 0 0 22px rgba(56,189,248,0.85);
-    pointer-events: none;
-    transition: left 0.75s cubic-bezier(.22,.9,.32,1), top 0.75s cubic-bezier(.22,.9,.32,1);
-    z-index: 6;
-    white-space: nowrap;
-  }
-  /* Speech Bubble */
-  .bubble {
-    position: absolute;
-    transform: translate(-50%, -108%);
-    max-width: 310px;
-    background: rgba(255, 255, 255, 0.97);
-    color: #0f172a;
-    border-radius: 12px;
-    padding: 10px 14px;
-    font-size: 15.5px;
-    font-weight: 700;
-    line-height: 1.32;
-    box-shadow: 0 10px 28px rgba(0,0,0,0.55);
-    border: 3px solid var(--mirac);
-    pointer-events: none;
-    transition: left 0.45s ease, top 0.45s ease, opacity 0.25s;
-    z-index: 8;
-  }
-  .bubble .b-who {
-    display: inline-block;
-    font-size: 12px;
-    font-weight: 900;
-    text-transform: uppercase;
-    padding: 2px 8px;
-    border-radius: 6px;
-    color: #fff;
-    margin-bottom: 4px;
-  }
-  .bubble.ai-bubble {
-    background: #0f172a;
-    color: #f8fafc;
-    border-color: #fbbf24;
-    border-style: dashed;
-  }
-  /* Right Panel (#urun-ofisi) */
-  .sidebar {
-    background: var(--panel);
-    border-left: 1px solid var(--border);
+    transform: translate(-50%, -65%);
     display: flex;
     flex-direction: column;
-    min-height: 0;
+    align-items: center;
+    pointer-events: none;
+    z-index: 8;
+    transition: left 1.15s cubic-bezier(.4, 0, .2, 1), top 1.15s cubic-bezier(.4, 0, .2, 1), opacity 0.35s;
   }
-  .sb-head {
-    padding: 14px 16px 10px;
-    border-bottom: 1px solid var(--border);
+  .actor.hidden { opacity: 0; transform: translate(-50%, -65%) scale(0.7); }
+  .actor.walking .sprite-body { animation: hop 0.32s infinite alternate ease-in-out; }
+  .actor.working .sprite-body { animation: workPulse 0.7s infinite alternate ease-in-out; }
+  @keyframes hop {
+    from { transform: translateY(0px); }
+    to   { transform: translateY(-7px); }
   }
-  .sb-chan { font-size: 17px; font-weight: 900; color: #fff; display: flex; justify-content: space-between; align-items: center; }
-  .sb-status { font-size: 12.5px; color: var(--muted); font-weight: 600; }
-  .role-chips {
-    display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px;
+  @keyframes workPulse {
+    from { transform: scale(1); }
+    to   { transform: scale(1.08); }
   }
-  .r-chip {
-    font-size: 12px; font-weight: 800; padding: 3px 9px; border-radius: 999px;
-    background: #172036; border: 1px solid var(--border); color: var(--muted);
-    display: inline-flex; align-items: center; gap: 5px; transition: all 0.2s;
+  .sprite-body {
+    width: 54px; height: 54px;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 28px;
+    background: #0f172a;
+    border: 3.5px solid #fff;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.65);
+    position: relative;
   }
-  .r-chip.lit { background: rgba(0,181,203,0.22); border-color: var(--mirac); color: #fff; transform: scale(1.04); }
-  .r-dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
-  .log-list {
-    flex: 1;
-    overflow-y: auto;
-    padding: 12px 14px;
+  .actor.robot .sprite-body {
+    background: linear-gradient(135deg, #0e2a47, #083344);
+    border-color: #fbbf24;
+    box-shadow: 0 0 24px rgba(251, 191, 36, 0.85);
+  }
+  .actor-tag {
+    margin-top: 3px;
+    background: rgba(9, 14, 28, 0.92);
+    color: #fff;
+    font-size: 12.5px;
+    font-weight: 900;
+    padding: 2px 9px;
+    border-radius: 999px;
+    border: 1.5px solid rgba(255,255,255,0.35);
+    white-space: nowrap;
+  }
+  .carry-badge {
+    position: absolute;
+    top: -14px;
+    right: -18px;
+    background: #ffffff;
+    color: #0f172a;
+    font-size: 12px;
+    font-weight: 900;
+    padding: 2px 7px;
+    border-radius: 999px;
+    border: 2px solid #00B5CB;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.45);
+    white-space: nowrap;
+    display: none;
+  }
+  .carry-badge.show { display: block; }
+
+  /* Coffee Corner Label (subtle indicator when Miraç visits!) */
+  .coffee-pin {
+    position: absolute;
+    left: 40%; top: 20%;
+    transform: translate(-50%, -50%);
+    background: rgba(251, 191, 36, 0.95);
+    color: #090e1a;
+    font-size: 13px;
+    font-weight: 900;
+    padding: 4px 11px;
+    border-radius: 999px;
+    box-shadow: 0 0 18px rgba(251,191,36,0.75);
+    z-index: 9;
+    opacity: 0;
+    transition: opacity 0.3s;
+    pointer-events: none;
+  }
+  .coffee-pin.show { opacity: 1; }
+
+  /* Bottom Dock (Caption + Step Pills — COMPLETELY OUTSIDE the office!) */
+  .dock {
+    background: var(--bar);
+    border-top: 1px solid var(--border);
+    padding: 12px 24px 14px;
     display: flex;
     flex-direction: column;
     gap: 10px;
+    flex-shrink: 0;
   }
-  .log-item {
-    background: rgba(23, 32, 54, 0.72);
-    border: 1px solid var(--border);
-    border-left: 4px solid var(--mirac);
-    border-radius: 10px;
-    padding: 10px 12px;
-    font-size: 14px;
-    line-height: 1.38;
-    animation: fadeIn 0.25s ease;
+  .caption-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
   }
-  .log-item.current { background: rgba(0,181,203,0.16); border-color: var(--mirac); }
-  @keyframes fadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
-  .log-top { display: flex; justify-content: space-between; margin-bottom: 3px; font-size: 12.5px; font-weight: 800; }
-  .log-t { font-family: ui-monospace, monospace; color: #94a3b8; }
-  .log-tool { font-size: 12.5px; color: #fbbf24; margin-top: 4px; font-weight: 700; }
-  .sb-foot {
-    padding: 10px 14px;
-    border-top: 1px solid var(--border);
-    font-size: 13px;
+  .cap-left { display: flex; align-items: center; gap: 14px; flex: 1; }
+  .cap-badge {
+    font-size: 14px; font-weight: 900; padding: 6px 14px; border-radius: 9px;
+    color: #061326; background: var(--cyan); white-space: nowrap;
+  }
+  .cap-text {
+    font-size: 20px; font-weight: 700; color: #ffffff; line-height: 1.3;
+  }
+  .cap-meta {
+    font-size: 15px; font-weight: 800; color: var(--amber); white-space: nowrap;
+    background: rgba(251,191,36,0.12); border: 1px solid rgba(251,191,36,0.4);
+    padding: 6px 14px; border-radius: 999px;
+  }
+  /* Clickable interactive step pills */
+  .step-bar {
+    display: flex;
+    gap: 8px;
+    overflow-x: auto;
+  }
+  .step-pill {
+    flex: 1;
+    background: #172138;
+    border: 1.5px solid var(--border);
     color: var(--muted);
-    background: #0d1220;
+    border-radius: 9px;
+    padding: 7px 10px;
+    font-size: 13.5px;
+    font-weight: 800;
+    cursor: pointer;
+    text-align: center;
+    transition: all 0.2s;
+    white-space: nowrap;
   }
+  .step-pill:hover { border-color: var(--cyan); color: #fff; }
+  .step-pill.active {
+    background: rgba(0,181,203,0.22);
+    border-color: var(--cyan);
+    color: #ffffff;
+    box-shadow: 0 0 12px rgba(0,181,203,0.35);
+  }
+  .step-pill.done { border-color: rgba(52,211,153,0.45); color: #6ee7b7; }
 </style>
 </head>
 <body>
-<div class="topbar">
-  <div style="display:flex;align-items:center">
-    <div class="dots"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span></div>
-    <span class="win-title">ETİYA — ÜRÜN OFİSİ</span>
-  </div>
-  <div class="mode-tabs">
-    <button class="mode-btn old active" id="btnOld" onclick="setMode('old')">1. ESKİDEN (Sıralı Akış)</button>
-    <button class="mode-btn now" id="btnNow" onclick="setMode('now')">2. ŞİMDİ (YZ-Native Akış)</button>
-  </div>
-  <div class="ctrl-group">
-    <button class="ctrl-btn" id="playBtn" onclick="togglePlay()">⏸ Duraklat</button>
-    <button class="ctrl-btn" onclick="restart()">↺ Başa Al</button>
-    <button class="ctrl-btn" id="spdBtn" onclick="toggleSpeed()">1x</button>
-  </div>
-</div>
+  <div class="topbar">
+    <div class="brand">
+      <div class="dots"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span></div>
+      <span class="win-title">ETİYA · ÜRÜN OFİSİ DEMOSU</span>
+    </div>
 
-<div class="timeline-bar">
-  <span class="kpi-chip old" id="kpiBadge">6 Oda · 5 El Değiştirme</span>
-  <input type="range" min="0" max="42" step="0.2" value="0" class="scrubber" id="scrub" oninput="seek(parseFloat(this.value))">
-  <span class="time-txt" id="timeTxt">0:00 / 0:42</span>
-</div>
+    <div class="mode-tabs">
+      <button class="mode-btn old active" id="btnOld" onclick="setMode('old')">1. ESKİDEN (Sıralı Devir)</button>
+      <button class="mode-btn now" id="btnNow" onclick="setMode('now')">2. ŞİMDİ (YZ Robotu + Kahve ☕)</button>
+    </div>
 
-<div class="main">
+    <div class="ctrls">
+      <button class="btn" onclick="stepBy(-1)">← Önceki</button>
+      <button class="btn primary" id="playBtn" onclick="togglePlay()">⏸ Duraklat</button>
+      <button class="btn" onclick="stepBy(1)">Sonraki →</button>
+      <button class="btn" onclick="restart()">↺ Başa Al</button>
+    </div>
+  </div>
+
+  <!-- FULLSCREEN ISOMETRIC OFFICE STAGE (No bubbles on top, no right sidebar!) -->
   <div class="stage-wrap">
-    <div class="stage">
-      <img src="gorseller/ofis-eskiden.jpg" class="office-img" id="imgOld" alt="ETİYA Ofis Eskiden">
-      <img src="gorseller/ofis-on-gosterim.jpg" class="office-img hidden" id="imgNow" alt="ETİYA Ofis Şimdi">
-      <div class="room-ring" id="ring"></div>
-      <div class="packet" id="packet">📄 RM</div>
-      <div class="bubble" id="bubble">
-        <div class="b-who" id="bWho">MKT &amp; PM</div>
-        <div id="bText">...</div>
+    <div class="stage" id="stage">
+      <img src="gorseller/ofis-eskiden.jpg" class="office-img" id="imgOld" alt="Ofis Eskiden">
+      <img src="gorseller/ofis-on-gosterim.jpg" class="office-img hidden" id="imgNow" alt="Ofis Şimdi">
+      <div class="room-glow" id="glow"></div>
+      <div class="coffee-pin" id="coffeePin">☕ Kahve Molası!</div>
+
+      <!-- Moving Actor Sprites -->
+      <div class="actor" id="actPM" style="left:23%;top:45%">
+        <div class="sprite-body" style="border-color:#a78bfa">👩‍💼<span class="carry-badge" id="carPM"></span></div>
+        <div class="actor-tag" style="border-color:#a78bfa">MKT / PM</div>
+      </div>
+
+      <div class="actor" id="actMirac" style="left:50%;top:48%">
+        <div class="sprite-body" style="border-color:#00B5CB">👨‍💻<span class="carry-badge" id="carMirac"></span></div>
+        <div class="actor-tag" style="border-color:#00B5CB">Miraç (PO)</div>
+      </div>
+
+      <div class="actor" id="actUX" style="left:33%;top:71%">
+        <div class="sprite-body" style="border-color:#f472b6">🎨<span class="carry-badge" id="carUX"></span></div>
+        <div class="actor-tag" style="border-color:#f472b6">UI/UX</div>
+      </div>
+
+      <div class="actor" id="actMimar" style="left:66%;top:31%">
+        <div class="sprite-body" style="border-color:#fb923c">🏛️<span class="carry-badge" id="carMimar"></span></div>
+        <div class="actor-tag" style="border-color:#fb923c">Mimar</div>
+      </div>
+
+      <div class="actor" id="actDev" style="left:79%;top:43%">
+        <div class="sprite-body" style="border-color:#34d399">⚙️<span class="carry-badge" id="carDev"></span></div>
+        <div class="actor-tag" style="border-color:#34d399">Developer</div>
+      </div>
+
+      <div class="actor" id="actProj" style="left:66%;top:71%">
+        <div class="sprite-body" style="border-color:#e2e8f0">🚀<span class="carry-badge" id="carProj"></span></div>
+        <div class="actor-tag" style="border-color:#e2e8f0">Projeler</div>
+      </div>
+
+      <!-- AI Robot Sprite (Only active in ŞİMDİ!) -->
+      <div class="actor robot hidden" id="actAI" style="left:54%;top:45%">
+        <div class="sprite-body">🤖<span class="carry-badge" id="carAI"></span></div>
+        <div class="actor-tag" style="border-color:#fbbf24;color:#fbbf24">YZ Robotu</div>
       </div>
     </div>
   </div>
 
-  <aside class="sidebar">
-    <div class="sb-head">
-      <div class="sb-chan"><span># urun-ofisi</span><span class="sb-status" id="sbStat">canlı akış</span></div>
-      <div class="role-chips" id="roleChips"></div>
+  <!-- BOTTOM DOCK: Clear narration outside the office + clickable steps -->
+  <div class="dock">
+    <div class="caption-row">
+      <div class="cap-left">
+        <span class="cap-badge" id="capBadge">ADIM 1</span>
+        <div class="cap-text" id="capText">...</div>
+      </div>
+      <span class="cap-meta" id="capMeta">6 Oda · 5 El Değiştirme</span>
     </div>
-    <div class="log-list" id="logList"></div>
-    <div class="sb-foot" id="sbFoot">İpucu: Yukarıdan <strong>ESKİDEN</strong> ve <strong>ŞİMDİ</strong> arasında tek tıkla geçiş yapın.</div>
-  </aside>
-</div>
+    <div class="step-bar" id="stepBar"></div>
+  </div>
 
 <script>
-const ROOMS = {
-  mkt:      { x: 24, y: 44, label: "Pazarlama & PM", color: "#a78bfa" },
-  pm:       { x: 26, y: 47, label: "PM",             color: "#38bdf8" },
-  mirac:    { x: 50, y: 47, label: "Miraç · PO",     color: "#00B5CB" },
-  ux:       { x: 33, y: 69, label: "UI/UX",          color: "#f472b6" },
-  mimar:    { x: 65, y: 28, label: "Mimar",          color: "#fb923c" },
-  dev:      { x: 79, y: 41, label: "Developer",      color: "#34d399" },
-  projeler: { x: 65, y: 69, label: "Projeler",       color: "#e2e8f0" },
+// Exact % coordinates on our 16:9 isometric office floorplan
+const P = {
+  mkt:    { x: 23, y: 45 },
+  coffee: { x: 40, y: 27 }, // Exact espresso machine corner!
+  mirac:  { x: 50, y: 48 },
+  miracR: { x: 55, y: 45 }, // Right next to Miraç's desk for the AI Robot
+  ux:     { x: 33, y: 71 },
+  mimar:  { x: 66, y: 31 },
+  dev:    { x: 79, y: 43 },
+  proj:   { x: 66, y: 71 },
 };
 
-const ROLES_META = [
-  { id: "mkt", name: "MKT & PM", color: "#a78bfa" },
-  { id: "mirac", name: "Miraç (PO)", color: "#00B5CB" },
-  { id: "ux", name: "UI/UX", color: "#f472b6" },
-  { id: "mimar", name: "Mimar", color: "#fb923c" },
-  { id: "dev", name: "Developer", color: "#34d399" },
-  { id: "projeler", name: "Projeler", color: "#e2e8f0" },
-];
+const HOME = {
+  PM: P.mkt, Mirac: P.mirac, UX: P.ux, Mimar: P.mimar, Dev: P.dev, Proj: P.proj, AI: P.miracR
+};
 
 const SCENARIOS = {
   old: {
-    duration: 42,
-    kpi: "ESKİDEN · 6 Oda · 5 El Değiştirme (Sıralı)",
-    events: [
-      { t: 0,  room: "mkt",      who: "Pazarlama & PM", color: "#a78bfa", packet: "📋 Yol Haritası", text: "Gelecek yılların ürün özelliklerini planlıyor ve sıraya koyuyoruz → RM dokümanı hazır!", tool: "Toplantı: Ürün stratejisi & önceliklendirme" },
-      { t: 7,  room: "mirac",    who: "Miraç · PO",     color: "#00B5CB", packet: "📄 RM Dokümanı",  text: "RM dokümanı masama geldi. İş kurallarını, akışları ve tüm detayları tek tek analiz ediyorum.", tool: "Detaylı iş analizi & gereksinim dokümanı" },
-      { t: 14, room: "ux",       who: "UI/UX Designer", color: "#f472b6", packet: "📐 Analiz → UX",  text: "Analizi aldım. Design pattern'a uygun ekran tasarımlarını ve kullanıcı akışlarını çiziyorum.", tool: "Figma: Design Pattern uyumlu UI/UX" },
-      { t: 21, room: "mimar",    who: "Miraç & Mimar",  color: "#fb923c", packet: "🏛 Teknik Tasarım", text: "Tüm dokümanlarla toplantıdayız: Bu işin teknik olarak nasıl yapılacağını birlikte tasarlıyoruz.", tool: "Mimari toplantı: Sistem & API tasarımı" },
-      { t: 29, room: "dev",      who: "Developer Ekibi",color: "#34d399", packet: "🧩 İş Parçaları", text: "Teknik tasarımı iş parçalarına böldük. Sprintler boyunca kodlamayı ve geliştirmeyi yapıyoruz.", tool: "Backlog → Sprint geliştirme & test" },
-      { t: 36, room: "projeler", who: "Canlı Projeler", color: "#94a3b8", packet: "📦 Ürün Özelliği", text: "Geliştirme tamamlandı! Yeni ürün özellikleri artık farklı müşteri projelerini destekliyor.", tool: "Teslimat: Proje A & Proje B canlı kullanım" },
+    meta: "ESKİDEN · 6 Oda · 5 Sıralı El Değiştirme",
+    steps: [
+      {
+        short: "1. MKT + PM → RM",
+        badge: "MKT & PM", color: "#a78bfa", focus: P.mkt,
+        text: "Pazarlama ve PM'ler toplanıp gelecek yılların ürün özelliklerini planlıyor → RM dokümanı hazırlanıyor.",
+        pos: { PM: P.mkt, Mirac: P.mirac, UX: P.ux, Mimar: P.mimar, Dev: P.dev, Proj: P.proj },
+        work: ["PM"], carry: { PM: "📋 RM Hazır" }
+      },
+      {
+        short: "2. RM → Miraç",
+        badge: "DEVİR #1 · PM → MİRAÇ", color: "#38bdf8", focus: P.mirac,
+        text: "PM, RM dokümanını Miraç'ın masasına götürüyor; Miraç iş kurallarını ve detaylarını analiz ediyor.",
+        pos: { PM: { x: 44, y: 48 }, Mirac: P.mirac, UX: P.ux, Mimar: P.mimar, Dev: P.dev, Proj: P.proj },
+        walk: ["PM"], work: ["Mirac"], carry: { PM: "📄 RM", Mirac: "🔍 Analiz" }
+      },
+      {
+        short: "3. Miraç → UI/UX",
+        badge: "DEVİR #2 · MİRAÇ → UI/UX", color: "#f472b6", focus: P.ux,
+        text: "Miraç analizi UI/UX Designer'a götürüyor; Designer design pattern'a uygun ekran tasarımlarını yapıyor.",
+        pos: { PM: P.mkt, Mirac: { x: 38, y: 66 }, UX: P.ux, Mimar: P.mimar, Dev: P.dev, Proj: P.proj },
+        walk: ["Mirac"], work: ["UX"], carry: { Mirac: "📋 Analiz", UX: "🎨 UI/UX" }
+      },
+      {
+        short: "4. Mimar Toplantısı",
+        badge: "DEVİR #3 · MİRAÇ + MİMAR", color: "#fb923c", focus: P.mimar,
+        text: "Miraç tüm dokümanlarla Mimar odasına giriyor; işin teknik olarak nasıl yapılacağını birlikte tasarlıyorlar.",
+        pos: { PM: P.mkt, Mirac: { x: 60, y: 34 }, UX: P.ux, Mimar: P.mimar, Dev: P.dev, Proj: P.proj },
+        walk: ["Mirac"], work: ["Mimar", "Mirac"], carry: { Mirac: "📐 Dokümanlar", Mimar: "🏛 Tasarım" }
+      },
+      {
+        short: "5. Dev Ekibine Devir",
+        badge: "DEVİR #4 · DEVELOPER", color: "#34d399", focus: P.dev,
+        text: "Teknik tasarım iş parçalarına bölünüp Developer ekibine aktarılıyor; ekip sprintler boyunca geliştiriyor.",
+        pos: { PM: P.mkt, Mirac: { x: 73, y: 45 }, UX: P.ux, Mimar: P.mimar, Dev: P.dev, Proj: P.proj },
+        walk: ["Mirac"], work: ["Dev"], carry: { Mirac: "🧩 İş Parçaları", Dev: "💻 Kodlama" }
+      },
+      {
+        short: "6. Projelere Teslim",
+        badge: "DEVİR #5 · CANLI PROJELER", color: "#e2e8f0", focus: P.proj,
+        text: "Developer geliştirmeyi bitirip Projelere iletiyor; yeni ürün özellikleri farklı müşteri projelerini destekliyor.",
+        pos: { PM: P.mkt, Mirac: P.mirac, UX: P.ux, Mimar: P.mimar, Dev: { x: 71, y: 65 }, Proj: P.proj },
+        walk: ["Dev"], work: ["Proj"], carry: { Dev: "📦 Özellik", Proj: "✅ Canlıda" }
+      }
     ]
   },
   now: {
-    duration: 32,
-    kpi: "ŞİMDİ (YZ-Native) · Onay Kapılı & Uçtan Uca Hız",
-    events: [
-      { t: 0,  room: "mkt",      who: "MKT + PM + Projeler + YZ", color: "#a78bfa", packet: "⚡ RM (YZ Destekli)", text: "Pazarlama, PM'ler, proje ekipleri ve YZ birlikte çalışıp RM'leri hızla çıkartıyoruz!", tool: "🤖 YZ + Proje Ekipleri → RM üretimi", ai: true },
-      { t: 5,  room: "mirac",    who: "Miraç + YZ / MCP",         color: "#00B5CB", packet: "🤖 Ön Analiz",        text: "RM geldi! YZ ve kendi araçlarımla ön analizi çıkardım — şimdi PM'lerle teknik isterleri netleştiriyoruz.", tool: "🔧 Kendi YZ araçlarım → Ön analiz", ai: true },
-      { t: 10, room: "mkt",      who: "Miraç ↔ PM Onayı",         color: "#38bdf8", packet: "✅ İster Onayı",      text: "Teknik isterler üzerinde PM'lerle hızlıca onaylaştık! Artık kesin analize geçebilirim.", tool: "Onaylaşma: Kapsam & teknik isterler net" },
-      { t: 15, room: "mirac",    who: "Miraç + YZ (Tasarım)",     color: "#fbbf24", packet: "🎨 Analiz+Tasarım+UX", text: "YZ ile kesin analizi, teknik tasarımı ve UI/UX çalışmasını tek merkezde üretiyorum!", tool: "🤖 YZ: Analiz + Teknik Tasarım + UI/UX", ai: true },
-      { t: 21, room: "mimar",    who: "Mimar (Onay Kapısı)",      color: "#fb923c", packet: "🛡️ Mimari Onay ✓",    text: "Analiz, teknik tasarım ve UI/UX çıktılarını inceledim — mimariye uygun, ONAYLANDI ✓", tool: "Hızlı Onay Kapısı: Mimari doğrulama ✓" },
-      { t: 25, room: "mirac",    who: "Miraç + YZ (Kod & Deploy)",color: "#00B5CB", packet: "🚀 Geliştir & Deploy", text: "Mimar onayını aldım! YZ kodlama ajanlarıyla geliştirmeyi yapıp doğrudan deploy ediyorum.", tool: "🤖 MCP + YZ Ajanları → Kodlama & Deploy", ai: true },
-      { t: 29, room: "projeler", who: "Canlı Projeler",           color: "#34d399", packet: "✅ Canlıda Kullanım",  text: "Özellik deploy edildi! Proje ekipleri doğrudan alıp kendi projelerinde kullanmaya başladı.", tool: "Canlı Teslimat: Proje A & Proje B ✓" },
+    meta: "ŞİMDİ (YZ-Native) · Robot Yürütür · Miraç Yönetir & Kahvesini İçer ☕",
+    steps: [
+      {
+        short: "1. MKT+PM+YZ → RM",
+        badge: "MKT + PM + PROJELER + 🤖 YZ", color: "#a78bfa", focus: P.mkt,
+        text: "Pazarlama ve PM'ler, YZ Robotu ve proje ekipleriyle birlikte çalışıp RM'leri hızla çıkarıyor.",
+        pos: { PM: P.mkt, Mirac: P.mirac, UX: P.ux, Mimar: P.mimar, Dev: P.dev, Proj: { x: 28, y: 49 }, AI: { x: 20, y: 40 } },
+        walk: ["Proj", "AI"], work: ["PM", "AI"], carry: { AI: "⚡ RM", PM: "📋 RM" }
+      },
+      {
+        short: "2. RM → Miraç + YZ",
+        badge: "MİRAÇ + 🤖 YZ · ÖN ANALİZ", color: "#00B5CB", focus: P.mirac,
+        text: "PM ve YZ Robotu RM'yi Miraç'ın masasına getiriyor; Miraç kendi YZ araçlarıyla ön analizi çıkarıyor.",
+        pos: { PM: { x: 43, y: 48 }, Mirac: P.mirac, UX: P.ux, Mimar: P.mimar, Dev: P.dev, Proj: P.proj, AI: P.miracR },
+        walk: ["PM", "AI"], work: ["Mirac", "AI"], carry: { PM: "📄 RM", AI: "🔍 Ön Analiz" }
+      },
+      {
+        short: "3. PM ile Onaylaşma",
+        badge: "MİRAÇ ↔ PM · TEKNİK İSTERLER", color: "#38bdf8", focus: P.mkt,
+        text: "Miraç ön analizle PM'in yanına gidiyor; teknik isterler üzerine konuşup hızlıca onaylaşıyorlar ✓",
+        pos: { PM: P.mkt, Mirac: { x: 29, y: 47 }, UX: P.ux, Mimar: P.mimar, Dev: P.dev, Proj: P.proj, AI: P.miracR },
+        walk: ["Mirac"], work: ["PM"], carry: { Mirac: "✅ Onaylandı" }
+      },
+      {
+        short: "4. YZ Tasarım · Miraç ☕",
+        badge: "🤖 YZ ÇALIŞIRKEN · MİRAÇ KAHVEDE ☕", color: "#fbbf24", focus: P.coffee, coffee: true,
+        text: "YZ Robotu kesin analiz, teknik tasarım ve UI/UX'i üretirken Miraç biraz nefes alıp kahve köşesine uğruyor ☕",
+        pos: { PM: P.mkt, Mirac: P.coffee, UX: P.ux, Mimar: P.mimar, Dev: P.dev, Proj: P.proj, AI: P.mirac },
+        walk: ["Mirac"], work: ["AI"], carry: { Mirac: "☕ Kahve", AI: "🎨 Analiz+Tasarım+UX" }
+      },
+      {
+        short: "5. Mimar Onay Kapısı",
+        badge: "MİMAR · HIZLI ONAY KAPISI ✓", color: "#fb923c", focus: P.mimar,
+        text: "Miraç, YZ ile çıkan analiz + teknik tasarım + UI/UX paketini Mimara götürüyor — Mimar inceleyip ONAYLIYOR ✓",
+        pos: { PM: P.mkt, Mirac: { x: 60, y: 34 }, UX: P.ux, Mimar: P.mimar, Dev: P.dev, Proj: P.proj, AI: P.miracR },
+        walk: ["Mirac"], work: ["Mimar"], carry: { Mirac: "📐 Paket", Mimar: "✅ ONAY" }
+      },
+      {
+        short: "6. YZ Kodlama & Deploy",
+        badge: "🤖 YZ GELİŞTİRİR & DEPLOY EDER", color: "#00B5CB", focus: P.mirac, coffee: true,
+        text: "Onay sonrası YZ Robotu geliştirmeyi yapıp deploy ederken Miraç kahvesini yudumlayıp kabul kapılarını izliyor!",
+        pos: { PM: P.mkt, Mirac: P.coffee, UX: P.ux, Mimar: P.mimar, Dev: P.dev, Proj: P.proj, AI: P.mirac },
+        walk: ["Mirac"], work: ["AI"], carry: { Mirac: "☕ Gözetim", AI: "🚀 Kod + Deploy" }
+      },
+      {
+        short: "7. Projeler Doğrudan Alır",
+        badge: "CANLI TESLİMAT · PROJELER ✅", color: "#34d399", focus: P.proj,
+        text: "Deploy tamam! YZ Robotu ve Miraç özelliği canlıya alıyor; Proje ekipleri doğrudan alıp kullanmaya başlıyor!",
+        pos: { PM: P.mkt, Mirac: P.mirac, UX: P.ux, Mimar: P.mimar, Dev: P.dev, Proj: P.proj, AI: { x: 61, y: 66 } },
+        walk: ["AI", "Mirac"], work: ["Proj"], carry: { AI: "🚀 Canlı Paket", Proj: "✅ Kullanımda" }
+      }
     ]
   }
 };
 
 let mode = 'old';
-let t = 0;
+let stepIdx = 0;
 let playing = true;
-let speed = 1;
-let lastTs = null;
-let lastEventIdx = -1;
-
-function fmt(sec) {
-  const m = Math.floor(sec / 60);
-  const s = Math.floor(sec % 60).toString().padStart(2, '0');
-  return m + ":" + s;
-}
-
-function renderRoleChips(activeRoom) {
-  const el = document.getElementById('roleChips');
-  el.innerHTML = ROLES_META.map(r => {
-    const lit = r.id === activeRoom ? 'lit' : '';
-    return `<span class="r-chip ${lit}"><span class="r-dot" style="background:${r.color}"></span>${r.name}</span>`;
-  }).join('');
-}
+let timer = null;
 
 function setMode(m) {
   mode = m;
-  t = 0;
-  lastEventIdx = -1;
+  stepIdx = 0;
   document.getElementById('btnOld').classList.toggle('active', m === 'old');
   document.getElementById('btnNow').classList.toggle('active', m === 'now');
   document.getElementById('imgOld').classList.toggle('hidden', m === 'now');
   document.getElementById('imgNow').classList.toggle('hidden', m === 'old');
-  const sc = SCENARIOS[m];
-  const scrub = document.getElementById('scrub');
-  scrub.max = sc.duration;
-  scrub.value = 0;
-  const kpi = document.getElementById('kpiBadge');
-  kpi.textContent = sc.kpi;
-  kpi.className = 'kpi-chip ' + m;
-  document.getElementById('sbFoot').innerHTML = m === 'old'
-    ? '<strong>Eskiden:</strong> 6 oda arası 5 sıralı devir — her adımda bekleme kuyruğu.'
-    : '<strong>Şimdi:</strong> Aynı ofiste <strong>Miraç + YZ</strong> uçtan uca üretir; PM ve Mimar hızlı onay kapısıdır.';
+  document.getElementById('actAI').classList.toggle('hidden', m === 'old');
+  buildStepBar();
+  renderStep();
+  resetAuto();
+}
+
+function buildStepBar() {
+  const sc = SCENARIOS[mode];
+  document.getElementById('capMeta').textContent = sc.meta;
+  const bar = document.getElementById('stepBar');
+  bar.innerHTML = sc.steps.map((s, i) =>
+    `<button class="step-pill" id="sp-${i}" onclick="jumpTo(${i})">${s.short}</button>`
+  ).join('');
+}
+
+function renderStep() {
+  const sc = SCENARIOS[mode];
+  const s = sc.steps[stepIdx];
+
+  // Update glow
+  const glow = document.getElementById('glow');
+  glow.style.left = s.focus.x + '%';
+  glow.style.top = s.focus.y + '%';
+  glow.style.borderColor = s.color;
+
+  // Coffee pin
+  document.getElementById('coffeePin').classList.toggle('show', !!s.coffee);
+
+  // Move every actor
+  const names = ['PM', 'Mirac', 'UX', 'Mimar', 'Dev', 'Proj', 'AI'];
+  names.forEach(n => {
+    const el = document.getElementById('act' + n);
+    const car = document.getElementById('car' + n);
+    const target = (s.pos && s.pos[n]) ? s.pos[n] : HOME[n];
+    el.style.left = target.x + '%';
+    el.style.top = target.y + '%';
+    el.classList.toggle('walking', (s.walk || []).includes(n));
+    el.classList.toggle('working', (s.work || []).includes(n));
+    if (s.carry && s.carry[n]) {
+      car.textContent = s.carry[n];
+      car.classList.add('show');
+    } else {
+      car.classList.remove('show');
+    }
+  });
+
+  // Update bottom dock caption
+  const badge = document.getElementById('capBadge');
+  badge.textContent = s.badge;
+  badge.style.background = s.color;
+  badge.style.color = (s.color === '#a78bfa' || s.color === '#f472b6') ? '#ffffff' : '#061326';
+  document.getElementById('capText').textContent = s.text;
+
+  // Highlight step pills
+  sc.steps.forEach((_, i) => {
+    const p = document.getElementById('sp-' + i);
+    p.classList.toggle('active', i === stepIdx);
+    p.classList.toggle('done', i < stepIdx);
+  });
+}
+
+function stepBy(d) {
+  const max = SCENARIOS[mode].steps.length - 1;
+  stepIdx = Math.max(0, Math.min(max, stepIdx + d));
+  renderStep();
+  resetAuto();
+}
+
+function jumpTo(i) {
+  stepIdx = i;
+  renderStep();
+  resetAuto();
+}
+
+function restart() {
+  stepIdx = 0;
   playing = true;
   document.getElementById('playBtn').textContent = '⏸ Duraklat';
-  updateView(true);
+  renderStep();
+  resetAuto();
 }
 
 function togglePlay() {
   playing = !playing;
   document.getElementById('playBtn').textContent = playing ? '⏸ Duraklat' : '▶ Oynat';
-}
-function restart() { t = 0; lastEventIdx = -1; playing = true; document.getElementById('playBtn').textContent = '⏸ Duraklat'; updateView(true); }
-function toggleSpeed() { speed = speed === 1 ? 2 : 1; document.getElementById('spdBtn').textContent = speed + 'x'; }
-function seek(val) { t = val; lastEventIdx = -1; updateView(true); }
-
-function updateView(forceLog) {
-  const sc = SCENARIOS[mode];
-  document.getElementById('scrub').value = t;
-  document.getElementById('timeTxt').textContent = fmt(t) + ' / ' + fmt(sc.duration);
-
-  let idx = 0;
-  for (let i = 0; i < sc.events.length; i++) {
-    if (t >= sc.events[i].t) idx = i;
-  }
-  const ev = sc.events[idx];
-  const rm = ROOMS[ev.room];
-
-  const ring = document.getElementById('ring');
-  ring.style.left = rm.x + '%';
-  ring.style.top = rm.y + '%';
-  ring.style.borderColor = ev.color;
-
-  const pkt = document.getElementById('packet');
-  pkt.style.left = rm.x + '%';
-  pkt.style.top = (rm.y + 8) + '%';
-  pkt.style.borderColor = ev.color;
-  pkt.textContent = ev.packet;
-
-  const bub = document.getElementById('bubble');
-  let bx = Math.max(20, Math.min(80, rm.x));
-  let by = Math.max(24, rm.y - 6);
-  bub.style.left = bx + '%';
-  bub.style.top = by + '%';
-  bub.classList.toggle('ai-bubble', !!ev.ai);
-  bub.style.borderColor = ev.ai ? '#fbbf24' : ev.color;
-  const whoEl = document.getElementById('bWho');
-  whoEl.textContent = ev.who;
-  whoEl.style.background = ev.color;
-  if (ev.color === '#fbbf24' || ev.color === '#e2e8f0') whoEl.style.color = '#0f172a';
-  else whoEl.style.color = '#fff';
-  document.getElementById('bText').textContent = ev.text;
-
-  if (idx !== lastEventIdx || forceLog) {
-    lastEventIdx = idx;
-    renderRoleChips(ev.room);
-    const list = document.getElementById('logList');
-    const visible = sc.events.slice(0, idx + 1);
-    list.innerHTML = visible.map((e, i) => `
-      <div class="log-item ${i === idx ? 'current' : ''}" style="border-left-color:${e.color}" onclick="seek(${e.t})">
-        <div class="log-top"><span style="color:${e.color}">${e.who}</span><span class="log-t">${fmt(e.t)}</span></div>
-        <div>${e.text}</div>
-        <div class="log-tool">↳ ${e.tool}</div>
-      </div>
-    `).join('');
-    list.scrollTop = list.scrollHeight;
-  }
+  resetAuto();
 }
 
-function loop(ts) {
-  if (lastTs !== null && playing) {
-    const dt = (ts - lastTs) / 1000 * speed;
-    t += dt;
-    const dur = SCENARIOS[mode].duration;
-    if (t >= dur) {
-      t = dur;
+function resetAuto() {
+  if (timer) clearInterval(timer);
+  if (!playing) return;
+  timer = setInterval(() => {
+    const max = SCENARIOS[mode].steps.length - 1;
+    if (stepIdx < max) {
+      stepIdx++;
+      renderStep();
+    } else {
       playing = false;
       document.getElementById('playBtn').textContent = '▶ Tekrar Oynat';
+      clearInterval(timer);
     }
-    updateView(false);
-  }
-  lastTs = ts;
-  requestAnimationFrame(loop);
+  }, 4600);
 }
 
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'ArrowRight') stepBy(1);
+  else if (e.key === 'ArrowLeft') stepBy(-1);
+  else if (e.key === ' ') { e.preventDefault(); togglePlay(); }
+  else if (e.key === '1') setMode('old');
+  else if (e.key === '2') setMode('now');
+});
+
 setMode('old');
-requestAnimationFrame(loop);
 </script>
 </body>
 </html>
