@@ -486,6 +486,40 @@
     margin-bottom: 2px;
   }
 
+
+  /* Live Office Demo Modal inside Presentation */
+  .demo-launch-row {
+    display: flex; align-items: center; justify-content: space-between; gap: 16px;
+    background: linear-gradient(90deg, rgba(0,181,203,0.18), rgba(52,211,153,0.16));
+    border: 2px solid rgba(0,181,203,0.65);
+    border-radius: 14px;
+    padding: 14px 20px;
+  }
+  .demo-btn {
+    background: linear-gradient(90deg, #00B5CB, #34d399);
+    color: #061326; border: none; border-radius: 10px;
+    padding: 12px 22px; font-size: calc(18px * var(--font-scale)); font-weight: 900;
+    cursor: pointer; white-space: nowrap; box-shadow: 0 6px 20px rgba(0,181,203,0.45);
+  }
+  .demo-btn:hover { filter: brightness(1.08); transform: translateY(-1px); }
+  .demo-modal {
+    display: none; position: fixed; inset: 0; z-index: 100;
+    background: rgba(5, 9, 20, 0.94); padding: 18px;
+    flex-direction: column;
+  }
+  .demo-modal.open { display: flex; }
+  .demo-modal-bar {
+    display: flex; justify-content: space-between; align-items: center;
+    margin-bottom: 10px; font-size: 16px; font-weight: 800; color: var(--cyan);
+  }
+  .demo-close {
+    background: #1e293b; color: #fff; border: 1px solid var(--border);
+    border-radius: 8px; padding: 7px 14px; font-size: 14px; font-weight: 800; cursor: pointer;
+  }
+  .demo-modal iframe {
+    flex: 1; width: 100%; border: 1px solid var(--border); border-radius: 12px; background: #0b0e18;
+  }
+
 </style>
 </head>
 <body>
@@ -901,6 +935,10 @@
           </div>
         </div>
 
+        <div class="demo-launch-row">
+          <div><strong style="font-size:calc(19px * var(--font-scale));color:#67e8f9">ETİYA Ürün Ofisi — Canlı Karşılaştırma Demosu</strong><br><span class="muted">Eskiden (6 oda / 5 devir) vs. Şimdi (YZ-Native &amp; Onay Kapılı)</span></div>
+          <button class="demo-btn" onclick="openOfficeDemo()">▶ CANLI DEMOYU AÇ</button>
+        </div>
         <div class="card good">
           <div class="card-tag" style="color:var(--green)">KENDİ ARAÇLARIMIZI ÜRETİYORUZ</div>
           <p><strong>DBeaver-MM</strong> (50 kişi kullanıyor) · <strong>TuvAI</strong> (on-premise LLM) · <strong>Kanıt kapılı doğrulama</strong> (taslağa değil, çalışan davranışa onay).</p>
@@ -1542,6 +1580,15 @@
     </section>
 </div>
 <div class="notes-drawer" id="notes"></div>
+
+<div class="demo-modal" id="demoModal">
+  <div class="demo-modal-bar">
+    <span>ETİYA — Ürün Ofisi Demosu (ESKİDEN vs. ŞİMDİ)</span>
+    <button class="demo-close" onclick="closeOfficeDemo()">× Kapat (Esc)</button>
+  </div>
+  <iframe id="demoFrame" src=""></iframe>
+</div>
+
 <div class="hud">
   <button onclick="go(-1)" title="Önceki (←)">←</button>
   <button onclick="go(1)" title="Sonraki (→)">→</button>
@@ -1575,7 +1622,10 @@
     else if (e.key === 'f' || e.key === 'F') toggleFS();
     else if (e.key === '+' || e.key === '=') scaleFont(0.08);
     else if (e.key === '-') scaleFont(-0.08);
+    else if (e.key === 'Escape') closeOfficeDemo();
   });
+  function openOfficeDemo() { document.getElementById('demoFrame').src = 'ofis-demo.html'; document.getElementById('demoModal').classList.add('open'); }
+  function closeOfficeDemo() { document.getElementById('demoModal').classList.remove('open'); document.getElementById('demoFrame').src = ''; }
   show(0);
 </script>
 </body>
