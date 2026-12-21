@@ -30,13 +30,13 @@ Kıdemli Teknik Ürün Sahibi (ETİYA) · YBS Doktora Adayı (Gazi Üniversitesi
 - **HAVELSAN A.Ş. (2021–2023):**
   - İş Geliştirme Direktörlüğü — Çözüm Mühendisliği
   - Proje Gözetleme Ofisi (PMO)
-  - İş Süreçleri Mühendisi (**CMMI Seviye 3** dokümantasyon hazırlama)
-  - **Projelerim:** Hazine ve Maliye Bakanlığı Dijital Dönüşüm (4,5M+ kullanıcı) · KOVAN ERP İK / Bordro Modülü (5.000+ çalışan)
-- **ETİYA A.Ş. (2023–Günümüz):**
-  - **Loyalty Ürünü** (fikirden lansmana, 7 mikroservisli Open API mimarisi)
-  - **YZ Hackathon (40 takımda 1.lik)** (RAG tabanlı kurumsal chatbot platformu, +%35 analist verimliliği)
-  - **Sipariş Altyapısı (OMS)** (E-ticaret satış ve sipariş platformu, 5 proje / 2 canlı)
-  - **Yaptığım Projeler:** **DBeaver-MM** (50 kullanıcı) · **TuvAI** (on-premise LLM Ar-Ge) · **NexusOS** (TM Forum Catalyst — Moonshot Ödülü) · **adımadım** (sesten kullanım kılavuzu)
+  - **Mühendislik Direktörlüğü** — **İş Süreçleri Mühendisi** (*CMMI Seviye 3* dokümantasyon hazırlama)
+  - **Projelerim:** **Hazine ve Maliye Bakanlığı Kamu Personeli Bordro Dönüşüm Projesi** (4,5M+ kullanıcı, 10+ modül) · **KOVAN ERP** (5.000+ çalışan, İK / Bordro)
+- **ETİYA A.Ş. (2023–Günümüz · Ürün Geliştirme Direktörlüğü):**
+  - **Loyalty Ürünü** — İş Analisti
+  - **Loyalty Ürünü** — Product Owner (7 mikroservis, Open API)
+  - **Sipariş Yönetimi (OMS)** — Sistem Mimarı & Ürün Sahibi (5 proje / 2 canlı)
+  - **Yaptığım Projeler:** **Hackathon & TM Forum Catalyst (2×)** (**Moonshot Award** & **2.lik** · YZ Hackathon 1.lik / RAG Chatbot) · **DBeaver-MM** (50 kullanıcı) · **TuvAI** (on-premise LLM Ar-Ge) · **NexusOS** · **adımadım** (sesten kullanım kılavuzu)
 
 ---
 

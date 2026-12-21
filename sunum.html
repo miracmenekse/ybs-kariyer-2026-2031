@@ -341,65 +341,74 @@
   .uni-logo-box img { width: 100%; height: 100%; object-fit: contain; display: block; }
 
 
+  
   /* Auditorium Large-Hall Readability Override (Back-Row Contrast & Scale) */
   :root {
     --muted: #cbd5e1;
+    --font-scale: 1;
   }
-  .slide { padding: 26px 44px 18px; }
-  .kicker { font-size: 14px; letter-spacing: 1.5px; margin-bottom: 6px; }
-  h1 { font-size: clamp(32px, 3.7vw, 48px); line-height: 1.12; }
-  .subtitle { font-size: clamp(18px, 1.8vw, 24px); margin-top: 6px; }
-  .s-body { gap: 14px; margin: 12px 0; }
-  .s-foot { font-size: 13.5px; padding-top: 8px; }
-  .pg { font-size: 16px; }
+  .deck { font-size: calc(16px * var(--font-scale)); }
+  .slide { padding: 22px 38px 16px; }
+  .co-logo-img {
+    height: 48px; min-width: 118px; max-width: 150px;
+    background: #ffffff; border-radius: 10px; padding: 6px 12px;
+    display: flex; align-items: center; justify-content: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.35); flex-shrink: 0;
+  }
+  .co-logo-img img { max-height: 100%; max-width: 100%; object-fit: contain; display: block; }
+  .kicker { font-size: calc(15px * var(--font-scale)); letter-spacing: 1.5px; margin-bottom: 6px; }
+  h1 { font-size: calc(clamp(38px, 4.2vw, 54px) * var(--font-scale)); line-height: 1.1; }
+  .subtitle { font-size: calc(clamp(20px, 2vw, 26px) * var(--font-scale)); margin-top: 6px; }
+  .s-body { gap: 14px; margin: 10px 0; }
+  .s-foot { font-size: calc(14px * var(--font-scale)); padding-top: 8px; }
+  .pg { font-size: calc(18px * var(--font-scale)); }
   .card { padding: 18px 22px; }
-  .card-tag { font-size: 13px; letter-spacing: 0.9px; margin-bottom: 7px; }
-  .card h3 { font-size: 22px; margin-bottom: 8px; }
-  .card p { font-size: 17.5px; line-height: 1.45; color: #f1f5f9; }
-  .muted { font-size: 15.5px !important; color: #cbd5e1 !important; }
+  .card-tag { font-size: calc(14px * var(--font-scale)); letter-spacing: 0.9px; margin-bottom: 7px; }
+  .card h3 { font-size: calc(25px * var(--font-scale)); margin-bottom: 8px; }
+  .card p { font-size: calc(20px * var(--font-scale)); line-height: 1.4; color: #f8fafc; }
+  .muted { font-size: calc(17px * var(--font-scale)) !important; color: #cbd5e1 !important; }
   .clean-list { gap: 10px; }
-  .clean-list li { font-size: 17.5px; line-height: 1.42; padding-left: 20px; color: #f8fafc; }
-  .speaker-name { font-size: 32px; }
-  .speaker-role { font-size: 19px; }
-  .pill { font-size: 15px; padding: 7px 14px; }
-  .qr-label { font-size: 16px; }
-  .qr-url { font-size: 14px; }
-  .quote-banner { font-size: 18.5px; padding: 14px 20px; line-height: 1.42; }
-  .ask-box { font-size: 17.5px; padding: 13px 18px; line-height: 1.42; }
-  .ask-badge { font-size: 13px; padding: 3px 10px; }
-  .kpi-row { font-size: 18px; }
-  .kpi-num { font-size: 34px; min-width: 96px; }
-  .big-stat { font-size: 68px; }
-  .strip { font-size: 16px; padding: 12px 18px; }
-  .strip span { font-size: 14px; }
-  .bar-label { font-size: 16.5px; }
-  .bar { height: 11px; }
-  .highlight-note { font-size: 16px !important; padding: 10px 14px; }
-  .cohort { font-size: 15.5px; padding: 14px; }
-  .c-pct { font-size: 34px; }
-  .data-table { font-size: 16.5px; }
-  .data-table th { font-size: 13.5px; padding: 11px 14px; }
-  .data-table td { padding: 11px 14px; line-height: 1.38; }
-  .q-card p { font-size: 19.5px; line-height: 1.42; }
-  .q-meta { font-size: 14px; }
-  .mini-q { font-size: 16.5px; padding: 13px 16px; }
-  .step-num { font-size: 30px; }
-  .mini-kpis strong { font-size: 26px; }
-  .mini-kpis span { font-size: 15px; }
-  .contact-line { font-size: 17px; }
-  /* Slides 1-4 visual components */
-  .hero-badge { font-size: 13.5px; padding: 6px 14px; }
+  .clean-list li { font-size: calc(20px * var(--font-scale)); line-height: 1.38; padding-left: 22px; color: #f8fafc; }
+  .speaker-name { font-size: calc(36px * var(--font-scale)); }
+  .speaker-role { font-size: calc(21px * var(--font-scale)); }
+  .pill { font-size: calc(16px * var(--font-scale)); padding: 7px 14px; }
+  .qr-label { font-size: calc(17px * var(--font-scale)); }
+  .qr-url { font-size: calc(15px * var(--font-scale)); }
+  .quote-banner { font-size: calc(21px * var(--font-scale)); padding: 14px 20px; line-height: 1.38; }
+  .ask-box { font-size: calc(20px * var(--font-scale)); padding: 13px 18px; line-height: 1.38; }
+  .ask-badge { font-size: calc(14px * var(--font-scale)); padding: 3px 10px; }
+  .kpi-row { font-size: calc(20px * var(--font-scale)); }
+  .kpi-num { font-size: calc(38px * var(--font-scale)); min-width: 104px; }
+  .big-stat { font-size: calc(74px * var(--font-scale)); }
+  .strip { font-size: calc(18px * var(--font-scale)); padding: 12px 18px; }
+  .strip span { font-size: calc(15px * var(--font-scale)); }
+  .bar-label { font-size: calc(18px * var(--font-scale)); }
+  .bar { height: 12px; }
+  .highlight-note { font-size: calc(18px * var(--font-scale)) !important; padding: 10px 14px; }
+  .cohort { font-size: calc(17px * var(--font-scale)); padding: 14px; }
+  .c-pct { font-size: calc(38px * var(--font-scale)); }
+  .data-table { font-size: calc(18.5px * var(--font-scale)); }
+  .data-table th { font-size: calc(15px * var(--font-scale)); padding: 11px 14px; }
+  .data-table td { padding: 11px 14px; line-height: 1.35; }
+  .q-card p { font-size: calc(22px * var(--font-scale)); line-height: 1.38; }
+  .q-meta { font-size: calc(15px * var(--font-scale)); }
+  .mini-q { font-size: calc(18.5px * var(--font-scale)); padding: 13px 16px; }
+  .step-num { font-size: calc(34px * var(--font-scale)); }
+  .mini-kpis strong { font-size: calc(30px * var(--font-scale)); }
+  .mini-kpis span { font-size: calc(16px * var(--font-scale)); }
+  .contact-line { font-size: calc(19px * var(--font-scale)); }
+  .hero-badge { font-size: calc(15px * var(--font-scale)); padding: 6px 14px; }
   .acad-card { padding: 20px 22px; }
-  .chip { font-size: 14px; padding: 5px 11px; }
-  .role-pill { font-size: 16px; padding: 8px 12px; }
-  .proj-tile { font-size: 15px; padding: 10px 12px; }
-  .proj-tile strong { font-size: 16px; }
-  .proj-tile .m-badge { font-size: 14px; }
-  .e-kpi-num { font-size: 34px; }
-  .e-kpi-lbl { font-size: 15px; }
-  .stack-layer { font-size: 16.5px; padding: 11px 14px; }
-  .award-row { font-size: 16px; padding: 10px 14px; }
-  .hub-bar { font-size: 15px; padding: 11px 16px; }
+  .chip { font-size: calc(15.5px * var(--font-scale)); padding: 5px 11px; }
+  .role-pill { font-size: calc(17.5px * var(--font-scale)); padding: 8px 12px; }
+  .proj-tile { font-size: calc(16px * var(--font-scale)); padding: 10px 12px; }
+  .proj-tile strong { font-size: calc(17.5px * var(--font-scale)); }
+  .proj-tile .m-badge { font-size: calc(15px * var(--font-scale)); }
+  .e-kpi-num { font-size: calc(38px * var(--font-scale)); }
+  .e-kpi-lbl { font-size: calc(16.5px * var(--font-scale)); }
+  .stack-layer { font-size: calc(18.5px * var(--font-scale)); padding: 11px 14px; }
+  .award-row { font-size: calc(18px * var(--font-scale)); padding: 10px 14px; }
+  .hub-bar { font-size: calc(16.5px * var(--font-scale)); padding: 11px 16px; }
 
 </style>
 </head>
@@ -524,7 +533,7 @@
       </footer>
     </section>
 
-    <section class="slide" data-index="3" data-note="03:00–05:00 | İş deneyimimi HAVELSAN ve ETİYA başlıklarında, doğrudan roller ve projeler üzerinden özetleyin.">
+    <section class="slide" data-index="3" data-note="03:00–05:00 | İş deneyimimi HAVELSAN ve ETİYA başlıklarında, doğrudan direktörlükler, roller ve projeler üzerinden özetleyin.">
       <header class="s-head">
         <div class="kicker">SLAYT 3 · BEN KİMİM? (2/2)</div>
         <h1>İş Deneyimim &amp; Projelerim</h1>
@@ -533,48 +542,48 @@
         <div class="two-col">
           <div class="card">
             <div class="co-head">
-              <div class="co-logo hav">H</div>
+              <div class="co-logo-img"><img src="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBzdGFuZGFsb25lPSJubyI/Pgo8IURPQ1RZUEUgc3ZnIFBVQkxJQyAiLS8vVzNDLy9EVEQgU1ZHIDEuMC8vRU4iICJodHRwOi8vd3d3LnczLm9yZy9UUi8yMDAxL1JFQy1TVkctMjAwMTA5MDQvRFREL3N2ZzEwLmR0ZCI+CjxzdmcgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB4bWxuczp4bGluaz0iaHR0cDovL3d3dy53My5vcmcvMTk5OS94bGluayIgaWQ9ImJvZHlfMSIgd2lkdGg9IjMwMCIgaGVpZ2h0PSIyMjUiPgoKPGRlZnM+CiAgICAgICAgPGNsaXBQYXRoICBpZD0iMSI+CgogICAgICAgICAgICA8cGF0aCBjbGlwLXJ1bGU9ImV2ZW5vZGQiIHRyYW5zZm9ybT0ibWF0cml4KDIuMjU3Nzk0IDAgMCAyLjI1Nzc5NCAwIDEwNS41MDExKSIgIGQ9Ik0wIDBMNDUzLjU0IDBMNDUzLjU0IDI0Ni43TDAgMjQ2LjdMMCAweiIgLz4gICAgICAgIDwvY2xpcFBhdGg+CjwvZGVmcz4KCjxnIHRyYW5zZm9ybT0ibWF0cml4KDAuMjkyOTY4OCAwIDAgMC4yOTI5Njg4IDAgMCkiPgoJPGcgY2xpcC1wYXRoPSJ1cmwoIzEpIiA+CiAgICAgICAgPHBhdGggdHJhbnNmb3JtPSJtYXRyaXgoMi4yNTc3OTQgMCAwIDIuMjU3Nzk0IDAgMTA1LjUwMTEpIiAgZD0iTTI1MC42MiAxNDYuNzFDIDI0OC41MzI1IDE0Ni43MTE1IDI0Ni42ODIzIDE0NS4zNjYzIDI0Ni4wNCAxNDMuMzhMMjQ2LjA0IDE0My4zOEwyMzYuMzQgMTEzLjU0QyAyMzUuNzcxOCAxMTEuODk0OSAyMzYuMTM0NiAxMTAuMDcxMyAyMzcuMjg5MyAxMDguNzY4OUMgMjM4LjQ0MzkgMTA3LjQ2NjYgMjQwLjIxMDkgMTA2Ljg4NzkgMjQxLjkxMjIgMTA3LjI1NDlDIDI0My42MTM2IDEwNy42MjE4IDI0NC45ODQ5IDEwOC44Nzc1IDI0NS41IDExMC41NEwyNDUuNSAxMTAuNTRMMjU1LjIgMTQwLjM5QyAyNTUuNjgyMyAxNDEuODU1OSAyNTUuNDMwMyAxNDMuNDY0MyAyNTQuNTIyOSAxNDQuNzEyNkMgMjUzLjYxNTQgMTQ1Ljk2MDggMjUyLjE2MzIgMTQ2LjY5NjYgMjUwLjYyIDE0Ni42OSIgc3Ryb2tlPSJub25lIiBmaWxsPSIjQjgwQTJFIiBmaWxsLXJ1bGU9Im5vbnplcm8iIC8+CiAgICAgICAgPHBhdGggdHJhbnNmb3JtPSJtYXRyaXgoMi4yNTc3OTQgMCAwIDIuMjU3Nzk0IDAgMTA1LjUwMTEpIiAgZD0iTTIyNC42MyA2Ni43M0MgMjIyLjU0MjUgNjYuNzMxNDYgMjIwLjY5MjMgNjUuMzg2MjUgMjIwLjA1IDYzLjRMMjIwLjA1IDYzLjRMMjEwLjM1IDMzLjU2QyAyMDkuNTIxNiAzMS4wMjc3OCAyMTAuOTAyOCAyOC4zMDM0MyAyMTMuNDM1IDI3LjQ3NUMgMjE1Ljk2NzIgMjYuNjQ2NTggMjE4LjY5MTYgMjguMDI3NzggMjE5LjUyIDMwLjU2TDIxOS41MiAzMC41NkwyMjkuMjEgNjAuNDFDIDIyOS42OTIzIDYxLjg3NTkyIDIyOS40NDAzIDYzLjQ4NDMyIDIyOC41MzI5IDY0LjczMjU0QyAyMjcuNjI1NCA2NS45ODA3NyAyMjYuMTczMiA2Ni43MTY1NyAyMjQuNjMgNjYuNzEwMDEiIHN0cm9rZT0ibm9uZSIgZmlsbD0iI0I4MEEyRSIgZmlsbC1ydWxlPSJub256ZXJvIiAvPgogICAgICAgIDxwYXRoIHRyYW5zZm9ybT0ibWF0cml4KDIuMjU3Nzk0IDAgMCAyLjI1Nzc5NCAwIDEwNS41MDExKSIgIGQ9Ik0zMDguNzggNjIuMTlDIDMwOC4xNyA2MC4yOSAzMDYuNDEgNTguMDMgMzAxLjUzIDU4LjAzTDMwMS41MyA1OC4wM0wyNDkuODggNTguMDlDIDI0OC43MDI5IDU4LjEwMDY1IDI0Ny42NDk1IDU3LjM2MDg4IDI0Ny4yNiA1Ni4yNUwyNDcuMjYgNTYuMjVMMjMwIDMuMzNDIDIyOS4xNDA4IDAuODQyMzQzMyAyMjYuNDQ1IC0wLjQ5NjIxODIgMjIzLjk0MzkgMC4zMjI5Mjc1QyAyMjEuNDQyOCAxLjE0MjA3MyAyMjAuMDYxMSAzLjgxNjA0OSAyMjAuODQgNi4zM0wyMjAuODQgNi4zM0wyMzguMDQgNTkuMjVDIDIzOS42OTk2IDY0LjMwMzc0IDI0NC40MTA4IDY3LjcyNTMyIDI0OS43MyA2Ny43NEwyNDkuNzMgNjcuNzRMMjkyLjAzIDY3Ljc0TDI1Ny44MyA5Mi41MUMgMjUzLjUyODggOTUuNjQzODYgMjUxLjcyNiAxMDEuMTg1MyAyNTMuMzYgMTA2LjI1TDI1My4zNiAxMDYuMjVMMjcwLjU3IDE1OS4yNUMgMjcxLjM5ODQgMTYxLjc4MjIgMjc0LjEyMjcgMTYzLjE2MzQgMjc2LjY1NSAxNjIuMzM1QyAyNzkuMTg3MiAxNjEuNTA2NiAyODAuNTY4NCAxNTguNzgyMiAyNzkuNzQgMTU2LjI1TDI3OS43NCAxNTYuMjVMMjYyLjU1IDEwMy4zNkMgMjYyLjE3MyAxMDIuMjQ0IDI2Mi41NTE1IDEwMS4wMTE5IDI2My40OSAxMDAuM0wyNjMuNDkgMTAwLjNMMzA1LjM4IDY5LjkyMDAxQyAzMDguNDMgNjcuNzIwMDEgMzA5LjY3IDY0LjkyMDAxIDMwOC43OCA2Mi4xODAwMSIgc3Ryb2tlPSJub25lIiBmaWxsPSIjRTQwMDNBIiBmaWxsLXJ1bGU9Im5vbnplcm8iIC8+CiAgICAgICAgPHBhdGggdHJhbnNmb3JtPSJtYXRyaXgoMi4yNTc3OTQgMCAwIDIuMjU3Nzk0IDAgMTA1LjUwMTEpIiAgZD0iTTE3Ni4yOCAxNjJDIDE3NS4xMjAzIDE2Mi4wMDQzIDE3My45OTA0IDE2MS42MzI0IDE3My4wNiAxNjAuOTRDIDE3MC43NSAxNTkuMjYgMTcwLjA2IDE1Ni4yNSAxNzEuMjYgMTUyLjY3TDE3MS4yNiAxNTIuNjdMMTg3LjQgMTAzLjMyQyAxODcuNzQxOSAxMDIuMjA5MSAxODcuMzQwMSAxMDEuMDAzNiAxODYuNCAxMDAuMzJMMTg2LjQgMTAwLjMyTDE0NC40IDY5Ljk0QyAxNDAuNCA2Ny4wNyAxNDAuMzQgNjQuMjEgMTQwLjk1IDYyLjMxQyAxNDEuODQgNTkuNiAxNDQuNDkgNTguMDUgMTQ4LjI0IDU4LjA1TDE0OC4yNCA1OC4wNUwyMDUuNTkgNTguMTZDIDIwNy4zNjI2IDU4LjA3OTE5IDIwOS4wMzYyIDU4Ljk3ODg0IDIwOS45NDY3IDYwLjUwMTg5QyAyMTAuODU3MSA2Mi4wMjQ5NCAyMTAuODU3MSA2My45MjUwNiAyMDkuOTQ2NyA2NS40NDgxMUMgMjA5LjAzNjIgNjYuOTcxMTcgMjA3LjM2MjYgNjcuODcwODIgMjA1LjU5IDY3Ljc5TDIwNS41OSA2Ny43OUwxNTcuNzMgNjcuN0wxOTIuMSA5Mi41OEMgMTk2LjQxNjIgOTUuNzA3NSAxOTguMjIyIDEwMS4yNjIzIDE5Ni41NyAxMDYuMzNMMTk2LjU3IDEwNi4zM0wxODMuMzggMTQ2LjY1TDIyMiAxMTguNDNDIDIyNC4xNTEyIDExNi44NjE1IDIyNy4xNjY1IDExNy4zMzM5IDIyOC43MzUgMTE5LjQ4NUMgMjMwLjMwMzUgMTIxLjYzNjEgMjI5LjgzMTEgMTI0LjY1MTUgMjI3LjY4IDEyNi4yMkwyMjcuNjggMTI2LjIyTDE4MS4zOCAxNjBDIDE3OS45Mzg2IDE2MS4xOTY2IDE3OC4xNTA1IDE2MS44OTc4IDE3Ni4yOCAxNjIiIHN0cm9rZT0ibm9uZSIgZmlsbD0iIzhCMEMyMCIgZmlsbC1ydWxlPSJub256ZXJvIiAvPgogICAgICAgIDxwYXRoIHRyYW5zZm9ybT0ibWF0cml4KDIuMjU3Nzk0IDAgMCAyLjI1Nzc5NCAwIDEwNS41MDExKSIgIGQ9Ik0zNy4wNSAyNDYuMTFMNTAgMjQ2LjExTDUwIDE5MC43NUwzNy4wNSAxOTAuNzVMMzcuMDUgMjEyLjE5TDEyLjkyIDIxMi4xOUwxMi45MiAxOTAuNzVMMCAxOTAuNzVMMCAyNDYuMTFMMTIuOTIgMjQ2LjExTDEyLjkyIDIyMy4xMUwzNy4wNSAyMjMuMTFMMzcuMDUgMjQ2LjExek0xMTcuOTQgMjQ2LjExTDk3LjMyIDE5N0MgOTUuMjQgMTkyLjA4IDkyLjQzIDE5MC4xNiA4Ny4zMiAxOTAuMTZDIDgyLjIxIDE5MC4xNiA3OS40NiAxOTEuOTUgNzcuMzIgMTk3TDc3LjMyIDE5N0w1Ni43MSAyNDYuMTFMNzAuNDMgMjQ2LjExTDg3LjMyIDIwMy40MUwxMDQuMjEgMjQ2LjExek0xNTAuMTYgMjQwLjExTDE3MCAxOTAuNzVMMTU2IDE5MC43NUwxNDAuMzMgMjMzLjExTDEyNC42NyAxOTAuNzVMMTEwLjY3IDE5MC43NUwxMzAuNDkgMjQwLjA2QyAxMzIuMjYgMjQ0LjUzIDEzNS40OSAyNDYuNyAxNDAuMzUgMjQ2LjdDIDE0NS4yMSAyNDYuNyAxNDguNDUgMjQ0LjUzIDE1MC4yMiAyNDAuMDdNMTg1Ljk1IDI0Ni4wN0wyMjEuNzcgMjQ2LjA3TDIyMS43NyAyMzUuMkwxOTEuODcgMjM1LjJDIDE4OS43MyAyMzUuMiAxODkuNjcgMjM1LjE0IDE4OS42NyAyMzNMMTg5LjY3IDIzM0wxODkuNjcgMjIzLjMyTDIyMC42NyAyMjMuMzJMMjIwLjY3IDIxMi40MkwxODkuNjcgMjEyLjQyTDE4OS42NyAyMDMuODZDIDE4OS42NyAyMDEuNzIgMTg5LjczIDIwMS42NiAxOTEuODcgMjAxLjY2TDE5MS44NyAyMDEuNjZMMjIxLjQxIDIwMS42NkwyMjEuNDEgMTkwLjc1TDE4NS44OSAxOTAuNzVDIDE3OS44OSAxOTAuNzUgMTc2Ljc0IDE5My45OSAxNzYuNzQgMjAwLjEzTDE3Ni43NCAyMDAuMTNMMTc2Ljc0IDIzNi43M0MgMTc2Ljc0IDI0Mi44NiAxNzkuOTEgMjQ2LjExIDE4NS44OSAyNDYuMTFNMjQwIDI0Ni4xMUwyNzUuNiAyNDYuMTFMMjc1LjYgMjM1LjJMMjQ2IDIzNS4yQyAyNDMuODUgMjM1LjIgMjQzLjc5IDIzNS4xNCAyNDMuNzkgMjMzTDI0My43OSAyMzNMMjQzLjc5IDE5MC43NUwyMzAuODUgMTkwLjc1TDIzMC44NSAyMzYuNzVDIDIzMC44NSAyNDIuODggMjM0LjAxIDI0Ni4xMyAyNDAgMjQ2LjEzTTI5My4yOCAyMDdDIDI5My4xMjYzIDIwNS4wODQxIDI5NC4wNTY1IDIwMy4yNDMgMjk1LjY5IDIwMi4yM0MgMjk2Ljg4IDIwMS42NCAyOTguNjkgMjAxLjQ3IDMwMy42OSAyMDEuNDdMMzAzLjY5IDIwMS40N0wzMjYuMTYgMjAxLjQ3TDMyNi4xNiAxOTAuNzdMMzAxLjA5IDE5MC43N0MgMjk0LjQ2IDE5MC43NyAyOTEuNDcgMTkxLjEgMjg4Ljc3IDE5Mi4xMUMgMjgzLjIyIDE5NC4yMSAyNzkuNDkgMjAwLjMzIDI3OS40OSAyMDcuMzJDIDI3OS4zOTkzIDIxMi4xNTYyIDI4MS40NjY1IDIxNi43ODE2IDI4NS4xMyAyMTkuOTRDIDI4Ny45OSAyMjIuMjkgMjkyLjMxIDIyMy4zOSAyOTguNzMgMjIzLjM5TDI5OC43MyAyMjMuMzlMMzA2LjQ0IDIyMy4zOUMgMzA5LjE0IDIyMy4zOSAzMTEuMTQgMjIzLjczIDMxMi4yNSAyMjQuMzlDIDMxNC4xODg3IDIyNS40MTIzIDMxNS4zNzU5IDIyNy40NDkzIDMxNS4zMSAyMjkuNjRDIDMxNS40MDIyIDIzMS41NjE5IDMxNC4zODM0IDIzMy4zNjYzIDMxMi42OSAyMzQuMjhDIDMxMS40NCAyMzUuMDkgMzA5LjIzIDIzNS40MiAzMDUuMDYgMjM1LjQyTDMwNS4wNiAyMzUuNDJMMjgyLjA2IDIzNS40MkwyODIuMDYgMjQ2LjEyTDMwNy41NiAyNDYuMTJDIDMxNi4wOCAyNDYuMTIgMzE5LjU2IDI0NS41MyAzMjIuNDMgMjQzLjU4QyAzMjYuNTggMjQwLjcgMzI5LjE2IDIzNS4zNiAzMjkuMTYgMjI5LjY0QyAzMjkuMTYgMjI0LjU1IDMyNy4zNyAyMTkuNTggMzI0LjYgMjE2Ljk4QyAzMjEuMzEgMjEzLjg1IDMxNy4xMSAyMTIuNjggMzA5LjEgMjEyLjY4TDMwOS4xIDIxMi42OEwzMDIuNjkgMjEyLjY4QyAyOTguNjkgMjEyLjY4IDI5Ni44NiAyMTIuMzkgMjk1LjQ4IDIxMS41NUMgMjk0LjAxOTggMjEwLjQ5OTQgMjkzLjE4MjYgMjA4Ljc4NzYgMjkzLjI1IDIwNi45OUwyOTMuMjUgMjA2Ljk5TDM3OS43MiAyNDYuMTJMMzkzLjQ0IDI0Ni4xMkwzNzIuODYgMTk3QyAzNzAuNzcgMTkyLjA4IDM2Ny45NyAxOTAuMTYgMzYyLjg2IDE5MC4xNkMgMzU3Ljc1IDE5MC4xNiAzNTUgMTkxLjk1IDM1Mi44NiAxOTdMMzUyLjg2IDE5N0wzMzIuMjUgMjQ2LjEyTDM0NiAyNDYuMTJMMzYyLjg5IDIwMy40MkwzNzkuNzggMjQ2LjEyek00NTMuNTcgMjM3Ljc5TDQ1My41NyAxOTAuNzlMNDQwLjkyIDE5MC43OUw0NDAuOTIgMjI4Ljc5TDQxOS41NSAxOTVDIDQxNy41NSAxOTEuNyA0MTQuNDggMTkwLjE2IDQwOS45NSAxOTAuMTZDIDQwNC4wOCAxOTAuMTYgNDAwLjQzIDE5My40NyA0MDAuNDMgMTk4Ljc5TDQwMC40MyAxOTguNzlMNDAwLjQzIDI0Ni4xMkw0MTMuMDUgMjQ2LjEyTDQxMy4wNSAyMDcuNjlMNDM0LjUxIDI0MS41OEMgNDM3LjM4IDI0Ni4xMiA0NDEuMjIgMjQ2LjcgNDQ0LjI0IDI0Ni43QyA0NDkuOTggMjQ2LjcgNDUzLjU0IDI0My4yOCA0NTMuNTQgMjM3Ljc4IiBzdHJva2U9Im5vbmUiIGZpbGw9IiMxMTNCNkEiIGZpbGwtcnVsZT0ibm9uemVybyIgLz4KCTwvZz4KPC9nPgo8L3N2Zz4=" alt="HAVELSAN" /></div>
               <div>
                 <h3 style="margin:0">HAVELSAN A.Ş.</h3>
-                <div class="muted">2021–2023 · Ankara · Savunma &amp; Kamu Dijital Dönüşüm</div>
+                <div class="muted">2021–2023 · Ankara</div>
               </div>
             </div>
             <div class="role-pills">
               <div class="role-pill"><span><strong>İş Geliştirme Direktörlüğü</strong></span><span class="chip cyan-c">Çözüm Mühendisliği</span></div>
               <div class="role-pill"><span><strong>Proje Gözetleme Ofisi</strong></span><span class="chip">PMO</span></div>
-              <div class="role-pill"><span><strong>İş Süreçleri Mühendisi</strong></span><span class="chip amber-c">CMMI Seviye 3</span></div>
+              <div class="role-pill"><span><strong>Mühendislik Direktörlüğü</strong></span><span class="chip amber-c">İş Süreçleri Müh. · CMMI L3</span></div>
             </div>
-            <div class="card-tag">ÖNE ÇIKAN PROJELERİM</div>
+            <div class="card-tag">PROJELERİM</div>
             <div class="proj-grid-2">
               <div class="proj-tile">
-                <strong>Hazine &amp; Maliye Platformu</strong>
-                <span class="m-badge">4,5M+ Kullanıcı · 10+ Modül</span><br>Gereksinim, süreç &amp; SRS analizi
+                <strong>Hazine &amp; Maliye Bakanlığı Kamu Personeli Bordro Dönüşüm Projesi</strong>
+                <span class="m-badge">4,5M+ Kullanıcı · 10+ Modül</span>
               </div>
               <div class="proj-tile">
-                <strong>KOVAN ERP İK / Bordro</strong>
-                <span class="m-badge">5.000+ Çalışan</span><br>Kurumsal ERP bordro uyarlama
+                <strong>KOVAN ERP</strong>
+                <span class="m-badge">5.000+ Çalışan · İK / Bordro</span>
               </div>
             </div>
           </div>
 
           <div class="card good">
             <div class="co-head">
-              <div class="co-logo eti">E</div>
+              <div class="co-logo-img"><img src="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyBpZD0ibG9nb3NhbmR0eXBlc19jb20iIGRhdGEtbmFtZT0ibG9nb3NhbmR0eXBlcyBjb20iIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDE1MCAxNTAiPgogIDxkZWZzPgogICAgPHN0eWxlPgogICAgICAuY2xzLTEsIC5jbHMtMiwgLmNscy0zIHsKICAgICAgICBmaWxsOiAjZjU4MjIwOwogICAgICB9CgogICAgICAuY2xzLTIgewogICAgICAgIG9wYWNpdHk6IC42OwogICAgICB9CgogICAgICAuY2xzLTIsIC5jbHMtMyB7CiAgICAgICAgaXNvbGF0aW9uOiBpc29sYXRlOwogICAgICB9CgogICAgICAuY2xzLTQgewogICAgICAgIGZpbGw6IG5vbmU7CiAgICAgIH0KCiAgICAgIC5jbHMtMyB7CiAgICAgICAgb3BhY2l0eTogLjM7CiAgICAgIH0KICAgIDwvc3R5bGU+CiAgPC9kZWZzPgogIDxwYXRoIGNsYXNzPSJjbHMtNCIgZD0iTTAsMEgxNTBWMTUwSDBWMFoiLz4KICA8cmVjdCBjbGFzcz0iY2xzLTEiIHg9IjkwLjI5IiB5PSIxMi41NyIgd2lkdGg9IjMxLjg4IiBoZWlnaHQ9IjI1LjkyIi8+CiAgPHJlY3QgY2xhc3M9ImNscy0xIiB4PSI5MC4yOSIgeT0iNjEuNjEiIHdpZHRoPSIzMS44OCIgaGVpZ2h0PSIyNS45MiIvPgogIDxyZWN0IGNsYXNzPSJjbHMtMSIgeD0iOTAuMjkiIHk9IjExMS40MyIgd2lkdGg9IjMxLjg4IiBoZWlnaHQ9IjI1LjkyIi8+CiAgPHJlY3QgY2xhc3M9ImNscy0yIiB4PSI1OC4zOCIgeT0iMTExLjQzIiB3aWR0aD0iMzUiIGhlaWdodD0iMjUuOTIiLz4KICA8cmVjdCBjbGFzcz0iY2xzLTIiIHg9IjU4LjM4IiB5PSI2MS42MSIgd2lkdGg9IjM1IiBoZWlnaHQ9IjI1LjkyIi8+CiAgPHBhdGggY2xhc3M9ImNscy0zIiBkPSJNMjYuNDksODcuNTRoMzEuODh2NDkuODJIMjYuNDl2LTQ5LjgyWiIvPgo8L3N2Zz4=" alt="ETİYA" /></div>
               <div>
                 <h3 style="margin:0">ETİYA A.Ş.</h3>
-                <div class="muted">2023–Günümüz · Ankara · Telekom BSS &amp; YZ Ürün Yönetimi</div>
+                <div class="muted">2023–Günümüz · Ürün Geliştirme Direktörlüğü</div>
               </div>
             </div>
             <div class="role-pills">
-              <div class="role-pill"><span><strong>Loyalty Ürünü</strong></span><span class="chip green-c">7 Mikroservis · Open API</span></div>
-              <div class="role-pill"><span><strong>YZ Hackathon (RAG Chatbot)</strong></span><span class="chip amber-c">1. / 40 Takım · +%35 Verim</span></div>
-              <div class="role-pill"><span><strong>Sipariş Altyapısı (OMS)</strong></span><span class="chip cyan-c">5 Proje · 2 Canlı</span></div>
+              <div class="role-pill"><span><strong>Loyalty Ürünü</strong></span><span class="chip">İş Analisti</span></div>
+              <div class="role-pill"><span><strong>Loyalty Ürünü</strong></span><span class="chip green-c">Product Owner · 7 Mikroservis</span></div>
+              <div class="role-pill"><span><strong>Sipariş Yönetimi (OMS)</strong></span><span class="chip cyan-c">Sistem Mimarı &amp; Ürün Sahibi</span></div>
             </div>
             <div class="card-tag" style="color:var(--green)">YAPTIĞIM PROJELER</div>
             <div class="proj-grid-2">
-              <div class="proj-tile"><strong>DBeaver-MM</strong><span class="m-badge">50 Kullanıcı</span> · İç veritabanı aracı</div>
-              <div class="proj-tile"><strong>TuvAI (Ar-Ge)</strong><span class="m-badge">On-Premise LLM</span> · Lisans bağımsız</div>
-              <div class="proj-tile"><strong>NexusOS</strong><span class="m-badge">Moonshot Ödülü</span> · TM Forum Catalyst</div>
+              <div class="proj-tile"><strong>Hackathon &amp; Catalyst (2×)</strong><span class="m-badge">Moonshot Award &amp; 2.lik</span> · YZ Hackathon 1.lik</div>
+              <div class="proj-tile"><strong>DBeaver-MM &amp; TuvAI</strong><span class="m-badge">50 Kullanıcı</span> · On-Premise LLM Ar-Ge</div>
+              <div class="proj-tile"><strong>NexusOS</strong><span class="m-badge">TM Forum Catalyst</span> · Ar-Ge projesi</div>
               <div class="proj-tile"><strong>adımadım</strong><span class="m-badge">Ses → Kılavuz</span> · Dokümantasyon aracı</div>
             </div>
           </div>
@@ -589,7 +598,7 @@
     <section class="slide" data-index="4" data-note="05:00–06:30 | ETİYA'yı kısaca tanıtın: Türkiye'den doğup 3 kıtada 7 ülkeye yayılan, Gartner 2026 Visionary seçilen YZ-odaklı global telekom BSS yazılım şirketi.">
       <header class="s-head">
         <div class="kicker">SLAYT 4 · KURUMSAL TANITIM</div>
-        <h1>ETİYA Kimdir?</h1>
+        <div style="display:flex;align-items:center;gap:18px"><div class="co-logo-img"><img src="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyBpZD0ibG9nb3NhbmR0eXBlc19jb20iIGRhdGEtbmFtZT0ibG9nb3NhbmR0eXBlcyBjb20iIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDE1MCAxNTAiPgogIDxkZWZzPgogICAgPHN0eWxlPgogICAgICAuY2xzLTEsIC5jbHMtMiwgLmNscy0zIHsKICAgICAgICBmaWxsOiAjZjU4MjIwOwogICAgICB9CgogICAgICAuY2xzLTIgewogICAgICAgIG9wYWNpdHk6IC42OwogICAgICB9CgogICAgICAuY2xzLTIsIC5jbHMtMyB7CiAgICAgICAgaXNvbGF0aW9uOiBpc29sYXRlOwogICAgICB9CgogICAgICAuY2xzLTQgewogICAgICAgIGZpbGw6IG5vbmU7CiAgICAgIH0KCiAgICAgIC5jbHMtMyB7CiAgICAgICAgb3BhY2l0eTogLjM7CiAgICAgIH0KICAgIDwvc3R5bGU+CiAgPC9kZWZzPgogIDxwYXRoIGNsYXNzPSJjbHMtNCIgZD0iTTAsMEgxNTBWMTUwSDBWMFoiLz4KICA8cmVjdCBjbGFzcz0iY2xzLTEiIHg9IjkwLjI5IiB5PSIxMi41NyIgd2lkdGg9IjMxLjg4IiBoZWlnaHQ9IjI1LjkyIi8+CiAgPHJlY3QgY2xhc3M9ImNscy0xIiB4PSI5MC4yOSIgeT0iNjEuNjEiIHdpZHRoPSIzMS44OCIgaGVpZ2h0PSIyNS45MiIvPgogIDxyZWN0IGNsYXNzPSJjbHMtMSIgeD0iOTAuMjkiIHk9IjExMS40MyIgd2lkdGg9IjMxLjg4IiBoZWlnaHQ9IjI1LjkyIi8+CiAgPHJlY3QgY2xhc3M9ImNscy0yIiB4PSI1OC4zOCIgeT0iMTExLjQzIiB3aWR0aD0iMzUiIGhlaWdodD0iMjUuOTIiLz4KICA8cmVjdCBjbGFzcz0iY2xzLTIiIHg9IjU4LjM4IiB5PSI2MS42MSIgd2lkdGg9IjM1IiBoZWlnaHQ9IjI1LjkyIi8+CiAgPHBhdGggY2xhc3M9ImNscy0zIiBkPSJNMjYuNDksODcuNTRoMzEuODh2NDkuODJIMjYuNDl2LTQ5LjgyWiIvPgo8L3N2Zz4=" alt="ETİYA" /></div><h1>ETİYA Kimdir?</h1></div>
       </header>
       <main class="s-body">
         <div class="etiya-kpis">
@@ -1319,6 +1328,8 @@
 <div class="hud">
   <button onclick="go(-1)" title="Önceki (←)">←</button>
   <button onclick="go(1)" title="Sonraki (→)">→</button>
+  <button onclick="scaleFont(-0.08)" title="Yazıyı Küçült (-)">A-</button>
+  <button onclick="scaleFont(0.08)" title="Yazıyı Büyüt (+)">A+</button>
   <button onclick="toggleNotes()" title="Konuşmacı Notu (N)">Not (N)</button>
   <button onclick="toggleFS()" title="Tam Ekran (F)">Tam Ekran (F)</button>
   <button onclick="window.print()" title="PDF Olarak Kaydet">PDF</button>
@@ -1333,6 +1344,8 @@
     document.getElementById('notes').innerHTML = '<strong>Konuşmacı Notu (' + (cur + 1) + '/' + slides.length + '):</strong> ' + slides[cur].dataset.note;
   }
   function go(d) { show(cur + d); }
+  let fScale = 1.0;
+  function scaleFont(d) { fScale = Math.max(0.75, Math.min(1.4, +(fScale + d).toFixed(2))); document.documentElement.style.setProperty("--font-scale", fScale); }
   function toggleNotes() { document.getElementById('notes').classList.toggle('open'); }
   function toggleFS() {
     if (!document.fullscreenElement) document.documentElement.requestFullscreen();
@@ -1343,6 +1356,8 @@
     else if (e.key === 'ArrowLeft' || e.key === 'PageUp') { e.preventDefault(); go(-1); }
     else if (e.key === 'n' || e.key === 'N') toggleNotes();
     else if (e.key === 'f' || e.key === 'F') toggleFS();
+    else if (e.key === '+' || e.key === '=') scaleFont(0.08);
+    else if (e.key === '-') scaleFont(-0.08);
   });
   show(0);
 </script>
