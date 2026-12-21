@@ -1,569 +1,1161 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ETİYA — Etkileşimli Ürün Ofisi Demosu (Eskiden vs. Şimdi)</title>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>ETİYA Ürün Ofisi — Eskiden vs. Şimdi (Canlı Etkileşimli Demo)</title>
 <style>
   :root {
-    --bg: #080c17;
-    --bar: #111728;
-    --border: rgba(148, 163, 184, 0.24);
+    --bg: #0b1020;
+    --panel: #11182d;
+    --line: rgba(148,163,184,0.22);
     --text: #f8fafc;
-    --muted: #cbd5e1;
-    --cyan: #00B5CB;
-    --green: #34d399;
-    --amber: #fbbf24;
-    --red: #f87171;
+    --muted: #94a3b8;
+    --amber: #f59e0b;
+    --cyan: #22d3ee;
+    --green: #10b981;
+    --purple: #a78bfa;
+    --blue: #3b82f6;
+    --rose: #f43f5e;
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  body {
-    font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif;
-    background: var(--bg);
-    color: var(--text);
-    height: 100vh;
-    width: 100vw;
-    overflow: hidden;
-    display: flex;
-    flex-direction: column;
+  html, body {
+    height: 100%; width: 100%; overflow: hidden;
+    background: var(--bg); color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    user-select: none;
   }
-  /* Top Control Bar */
-  .topbar {
-    height: 58px;
-    background: var(--bar);
-    border-bottom: 1px solid var(--border);
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 0 22px;
-    gap: 14px;
-    flex-shrink: 0;
-  }
-  .brand { display: flex; align-items: center; gap: 10px; }
-  .dots { display: flex; gap: 6px; }
-  .dot { width: 12px; height: 12px; border-radius: 50%; }
-  .dot.r { background: #ef4444; } .dot.y { background: #f59e0b; } .dot.g { background: #22c55e; }
-  .win-title { font-size: 15px; letter-spacing: 1.6px; font-weight: 800; color: #e2e8f0; }
 
-  .mode-tabs {
-    display: flex; gap: 8px; background: #070b14; padding: 4px;
-    border-radius: 11px; border: 1px solid var(--border);
+  .app {
+    display: grid;
+    grid-template-rows: auto auto 1fr auto;
+    height: 100vh; width: 100vw;
+  }
+
+  /* TOP HEADER */
+  .topbar {
+    display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    padding: 8px 18px;
+    background: #0d1428;
+    border-bottom: 1px solid var(--line);
+    flex-wrap: wrap;
+  }
+  .brand {
+    display: flex; align-items: center; gap: 10px;
+    font-weight: 800; font-size: 16px; letter-spacing: 0.04em;
+  }
+  .brand .dot {
+    width: 10px; height: 10px; border-radius: 50%;
+    background: var(--cyan); box-shadow: 0 0 12px var(--cyan);
+  }
+  .brand .sub {
+    color: var(--muted); font-weight: 500; font-size: 13px; letter-spacing: 0;
+  }
+
+  .mode-switch {
+    display: inline-flex; background: rgba(255,255,255,0.05);
+    border: 1px solid var(--line); border-radius: 999px; padding: 3px; gap: 4px;
   }
   .mode-btn {
-    border: 1px solid transparent; background: transparent; color: var(--muted);
-    padding: 8px 18px; border-radius: 8px; font-size: 15.5px; font-weight: 800;
-    cursor: pointer; transition: all 0.2s;
+    border: none; background: transparent; color: var(--muted);
+    padding: 7px 18px; border-radius: 999px;
+    font-size: 14px; font-weight: 800; cursor: pointer;
+    transition: all 0.2s ease;
   }
-  .mode-btn.active.old { background: rgba(248,113,113,0.22); color: #fecaca; border-color: rgba(248,113,113,0.55); }
-  .mode-btn.active.now { background: rgba(0,181,203,0.22); color: #67e8f9; border-color: rgba(0,181,203,0.65); }
-
-  .ctrls { display: flex; gap: 8px; align-items: center; }
-  .btn {
-    background: #1a233a; color: #fff; border: 1px solid var(--border);
-    border-radius: 8px; padding: 8px 14px; font-size: 14.5px; font-weight: 800;
-    cursor: pointer;
+  .mode-btn.active-old {
+    background: linear-gradient(135deg, #f59e0b, #ea580c);
+    color: #0b1020; box-shadow: 0 4px 16px rgba(245,158,11,0.35);
   }
-  .btn:hover { border-color: var(--cyan); }
-  .btn.primary { background: linear-gradient(90deg, #00B5CB, #34d399); color: #051120; border: none; }
+  .mode-btn.active-now {
+    background: linear-gradient(135deg, #22d3ee, #3b82f6);
+    color: #0b1020; box-shadow: 0 4px 16px rgba(34,211,238,0.35);
+  }
 
-  /* Fullscreen Office Stage (NO right sidebar!) */
+  .controls {
+    display: flex; align-items: center; gap: 6px;
+  }
+  .ctrl-btn {
+    background: rgba(255,255,255,0.07); color: var(--text);
+    border: 1px solid var(--line); border-radius: 8px;
+    padding: 6px 12px; font-size: 13px; font-weight: 700;
+    cursor: pointer; transition: all 0.15s ease;
+  }
+  .ctrl-btn:hover { background: rgba(255,255,255,0.16); border-color: rgba(255,255,255,0.35); }
+  .ctrl-btn.primary {
+    background: rgba(34,211,238,0.16); border-color: rgba(34,211,238,0.45); color: #67e8f9;
+  }
+
+  /* NEXUSOS-STYLE TIMELINE SCRUBBER BAR */
+  .timeline-bar {
+    display: flex; align-items: center; gap: 14px;
+    padding: 6px 18px;
+    background: #0f172e;
+    border-bottom: 1px solid var(--line);
+  }
+  .scrubber {
+    -webkit-appearance: none; appearance: none;
+    flex: 1; height: 8px; border-radius: 999px;
+    background: rgba(255,255,255,0.12); outline: none; cursor: pointer;
+  }
+  .scrubber::-webkit-slider-thumb {
+    -webkit-appearance: none; appearance: none;
+    width: 18px; height: 18px; border-radius: 50%;
+    background: #fff; border: 3px solid var(--cyan);
+    box-shadow: 0 0 12px rgba(34,211,238,0.65); cursor: pointer;
+  }
+  body.mode-old .scrubber::-webkit-slider-thumb {
+    border-color: var(--amber); box-shadow: 0 0 12px rgba(245,158,11,0.65);
+  }
+  .time-readout {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 13px; font-weight: 700; color: #cbd5e1;
+    min-width: 96px; text-align: right;
+  }
+
+  /* FULLSCREEN OFFICE STAGE */
   .stage-wrap {
-    flex: 1;
-    min-height: 0;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: #0c1021;
-    padding: 10px 18px;
     position: relative;
+    display: flex; align-items: center; justify-content: center;
+    overflow: hidden; background: var(--bg);
+    padding: 4px 12px;
   }
-  .stage {
+  .office-frame {
     position: relative;
-    height: 100%;
-    max-width: 100%;
+    width: min(98vw, calc((100vh - 205px) * 16 / 9));
     aspect-ratio: 16 / 9;
     border-radius: 14px;
     overflow: hidden;
-    box-shadow: 0 20px 56px rgba(0,0,0,0.65);
     border: 1px solid rgba(148,163,184,0.2);
+    box-shadow: 0 20px 60px rgba(0,0,0,0.65);
+    background: var(--bg);
   }
   .office-img {
     position: absolute; inset: 0; width: 100%; height: 100%;
-    object-fit: cover; transition: opacity 0.45s ease;
-  }
-  .office-img.hidden { opacity: 0; }
-
-  /* Subtle glowing active room pad */
-  .room-glow {
-    position: absolute;
-    width: 11%; aspect-ratio: 1 / 1;
-    transform: translate(-50%, -50%);
-    border-radius: 50%;
-    background: radial-gradient(circle, rgba(0,181,203,0.38) 0%, rgba(0,181,203,0) 72%);
-    border: 2.5px dashed rgba(103,232,249,0.85);
+    object-fit: cover; display: block;
     pointer-events: none;
-    transition: left 0.55s ease, top 0.55s ease, border-color 0.3s;
-    z-index: 3;
   }
 
-  /* Moving Character & Robot Sprites */
+  /* AI DESK HOLOGRAM OVERLAY (ONLY IN ŞİMDİ MODE) */
+  .ai-desk-glow {
+    position: absolute;
+    left: 49.5%; top: 30.5%;
+    width: 9%; height: 11%;
+    transform: translate(-50%, -50%);
+    background: radial-gradient(circle, rgba(34,211,238,0.42) 0%, rgba(59,130,246,0.12) 55%, transparent 75%);
+    border-radius: 50%;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    z-index: 150;
+  }
+  body.mode-now .ai-desk-glow { opacity: 1; animation: holoPulse 2s ease-in-out infinite; }
+  @keyframes holoPulse {
+    0%, 100% { transform: translate(-50%, -50%) scale(0.95); opacity: 0.7; }
+    50% { transform: translate(-50%, -50%) scale(1.15); opacity: 1; }
+  }
+
+  /* ROUTE LINE SVG */
+  .route-svg {
+    position: absolute; inset: 0; width: 100%; height: 100%;
+    pointer-events: none; z-index: 120;
+  }
+
+  /* FULL-BODY ANIMATED CHARACTER SPRITES */
   .actor {
     position: absolute;
-    transform: translate(-50%, -65%);
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    pointer-events: none;
-    z-index: 8;
-    transition: left 1.15s cubic-bezier(.4, 0, .2, 1), top 1.15s cubic-bezier(.4, 0, .2, 1), opacity 0.35s;
+    transform: translate(-50%, -90%);
+    cursor: pointer;
+    will-change: left, top;
+    transition: opacity 0.35s ease, filter 0.2s ease;
   }
-  .actor.hidden { opacity: 0; transform: translate(-50%, -65%) scale(0.7); }
-  .actor.walking .sprite-body { animation: hop 0.32s infinite alternate ease-in-out; }
-  .actor.working .sprite-body { animation: workPulse 0.7s infinite alternate ease-in-out; }
-  @keyframes hop {
-    from { transform: translateY(0px); }
-    to   { transform: translateY(-7px); }
-  }
-  @keyframes workPulse {
-    from { transform: scale(1); }
-    to   { transform: scale(1.08); }
-  }
-  .sprite-body {
-    width: 54px; height: 54px;
-    border-radius: 50%;
-    display: flex; align-items: center; justify-content: center;
-    font-size: 28px;
-    background: #0f172a;
-    border: 3.5px solid #fff;
-    box-shadow: 0 8px 20px rgba(0,0,0,0.65);
+  .actor:hover { filter: brightness(1.14) drop-shadow(0 0 10px rgba(255,255,255,0.45)); }
+  .actor.selected .char-ring { opacity: 1; }
+  .actor.hidden-actor { opacity: 0; pointer-events: none; }
+
+  .actor-inner {
     position: relative;
+    display: flex; flex-direction: column; align-items: center;
   }
-  .actor.robot .sprite-body {
-    background: linear-gradient(135deg, #0e2a47, #083344);
-    border-color: #fbbf24;
-    box-shadow: 0 0 24px rgba(251, 191, 36, 0.85);
-  }
-  .actor-tag {
-    margin-top: 3px;
-    background: rgba(9, 14, 28, 0.92);
-    color: #fff;
-    font-size: 12.5px;
-    font-weight: 900;
-    padding: 2px 9px;
-    border-radius: 999px;
-    border: 1.5px solid rgba(255,255,255,0.35);
-    white-space: nowrap;
-  }
-  .carry-badge {
-    position: absolute;
-    top: -14px;
-    right: -18px;
-    background: #ffffff;
-    color: #0f172a;
-    font-size: 12px;
-    font-weight: 900;
-    padding: 2px 7px;
-    border-radius: 999px;
-    border: 2px solid #00B5CB;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.45);
-    white-space: nowrap;
-    display: none;
-  }
-  .carry-badge.show { display: block; }
 
-  /* Coffee Corner Label (subtle indicator when Miraç visits!) */
-  .coffee-pin {
-    position: absolute;
-    left: 40%; top: 20%;
-    transform: translate(-50%, -50%);
-    background: rgba(251, 191, 36, 0.95);
-    color: #090e1a;
-    font-size: 13px;
-    font-weight: 900;
-    padding: 4px 11px;
-    border-radius: 999px;
-    box-shadow: 0 0 18px rgba(251,191,36,0.75);
-    z-index: 9;
-    opacity: 0;
-    transition: opacity 0.3s;
+  .char-tag {
+    position: absolute; top: -22px; left: 50%; transform: translateX(-50%);
+    padding: 2px 9px; border-radius: 999px;
+    font-size: 11px; font-weight: 800; letter-spacing: 0.02em;
+    white-space: nowrap; color: #0b1020;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.6);
+    border: 1.5px solid rgba(255,255,255,0.55);
     pointer-events: none;
   }
-  .coffee-pin.show { opacity: 1; }
 
-  /* Bottom Dock (Caption + Step Pills — COMPLETELY OUTSIDE the office!) */
-  .dock {
-    background: var(--bar);
-    border-top: 1px solid var(--border);
-    padding: 12px 24px 14px;
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-    flex-shrink: 0;
+  .char-item {
+    position: absolute; top: -44px; left: 50%; transform: translateX(-50%);
+    padding: 2px 8px; border-radius: 6px;
+    font-size: 11px; font-weight: 800; white-space: nowrap;
+    background: rgba(11,16,32,0.92); color: #f8fafc;
+    border: 1.5px solid var(--amber);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.65);
+    opacity: 0; transition: opacity 0.2s ease;
+    pointer-events: none;
+  }
+  .actor.has-item .char-item { opacity: 1; }
+  body.mode-now .char-item { border-color: var(--cyan); color: #cffafe; }
+  .actor.drinking .char-item { border-color: #f59e0b; color: #fef3c7; }
+
+  .sprite-wrap {
+    width: clamp(40px, 4.3vw, 62px);
+    height: clamp(54px, 5.8vw, 84px);
+    position: relative;
+    transform-origin: bottom center;
+  }
+  .actor.facing-left .sprite-svg { transform: scaleX(-1); }
+  .sprite-svg {
+    width: 100%; height: 100%; overflow: visible;
+    filter: drop-shadow(0 5px 5px rgba(0,0,0,0.55));
+    transition: transform 0.12s ease;
+  }
+
+  /* Active ring under feet */
+  .char-ring {
+    position: absolute; bottom: -2px; left: 50%;
+    width: 44px; height: 16px;
+    transform: translateX(-50%);
+    border-radius: 50%;
+    border: 2.5px solid var(--amber);
+    box-shadow: 0 0 14px var(--amber);
+    opacity: 0; pointer-events: none;
+    transition: opacity 0.25s ease;
+  }
+  body.mode-now .char-ring { border-color: var(--cyan); box-shadow: 0 0 14px var(--cyan); }
+  .actor.working .char-ring { opacity: 0.95; animation: ringPulse 1.2s ease-in-out infinite; }
+  @keyframes ringPulse {
+    0%, 100% { transform: translateX(-50%) scale(0.92); opacity: 0.7; }
+    50% { transform: translateX(-50%) scale(1.16); opacity: 1; }
+  }
+
+  /* WALKING STRIDE ANIMATION (REAL LEGS & BODY BOB!) */
+  .actor.walking .sprite-wrap {
+    animation: walkBob 0.34s ease-in-out infinite;
+  }
+  .actor.walking .leg-l {
+    transform-box: fill-box; transform-origin: top center;
+    animation: swingL 0.34s ease-in-out infinite;
+  }
+  .actor.walking .leg-r {
+    transform-box: fill-box; transform-origin: top center;
+    animation: swingR 0.34s ease-in-out infinite;
+  }
+  .actor.walking .arm-l {
+    transform-box: fill-box; transform-origin: top center;
+    animation: swingR 0.34s ease-in-out infinite;
+  }
+  .actor.walking .arm-r {
+    transform-box: fill-box; transform-origin: top center;
+    animation: swingL 0.34s ease-in-out infinite;
+  }
+  @keyframes walkBob {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-4px); }
+  }
+  @keyframes swingL {
+    0%, 100% { transform: rotate(-22deg); }
+    50% { transform: rotate(22deg); }
+  }
+  @keyframes swingR {
+    0%, 100% { transform: rotate(22deg); }
+    50% { transform: rotate(-22deg); }
+  }
+
+  /* WORKING / TYPING MICRO-ANIMATION */
+  .actor.working:not(.walking) .sprite-wrap {
+    animation: workBounce 0.9s ease-in-out infinite;
+  }
+  @keyframes workBounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-2px); }
+  }
+
+  /* ROBOT HOVER ANIMATION */
+  .actor.robot .sprite-wrap {
+    animation: robotHover 1.4s ease-in-out infinite;
+  }
+  .actor.robot.walking .sprite-wrap {
+    animation: robotZoom 0.35s ease-in-out infinite;
+  }
+  @keyframes robotHover {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-5px); }
+  }
+  @keyframes robotZoom {
+    0%, 100% { transform: translateY(-2px) rotate(-3deg); }
+    50% { transform: translateY(-6px) rotate(3deg); }
+  }
+
+  /* COFFEE STEAM */
+  .coffee-cup-group { opacity: 0; transition: opacity 0.25s ease; }
+  .actor.drinking .coffee-cup-group { opacity: 1; }
+  .actor.drinking .steam-path { animation: steamRise 1.2s ease-in-out infinite; }
+  @keyframes steamRise {
+    0% { transform: translateY(2px); opacity: 0.2; }
+    50% { transform: translateY(-3px); opacity: 0.95; }
+    100% { transform: translateY(-6px); opacity: 0.1; }
+  }
+
+  /* HELD DOC */
+  .doc-group { opacity: 0; transition: opacity 0.2s ease; }
+  .actor.carrying-doc .doc-group { opacity: 1; }
+
+  /* BOTTOM DOCK (CLEAN — ZERO OVERLAY ON OFFICE) */
+  .bottom-dock {
+    background: #0d1428;
+    border-top: 1px solid var(--line);
+    padding: 10px 20px 12px;
+    display: flex; flex-direction: column; gap: 8px;
   }
   .caption-row {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 18px;
+    display: flex; align-items: center; gap: 14px; justify-content: space-between;
   }
-  .cap-left { display: flex; align-items: center; gap: 14px; flex: 1; }
-  .cap-badge {
-    font-size: 14px; font-weight: 900; padding: 6px 14px; border-radius: 9px;
-    color: #061326; background: var(--cyan); white-space: nowrap;
+  .caption-left {
+    display: flex; align-items: center; gap: 12px; min-width: 0; flex: 1;
   }
-  .cap-text {
-    font-size: 20px; font-weight: 700; color: #ffffff; line-height: 1.3;
+  .step-badge {
+    flex-shrink: 0;
+    padding: 5px 14px; border-radius: 999px;
+    font-size: 13px; font-weight: 900; letter-spacing: 0.04em;
+    background: rgba(245,158,11,0.18); color: #fcd34d;
+    border: 1px solid rgba(245,158,11,0.45);
   }
-  .cap-meta {
-    font-size: 15px; font-weight: 800; color: var(--amber); white-space: nowrap;
-    background: rgba(251,191,36,0.12); border: 1px solid rgba(251,191,36,0.4);
-    padding: 6px 14px; border-radius: 999px;
+  body.mode-now .step-badge {
+    background: rgba(34,211,238,0.18); color: #67e8f9;
+    border-color: rgba(34,211,238,0.45);
   }
-  /* Clickable interactive step pills */
-  .step-bar {
-    display: flex;
-    gap: 8px;
-    overflow-x: auto;
+  .caption-text {
+    font-size: clamp(15px, 1.4vw, 20px);
+    font-weight: 700; color: var(--text); line-height: 1.3;
+  }
+  .caption-text b { color: #fcd34d; }
+  body.mode-now .caption-text b { color: #67e8f9; }
+
+  .inspect-pill {
+    flex-shrink: 0;
+    background: rgba(255,255,255,0.06);
+    border: 1px solid var(--line);
+    border-radius: 10px; padding: 5px 12px;
+    font-size: 12.5px; color: #cbd5e1;
+    max-width: 340px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  }
+  .inspect-pill strong { color: #fff; }
+
+  .steps-nav {
+    display: flex; align-items: center; gap: 7px; flex-wrap: wrap;
   }
   .step-pill {
-    flex: 1;
-    background: #172138;
-    border: 1.5px solid var(--border);
-    color: var(--muted);
-    border-radius: 9px;
-    padding: 7px 10px;
-    font-size: 13.5px;
-    font-weight: 800;
-    cursor: pointer;
-    text-align: center;
-    transition: all 0.2s;
-    white-space: nowrap;
+    flex: 1; min-width: 115px;
+    display: flex; align-items: center; justify-content: center; gap: 6px;
+    padding: 7px 10px; border-radius: 9px;
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(148,163,184,0.2);
+    color: var(--muted); font-size: 13px; font-weight: 700;
+    cursor: pointer; transition: all 0.18s ease;
   }
-  .step-pill:hover { border-color: var(--cyan); color: #fff; }
+  .step-pill:hover { background: rgba(255,255,255,0.1); color: #fff; }
   .step-pill.active {
-    background: rgba(0,181,203,0.22);
-    border-color: var(--cyan);
-    color: #ffffff;
-    box-shadow: 0 0 12px rgba(0,181,203,0.35);
+    background: rgba(245,158,11,0.2); border-color: var(--amber); color: #fff;
   }
-  .step-pill.done { border-color: rgba(52,211,153,0.45); color: #6ee7b7; }
+  body.mode-now .step-pill.active {
+    background: rgba(34,211,238,0.2); border-color: var(--cyan); color: #fff;
+  }
+  .step-pill.done { border-color: rgba(16,185,129,0.4); color: #a7f3d0; }
 </style>
 </head>
-<body>
-  <div class="topbar">
+<body class="mode-old">
+<div class="app">
+
+  <!-- TOP BAR -->
+  <header class="topbar">
     <div class="brand">
-      <div class="dots"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span></div>
-      <span class="win-title">ETİYA · ÜRÜN OFİSİ DEMOSU</span>
+      <span class="dot"></span>
+      <span>ETİYA · ÜRÜN OFİSİ</span>
+      <span class="sub">Karaktere dokun · Zaman çizelgesini sürükle</span>
     </div>
 
-    <div class="mode-tabs">
-      <button class="mode-btn old active" id="btnOld" onclick="setMode('old')">1. ESKİDEN (Sıralı Devir)</button>
-      <button class="mode-btn now" id="btnNow" onclick="setMode('now')">2. ŞİMDİ (YZ Robotu + Kahve ☕)</button>
+    <div class="mode-switch">
+      <button id="btnOld" class="mode-btn active-old" onclick="setMode('old')">1 · ESKİDEN (Sıralı El Değiştirme)</button>
+      <button id="btnNow" class="mode-btn" onclick="setMode('now')">2 · ŞİMDİ (YZ Robotu + Kahve Molası)</button>
     </div>
 
-    <div class="ctrls">
-      <button class="btn" onclick="stepBy(-1)">← Önceki</button>
-      <button class="btn primary" id="playBtn" onclick="togglePlay()">⏸ Duraklat</button>
-      <button class="btn" onclick="stepBy(1)">Sonraki →</button>
-      <button class="btn" onclick="restart()">↺ Başa Al</button>
+    <div class="controls">
+      <button class="ctrl-btn" onclick="stepBy(-1)" title="Önceki Adım (←)">← Önceki</button>
+      <button id="btnPlay" class="ctrl-btn primary" onclick="togglePlay()" title="Oynat / Duraklat (Boşluk)">⏸ Duraklat</button>
+      <button class="ctrl-btn" onclick="stepBy(1)" title="Sonraki Adım (→)">Sonraki →</button>
+      <button id="btnSpeed" class="ctrl-btn" onclick="toggleSpeed()" title="Hız">1x</button>
+      <button class="ctrl-btn" onclick="restart()" title="Başa Al">↺</button>
     </div>
+  </header>
+
+  <!-- NEXUSOS-STYLE TIMELINE BAR -->
+  <div class="timeline-bar">
+    <input id="scrubber" class="scrubber" type="range" min="0" max="1000" value="0" />
+    <div id="timeReadout" class="time-readout">0:00 / 0:36</div>
   </div>
 
-  <!-- FULLSCREEN ISOMETRIC OFFICE STAGE (No bubbles on top, no right sidebar!) -->
-  <div class="stage-wrap">
-    <div class="stage" id="stage">
-      <img src="gorseller/ofis-eskiden.jpg" class="office-img" id="imgOld" alt="Ofis Eskiden">
-      <img src="gorseller/ofis-on-gosterim.jpg" class="office-img hidden" id="imgNow" alt="Ofis Şimdi">
-      <div class="room-glow" id="glow"></div>
-      <div class="coffee-pin" id="coffeePin">☕ Kahve Molası!</div>
-
-      <!-- Moving Actor Sprites -->
-      <div class="actor" id="actPM" style="left:23%;top:45%">
-        <div class="sprite-body" style="border-color:#a78bfa">👩‍💼<span class="carry-badge" id="carPM"></span></div>
-        <div class="actor-tag" style="border-color:#a78bfa">MKT / PM</div>
-      </div>
-
-      <div class="actor" id="actMirac" style="left:50%;top:48%">
-        <div class="sprite-body" style="border-color:#00B5CB">👨‍💻<span class="carry-badge" id="carMirac"></span></div>
-        <div class="actor-tag" style="border-color:#00B5CB">Miraç (PO)</div>
-      </div>
-
-      <div class="actor" id="actUX" style="left:33%;top:71%">
-        <div class="sprite-body" style="border-color:#f472b6">🎨<span class="carry-badge" id="carUX"></span></div>
-        <div class="actor-tag" style="border-color:#f472b6">UI/UX</div>
-      </div>
-
-      <div class="actor" id="actMimar" style="left:66%;top:31%">
-        <div class="sprite-body" style="border-color:#fb923c">🏛️<span class="carry-badge" id="carMimar"></span></div>
-        <div class="actor-tag" style="border-color:#fb923c">Mimar</div>
-      </div>
-
-      <div class="actor" id="actDev" style="left:79%;top:43%">
-        <div class="sprite-body" style="border-color:#34d399">⚙️<span class="carry-badge" id="carDev"></span></div>
-        <div class="actor-tag" style="border-color:#34d399">Developer</div>
-      </div>
-
-      <div class="actor" id="actProj" style="left:66%;top:71%">
-        <div class="sprite-body" style="border-color:#e2e8f0">🚀<span class="carry-badge" id="carProj"></span></div>
-        <div class="actor-tag" style="border-color:#e2e8f0">Projeler</div>
-      </div>
-
-      <!-- AI Robot Sprite (Only active in ŞİMDİ!) -->
-      <div class="actor robot hidden" id="actAI" style="left:54%;top:45%">
-        <div class="sprite-body">🤖<span class="carry-badge" id="carAI"></span></div>
-        <div class="actor-tag" style="border-color:#fbbf24;color:#fbbf24">YZ Robotu</div>
-      </div>
+  <!-- FULLSCREEN ISOMETRIC OFFICE -->
+  <main class="stage-wrap">
+    <div class="office-frame" id="officeFrame">
+      <img class="office-img" src="gorseller/ofis-bos.jpg" alt="ETİYA Boş İzometrik Ürün Ofisi" />
+      <div class="ai-desk-glow"></div>
+      <svg id="routeSvg" class="route-svg" viewBox="0 0 100 100" preserveAspectRatio="none"></svg>
+      <!-- Full-body character sprites injected here by JS -->
     </div>
-  </div>
+  </main>
 
-  <!-- BOTTOM DOCK: Clear narration outside the office + clickable steps -->
-  <div class="dock">
+  <!-- CLEAN BOTTOM DOCK -->
+  <footer class="bottom-dock">
     <div class="caption-row">
-      <div class="cap-left">
-        <span class="cap-badge" id="capBadge">ADIM 1</span>
-        <div class="cap-text" id="capText">...</div>
+      <div class="caption-left">
+        <span id="stepBadge" class="step-badge">ADIM 1 / 6</span>
+        <div id="captionText" class="caption-text">...</div>
       </div>
-      <span class="cap-meta" id="capMeta">6 Oda · 5 El Değiştirme</span>
+      <div id="inspectPill" class="inspect-pill">Bir karaktere tıkla: rolünü ve anlık görevini gör</div>
     </div>
-    <div class="step-bar" id="stepBar"></div>
-  </div>
+    <div id="stepsNav" class="steps-nav"></div>
+  </footer>
+
+</div>
 
 <script>
-// Exact % coordinates on our 16:9 isometric office floorplan
+// ================= ROOM & CORRIDOR WAYPOINTS (% of 16:9 image) =================
+// Carefully calibrated to gorseller/ofis-bos.jpg
 const P = {
-  mkt:    { x: 23, y: 45 },
-  coffee: { x: 40, y: 27 }, // Exact espresso machine corner!
-  mirac:  { x: 50, y: 48 },
-  miracR: { x: 55, y: 45 }, // Right next to Miraç's desk for the AI Robot
-  ux:     { x: 33, y: 71 },
-  mimar:  { x: 66, y: 31 },
-  dev:    { x: 79, y: 43 },
-  proj:   { x: 66, y: 71 },
+  // Room home spots (standing/working near desks)
+  PM_DESK:      { x: 25.5, y: 51.0 },
+  PM_DOOR:      { x: 34.0, y: 56.5 },
+
+  COFFEE:       { x: 38.5, y: 40.5 },
+  COFFEE_OUT:   { x: 42.0, y: 46.5 },
+
+  MIRAC_DESK:   { x: 52.0, y: 33.5 },
+  MIRAC_VISIT:  { x: 47.5, y: 38.0 },
+  MIRAC_AI:     { x: 54.5, y: 35.5 },
+  MIRAC_DOOR:   { x: 56.0, y: 41.5 },
+
+  UX_DESK:      { x: 63.0, y: 26.0 },
+  UX_VISIT:     { x: 66.5, y: 29.5 },
+  UX_DOOR:      { x: 68.0, y: 34.0 },
+
+  MIMAR_DESK:   { x: 43.5, y: 80.5 },
+  MIMAR_VISIT:  { x: 39.0, y: 75.5 },
+  MIMAR_DOOR:   { x: 46.0, y: 63.0 },
+
+  DEV_DESK:     { x: 59.5, y: 67.5 },
+  DEV_VISIT:    { x: 55.5, y: 63.0 },
+  DEV_DOOR:     { x: 58.0, y: 54.0 },
+
+  PROJ_DESK:    { x: 74.0, y: 56.5 },
+  PROJ_VISIT:   { x: 70.5, y: 52.5 },
+  PROJ_DOOR:    { x: 70.0, y: 44.0 },
+
+  // Central diagonal corridor spine
+  C1:           { x: 38.5, y: 55.5 }, // near PM & Mimari
+  C2:           { x: 45.5, y: 50.5 }, // near Coffee & Mimari
+  C3:           { x: 53.5, y: 45.0 }, // near Miraç & Dev
+  C4:           { x: 62.5, y: 39.5 }, // between Miraç/UIUX & Dev/Proj
+  C5:           { x: 69.0, y: 36.5 }, // near UI/UX & Projeler
 };
 
-const HOME = {
-  PM: P.mkt, Mirac: P.mirac, UX: P.ux, Mimar: P.mimar, Dev: P.dev, Proj: P.proj, AI: P.miracR
+// ================= FULL-BODY ILLUSTRATED SVG CHARACTERS =================
+function humanSVG({ skin, hair, shirt, pants, accent, glasses = false, beard = false, femaleHair = false }) {
+  return `
+  <svg class="sprite-svg" viewBox="0 0 64 84" xmlns="http://www.w3.org/2000/svg">
+    <!-- Ground shadow -->
+    <ellipse cx="32" cy="79" rx="16" ry="5" fill="rgba(0,0,0,0.45)"/>
+
+    <!-- Legs -->
+    <g class="leg-l">
+      <rect x="23" y="54" width="7" height="20" rx="3.5" fill="${pants}" stroke="#0b1020" stroke-width="1.5"/>
+      <ellipse cx="26.5" cy="75" rx="5" ry="2.8" fill="#1e293b"/>
+    </g>
+    <g class="leg-r">
+      <rect x="34" y="54" width="7" height="20" rx="3.5" fill="${pants}" stroke="#0b1020" stroke-width="1.5"/>
+      <ellipse cx="37.5" cy="75" rx="5" ry="2.8" fill="#1e293b"/>
+    </g>
+
+    <!-- Back/Left Arm -->
+    <g class="arm-l">
+      <rect x="14" y="33" width="7" height="19" rx="3.5" fill="${shirt}" stroke="#0b1020" stroke-width="1.5"/>
+      <circle cx="17.5" cy="53" r="3.2" fill="${skin}"/>
+    </g>
+
+    <!-- Torso -->
+    <rect x="20" y="31" width="24" height="26" rx="7" fill="${shirt}" stroke="#0b1020" stroke-width="1.8"/>
+    <!-- Collar / Jacket accent -->
+    <path d="M27 31 L32 39 L37 31" fill="none" stroke="${accent}" stroke-width="2.5" stroke-linecap="round"/>
+
+    <!-- Right Arm -->
+    <g class="arm-r">
+      <rect x="43" y="33" width="7" height="19" rx="3.5" fill="${shirt}" stroke="#0b1020" stroke-width="1.5"/>
+      <circle cx="46.5" cy="53" r="3.2" fill="${skin}"/>
+    </g>
+
+    <!-- Held Document Folder (toggled via .carrying-doc) -->
+    <g class="doc-group">
+      <rect x="44" y="40" width="14" height="16" rx="2.5" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.8"/>
+      <line x1="47" y1="45" x2="55" y2="45" stroke="#b45309" stroke-width="1.5"/>
+      <line x1="47" y1="49" x2="54" y2="49" stroke="#b45309" stroke-width="1.5"/>
+      <line x1="47" y1="53" x2="52" y2="53" stroke="#b45309" stroke-width="1.5"/>
+    </g>
+
+    <!-- Held Steaming Coffee Cup (toggled via .drinking) -->
+    <g class="coffee-cup-group">
+      <rect x="45" y="42" width="11" height="12" rx="2.5" fill="#ffffff" stroke="#0b1020" stroke-width="1.5"/>
+      <path d="M56 45 C60 45, 60 51, 56 51" fill="none" stroke="#ffffff" stroke-width="2"/>
+      <rect x="46" y="43" width="9" height="3" rx="1" fill="#78350f"/>
+      <path class="steam-path" d="M48 39 Q46 35 49 32 M52 39 Q54 35 51 31" fill="none" stroke="#fef3c7" stroke-width="1.8" stroke-linecap="round"/>
+    </g>
+
+    <!-- Head -->
+    ${femaleHair ? `<path d="M18 19 C17 32, 19 36, 23 36 L41 36 C45 36, 47 32, 46 19 Z" fill="${hair}"/>` : ''}
+    <circle cx="32" cy="19" r="12.5" fill="${skin}" stroke="#0b1020" stroke-width="1.8"/>
+    <!-- Hair -->
+    <path d="M19.5 18 C19.5 9, 25 5, 32 5 C39 5, 44.5 9, 44.5 18 C42 13, 37 11, 32 11 C27 11, 22 13, 19.5 18 Z" fill="${hair}"/>
+    <!-- Eyes -->
+    <circle cx="27.5" cy="19.5" r="1.7" fill="#0b1020"/>
+    <circle cx="36.5" cy="19.5" r="1.7" fill="#0b1020"/>
+    ${glasses ? `
+      <rect x="23.5" y="16.8" width="7.2" height="5.4" rx="1.8" fill="rgba(255,255,255,0.18)" stroke="#0f172a" stroke-width="1.4"/>
+      <rect x="33.3" y="16.8" width="7.2" height="5.4" rx="1.8" fill="rgba(255,255,255,0.18)" stroke="#0f172a" stroke-width="1.4"/>
+      <line x1="30.7" y1="19.2" x2="33.3" y2="19.2" stroke="#0f172a" stroke-width="1.3"/>
+    ` : ''}
+    ${beard ? `
+      <path d="M23 24 C25 30, 39 30, 41 24 C38 26.5, 26 26.5, 23 24 Z" fill="${hair}" opacity="0.82"/>
+    ` : ''}
+    <!-- Smile -->
+    <path d="M29 24.5 Q32 27 35 24.5" fill="none" stroke="#0b1020" stroke-width="1.4" stroke-linecap="round"/>
+  </svg>`;
+}
+
+function robotSVG() {
+  return `
+  <svg class="sprite-svg" viewBox="0 0 64 84" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="robBody" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#e0f2fe"/>
+        <stop offset="100%" stop-color="#38bdf8"/>
+      </linearGradient>
+    </defs>
+    <!-- Hover Glow -->
+    <ellipse cx="32" cy="78" rx="16" ry="5" fill="rgba(34,211,238,0.45)"/>
+    <ellipse cx="32" cy="74" rx="10" ry="3.5" fill="#22d3ee" opacity="0.8"/>
+
+    <!-- Antenna -->
+    <line x1="32" y1="11" x2="32" y2="3" stroke="#38bdf8" stroke-width="2.5"/>
+    <circle cx="32" cy="3" r="3.5" fill="#22d3ee" stroke="#ffffff" stroke-width="1.2"/>
+
+    <!-- Robot Arms -->
+    <rect x="11" y="38" width="7" height="17" rx="3.5" fill="#0284c7" stroke="#0b1020" stroke-width="1.5"/>
+    <rect x="46" y="38" width="7" height="17" rx="3.5" fill="#0284c7" stroke="#0b1020" stroke-width="1.5"/>
+
+    <!-- Robot Torso -->
+    <rect x="18" y="34" width="28" height="28" rx="9" fill="url(#robBody)" stroke="#0b1020" stroke-width="1.8"/>
+    <!-- Chest Core -->
+    <circle cx="32" cy="48" r="6" fill="#0f172a" stroke="#22d3ee" stroke-width="1.8"/>
+    <circle cx="32" cy="48" r="2.8" fill="#67e8f9"/>
+
+    <!-- Thruster Base -->
+    <path d="M23 62 L41 62 L37 70 L27 70 Z" fill="#0369a1" stroke="#0b1020" stroke-width="1.5"/>
+
+    <!-- Robot Head -->
+    <rect x="16" y="11" width="32" height="22" rx="8" fill="url(#robBody)" stroke="#0b1020" stroke-width="1.8"/>
+    <!-- Visor -->
+    <rect x="20" y="15" width="24" height="13" rx="5" fill="#0b1020"/>
+    <!-- Glowing Eyes -->
+    <circle cx="27" cy="21.5" r="2.7" fill="#22d3ee"/>
+    <circle cx="37" cy="21.5" r="2.7" fill="#22d3ee"/>
+    <path d="M29 25.5 Q32 27.5 35 25.5" fill="none" stroke="#67e8f9" stroke-width="1.4" stroke-linecap="round"/>
+
+    <!-- Hologram Cube when carrying -->
+    <g class="doc-group">
+      <rect x="46" y="34" width="14" height="14" rx="3" fill="rgba(34,211,238,0.28)" stroke="#22d3ee" stroke-width="1.8"/>
+      <text x="53" y="44" text-anchor="middle" font-size="8" font-weight="900" fill="#cffafe">AI</text>
+    </g>
+  </svg>`;
+}
+
+const CHARACTERS = {
+  pm: {
+    name: 'Pazarlama & PM',
+    role: 'Pazarlama & Product Manager — Gelecek yılın ürün yol haritasını (RM) belirler',
+    tagBg: '#f59e0b',
+    svg: humanSVG({ skin: '#f6c8a8', hair: '#3b2416', shirt: '#f59e0b', pants: '#1e293b', accent: '#fef3c7', femaleHair: true })
+  },
+  mirac: {
+    name: 'Miraç · PO',
+    role: 'Product Owner / Sistem Mimarı — İş isterlerini, teknik tasarımı ve akışı yönetir',
+    tagBg: '#38bdf8',
+    svg: humanSVG({ skin: '#f3c19d', hair: '#1e1b18', shirt: '#2563eb', pants: '#1e293b', accent: '#93c5fd', glasses: true, beard: true })
+  },
+  ux: {
+    name: 'UI/UX',
+    role: 'UI/UX Designer — Design Pattern uyumlu ekran ve kullanıcı deneyimi tasarlar',
+    tagBg: '#c084fc',
+    svg: humanSVG({ skin: '#f8d2b6', hair: '#4c1d95', shirt: '#9333ea', pants: '#1f2937', accent: '#e9d5ff', femaleHair: true })
+  },
+  mimar: {
+    name: 'Mimar',
+    role: 'Sistem Mimarı — Teknik mimari tasarım ve kurumsal standart onayını verir',
+    tagBg: '#60a5fa',
+    svg: humanSVG({ skin: '#eec09d', hair: '#475569', shirt: '#1d4ed8', pants: '#0f172a', accent: '#bfdbfe', glasses: true })
+  },
+  dev: {
+    name: 'Developer',
+    role: 'Yazılım Geliştirici — İş parçalarını koda döker, test eder ve geliştirir',
+    tagBg: '#34d399',
+    svg: humanSVG({ skin: '#f3c5a2', hair: '#1f2937', shirt: '#059669', pants: '#1e293b', accent: '#a7f3d0' })
+  },
+  proj: {
+    name: 'Projeler',
+    role: 'Proje Ekipleri — Ürüne eklenen özellikleri sahadaki müşteri projelerinde kullanır',
+    tagBg: '#fb7185',
+    svg: humanSVG({ skin: '#f1c29b', hair: '#292524', shirt: '#e11d48', pants: '#1e293b', accent: '#fecdd3' })
+  },
+  ai: {
+    name: 'YZ Robotu',
+    role: 'Yapay Zekâ Ajanı — Analiz, teknik tasarım, UI/UX, kodlama ve deploy üretir',
+    tagBg: '#22d3ee',
+    isRobot: true,
+    svg: robotSVG()
+  }
 };
+
+// ================= CONTINUOUS KEYFRAME SCENARIOS =================
+// Each step has a duration (seconds) and per-actor waypoint paths [ {t:0..1, p:P.xxx} ]
+// so actors smoothly walk room-to-room through doorways and corridors!
 
 const SCENARIOS = {
   old: {
-    meta: "ESKİDEN · 6 Oda · 5 Sıralı El Değiştirme",
+    totalSec: 36,
     steps: [
       {
-        short: "1. MKT + PM → RM",
-        badge: "MKT & PM", color: "#a78bfa", focus: P.mkt,
-        text: "Pazarlama ve PM'ler toplanıp gelecek yılların ürün özelliklerini planlıyor → RM dokümanı hazırlanıyor.",
-        pos: { PM: P.mkt, Mirac: P.mirac, UX: P.ux, Mimar: P.mimar, Dev: P.dev, Proj: P.proj },
-        work: ["PM"], carry: { PM: "📋 RM Hazır" }
+        pill: '1. RM → Miraç',
+        dur: 6,
+        caption: '<b>Pazarlama & PM</b> ürün yol haritasını (RM) hazırlıyor ve yürüyerek <b>Miraç’ın masasına</b> getiriyor.',
+        status: {
+          pm: 'RM dokümanını hazırladı, Miraç’a teslim ediyor',
+          mirac: 'Masasında RM dokümanını bekliyor'
+        },
+        tracks: {
+          pm: {
+            path: [P.PM_DESK, P.PM_DESK, P.PM_DOOR, P.C1, P.C2, P.C3, P.MIRAC_DOOR, P.MIRAC_VISIT],
+            item: '📄 RM Dokümanı', doc: true, work: true
+          },
+          mirac: { path: [P.MIRAC_DESK], work: true },
+          ux:    { path: [P.UX_DESK] },
+          mimar: { path: [P.MIMAR_DESK] },
+          dev:   { path: [P.DEV_DESK] },
+          proj:  { path: [P.PROJ_DESK] }
+        }
       },
       {
-        short: "2. RM → Miraç",
-        badge: "DEVİR #1 · PM → MİRAÇ", color: "#38bdf8", focus: P.mirac,
-        text: "PM, RM dokümanını Miraç'ın masasına götürüyor; Miraç iş kurallarını ve detaylarını analiz ediyor.",
-        pos: { PM: { x: 44, y: 48 }, Mirac: P.mirac, UX: P.ux, Mimar: P.mimar, Dev: P.dev, Proj: P.proj },
-        walk: ["PM"], work: ["Mirac"], carry: { PM: "📄 RM", Mirac: "🔍 Analiz" }
+        pill: '2. Analiz → UI/UX',
+        dur: 6,
+        caption: '<b>Miraç</b> RM’yi analiz edip detayları çıkarıyor; ardından <b>UI/UX odasına</b> yürüyüp aktarımı yapıyor.',
+        status: {
+          pm: 'Odasına döndü',
+          mirac: 'Analiz dokümanını UI/UX Designer’a aktarıyor',
+          ux: 'Analizi teslim alıp ekran tasarımına başlıyor'
+        },
+        tracks: {
+          pm:    { path: [P.MIRAC_VISIT, P.MIRAC_DOOR, P.C3, P.C2, P.C1, P.PM_DOOR, P.PM_DESK] },
+          mirac: {
+            path: [P.MIRAC_DESK, P.MIRAC_DESK, P.MIRAC_DOOR, P.C4, P.C5, P.UX_DOOR, P.UX_VISIT],
+            item: '📋 Analiz Dokümanı', doc: true, work: true
+          },
+          ux:    { path: [P.UX_DESK], work: true },
+          mimar: { path: [P.MIMAR_DESK] },
+          dev:   { path: [P.DEV_DESK] },
+          proj:  { path: [P.PROJ_DESK] }
+        }
       },
       {
-        short: "3. Miraç → UI/UX",
-        badge: "DEVİR #2 · MİRAÇ → UI/UX", color: "#f472b6", focus: P.ux,
-        text: "Miraç analizi UI/UX Designer'a götürüyor; Designer design pattern'a uygun ekran tasarımlarını yapıyor.",
-        pos: { PM: P.mkt, Mirac: { x: 38, y: 66 }, UX: P.ux, Mimar: P.mimar, Dev: P.dev, Proj: P.proj },
-        walk: ["Mirac"], work: ["UX"], carry: { Mirac: "📋 Analiz", UX: "🎨 UI/UX" }
+        pill: '3. UI/UX → Miraç',
+        dur: 6,
+        caption: '<b>UI/UX Designer</b> Design Pattern’a uygun ekranları çizip <b>Miraç’ın masasına</b> geri getiriyor.',
+        status: {
+          ux: 'Design Pattern uyumlu UI/UX ekranlarını Miraç’a teslim ediyor',
+          mirac: 'Odasında UI/UX çıktısını teslim alıyor'
+        },
+        tracks: {
+          pm:    { path: [P.PM_DESK] },
+          mirac: { path: [P.UX_VISIT, P.UX_DOOR, P.C5, P.C4, P.MIRAC_DOOR, P.MIRAC_DESK], work: true },
+          ux:    {
+            path: [P.UX_DESK, P.UX_DESK, P.UX_DOOR, P.C5, P.C4, P.MIRAC_DOOR, P.MIRAC_VISIT],
+            item: '🎨 UI/UX Tasarımı', doc: true, work: true
+          },
+          mimar: { path: [P.MIMAR_DESK] },
+          dev:   { path: [P.DEV_DESK] },
+          proj:  { path: [P.PROJ_DESK] }
+        }
       },
       {
-        short: "4. Mimar Toplantısı",
-        badge: "DEVİR #3 · MİRAÇ + MİMAR", color: "#fb923c", focus: P.mimar,
-        text: "Miraç tüm dokümanlarla Mimar odasına giriyor; işin teknik olarak nasıl yapılacağını birlikte tasarlıyorlar.",
-        pos: { PM: P.mkt, Mirac: { x: 60, y: 34 }, UX: P.ux, Mimar: P.mimar, Dev: P.dev, Proj: P.proj },
-        walk: ["Mirac"], work: ["Mimar", "Mirac"], carry: { Mirac: "📐 Dokümanlar", Mimar: "🏛 Tasarım" }
+        pill: '4. Mimari Toplantı',
+        dur: 6,
+        caption: '<b>Miraç</b> tüm dokümanları alıp <b>Mimar odasına</b> gidiyor; iş isterlerinin teknik tasarımı birlikte yapılıyor.',
+        status: {
+          mirac: 'Mimar ile teknik tasarım toplantısında',
+          mimar: 'İş isterlerinin teknik mimarisini tasarlıyor'
+        },
+        tracks: {
+          pm:    { path: [P.PM_DESK] },
+          ux:    { path: [P.MIRAC_VISIT, P.MIRAC_DOOR, P.C4, P.C5, P.UX_DOOR, P.UX_DESK] },
+          mirac: {
+            path: [P.MIRAC_DESK, P.MIRAC_DOOR, P.C3, P.C2, P.MIMAR_DOOR, P.MIMAR_VISIT, P.MIMAR_VISIT],
+            item: '📐 Analiz + UI/UX', doc: true, work: true
+          },
+          mimar: { path: [P.MIMAR_DESK], work: true, item: '🏛️ Teknik Tasarım' },
+          dev:   { path: [P.DEV_DESK] },
+          proj:  { path: [P.PROJ_DESK] }
+        }
       },
       {
-        short: "5. Dev Ekibine Devir",
-        badge: "DEVİR #4 · DEVELOPER", color: "#34d399", focus: P.dev,
-        text: "Teknik tasarım iş parçalarına bölünüp Developer ekibine aktarılıyor; ekip sprintler boyunca geliştiriyor.",
-        pos: { PM: P.mkt, Mirac: { x: 73, y: 45 }, UX: P.ux, Mimar: P.mimar, Dev: P.dev, Proj: P.proj },
-        walk: ["Mirac"], work: ["Dev"], carry: { Mirac: "🧩 İş Parçaları", Dev: "💻 Kodlama" }
+        pill: '5. Developer’a Devir',
+        dur: 6,
+        caption: '<b>Miraç</b> teknik tasarımı iş parçalarına bölüp <b>Developer ekibine</b> elden devrediyor.',
+        status: {
+          mirac: 'İş parçalarını Developer’a aktarıyor',
+          dev: 'İş parçalarını alıp kodlamaya başlıyor'
+        },
+        tracks: {
+          pm:    { path: [P.PM_DESK] },
+          ux:    { path: [P.UX_DESK] },
+          mimar: { path: [P.MIMAR_DESK] },
+          mirac: {
+            path: [P.MIMAR_VISIT, P.MIMAR_DOOR, P.C2, P.C3, P.DEV_DOOR, P.DEV_VISIT, P.DEV_VISIT],
+            item: '📝 İş Parçaları', doc: true, work: true
+          },
+          dev:   { path: [P.DEV_DESK], work: true, item: '💻 Geliştirme' },
+          proj:  { path: [P.PROJ_DESK] }
+        }
       },
       {
-        short: "6. Projelere Teslim",
-        badge: "DEVİR #5 · CANLI PROJELER", color: "#e2e8f0", focus: P.proj,
-        text: "Developer geliştirmeyi bitirip Projelere iletiyor; yeni ürün özellikleri farklı müşteri projelerini destekliyor.",
-        pos: { PM: P.mkt, Mirac: P.mirac, UX: P.ux, Mimar: P.mimar, Dev: { x: 71, y: 65 }, Proj: P.proj },
-        walk: ["Dev"], work: ["Proj"], carry: { Dev: "📦 Özellik", Proj: "✅ Canlıda" }
+        pill: '6. Projelere Teslim',
+        dur: 6,
+        caption: '<b>Developer</b> geliştirmeyi tamamlıyor ve <b>Projeler odasına</b> teslim ediyor — 6 el değiştirme, haftalar!',
+        status: {
+          dev: 'Geliştirilen ürün özelliğini Projeler ekibine teslim ediyor',
+          proj: 'Yeni ürün özelliğini teslim aldı'
+        },
+        tracks: {
+          pm:    { path: [P.PM_DESK] },
+          ux:    { path: [P.UX_DESK] },
+          mimar: { path: [P.MIMAR_DESK] },
+          mirac: { path: [P.DEV_VISIT, P.DEV_DOOR, P.C3, P.MIRAC_DOOR, P.MIRAC_DESK] },
+          dev:   {
+            path: [P.DEV_DESK, P.DEV_DESK, P.DEV_DOOR, P.C4, P.PROJ_DOOR, P.PROJ_VISIT],
+            item: '🚀 Ürün Özelliği', doc: true, work: true
+          },
+          proj:  { path: [P.PROJ_DESK], work: true, item: '✅ Teslim Alındı' }
+        }
       }
     ]
   },
+
   now: {
-    meta: "ŞİMDİ (YZ-Native) · Robot Yürütür · Miraç Yönetir & Kahvesini İçer ☕",
+    totalSec: 36,
     steps: [
       {
-        short: "1. MKT+PM+YZ → RM",
-        badge: "MKT + PM + PROJELER + 🤖 YZ", color: "#a78bfa", focus: P.mkt,
-        text: "Pazarlama ve PM'ler, YZ Robotu ve proje ekipleriyle birlikte çalışıp RM'leri hızla çıkarıyor.",
-        pos: { PM: P.mkt, Mirac: P.mirac, UX: P.ux, Mimar: P.mimar, Dev: P.dev, Proj: { x: 28, y: 49 }, AI: { x: 20, y: 40 } },
-        walk: ["Proj", "AI"], work: ["PM", "AI"], carry: { AI: "⚡ RM", PM: "📋 RM" }
+        pill: '1. YZ ile RM → Miraç',
+        dur: 6,
+        caption: '<b>Pazarlama & PM</b>, <b>YZ Robotu</b> ve projelerle RM çıkarıyor; <b>PM</b> RM’yi Miraç’ın masasına getiriyor.',
+        status: {
+          pm: 'YZ desteğiyle RM üretti, Miraç’a getiriyor',
+          ai: 'Pazarlama & PM ile RM oluşturdu, Miraç’ın masasına geçiyor',
+          mirac: 'RM dokümanını karşılıyor'
+        },
+        tracks: {
+          pm:    { path: [P.PM_DESK, P.PM_DOOR, P.C1, P.C2, P.C3, P.MIRAC_DOOR, P.MIRAC_VISIT], item: '📄 RM', doc: true, work: true },
+          ai:    { path: [P.PM_DOOR, P.C1, P.C2, P.C3, P.MIRAC_DOOR, P.MIRAC_AI], item: '⚡ RM Hazır', doc: true, work: true },
+          mirac: { path: [P.MIRAC_DESK], work: true },
+          ux:    { path: [P.UX_DESK] },
+          mimar: { path: [P.MIMAR_DESK] },
+          dev:   { path: [P.DEV_DESK] },
+          proj:  { path: [P.PROJ_DESK], work: true }
+        }
       },
       {
-        short: "2. RM → Miraç + YZ",
-        badge: "MİRAÇ + 🤖 YZ · ÖN ANALİZ", color: "#00B5CB", focus: P.mirac,
-        text: "PM ve YZ Robotu RM'yi Miraç'ın masasına getiriyor; Miraç kendi YZ araçlarıyla ön analizi çıkarıyor.",
-        pos: { PM: { x: 43, y: 48 }, Mirac: P.mirac, UX: P.ux, Mimar: P.mimar, Dev: P.dev, Proj: P.proj, AI: P.miracR },
-        walk: ["PM", "AI"], work: ["Mirac", "AI"], carry: { PM: "📄 RM", AI: "🔍 Ön Analiz" }
+        pill: '2. Hızlı PM Onayı',
+        dur: 6,
+        caption: '<b>Miraç</b> kendi araçları + <b>YZ Robotu</b> ile hızlıca ön analiz çıkarıyor; <b>PM</b> ile masada teknik isterlerde onaylaşıyor.',
+        status: {
+          mirac: 'PM ile teknik isterler üzerinde hızlıca anlaştı',
+          pm: 'Teknik isterleri onayladı ✅',
+          ai: 'Ön analiz ve araç çıktılarını hazırladı'
+        },
+        tracks: {
+          pm:    { path: [P.MIRAC_VISIT], work: true, item: '✅ PM Onayı' },
+          mirac: { path: [P.MIRAC_DESK], work: true, item: '📋 Ön Analiz' },
+          ai:    { path: [P.MIRAC_AI], work: true, item: '⚡ Analiz Motoru' },
+          ux:    { path: [P.UX_DESK] },
+          mimar: { path: [P.MIMAR_DESK] },
+          dev:   { path: [P.DEV_DESK] },
+          proj:  { path: [P.PROJ_DESK] }
+        }
       },
       {
-        short: "3. PM ile Onaylaşma",
-        badge: "MİRAÇ ↔ PM · TEKNİK İSTERLER", color: "#38bdf8", focus: P.mkt,
-        text: "Miraç ön analizle PM'in yanına gidiyor; teknik isterler üzerine konuşup hızlıca onaylaşıyorlar ✓",
-        pos: { PM: P.mkt, Mirac: { x: 29, y: 47 }, UX: P.ux, Mimar: P.mimar, Dev: P.dev, Proj: P.proj, AI: P.miracR },
-        walk: ["Mirac"], work: ["PM"], carry: { Mirac: "✅ Onaylandı" }
+        pill: '3. YZ Tasarım · ☕ Mola',
+        dur: 6,
+        caption: '<b>YZ Robotu</b> tam analiz + teknik tasarım + UI/UX üretirken <b>Miraç kahve köşesine yürüyüp kahve molası veriyor! ☕</b>',
+        status: {
+          ai: 'Analiz + Teknik Tasarım + UI/UX tek pakette üretiliyor',
+          mirac: '☕ Kahve köşesinde soluklanıyor — yoruluyor tabi!'
+        },
+        tracks: {
+          pm:    { path: [P.MIRAC_VISIT, P.MIRAC_DOOR, P.C3, P.C2, P.C1, P.PM_DOOR, P.PM_DESK] },
+          ai:    { path: [P.MIRAC_AI, P.MIRAC_DESK, P.MIRAC_AI], work: true, item: '🎨 Tasarım + UI/UX', doc: true },
+          mirac: {
+            path: [P.MIRAC_DESK, P.MIRAC_DOOR, P.C3, P.C2, P.COFFEE_OUT, P.COFFEE, P.COFFEE],
+            drinking: true, item: '☕ Kahve Molası!'
+          },
+          ux:    { path: [P.UX_DESK] },
+          mimar: { path: [P.MIMAR_DESK] },
+          dev:   { path: [P.DEV_DESK] },
+          proj:  { path: [P.PROJ_DESK] }
+        }
       },
       {
-        short: "4. YZ Tasarım · Miraç ☕",
-        badge: "🤖 YZ ÇALIŞIRKEN · MİRAÇ KAHVEDE ☕", color: "#fbbf24", focus: P.coffee, coffee: true,
-        text: "YZ Robotu kesin analiz, teknik tasarım ve UI/UX'i üretirken Miraç biraz nefes alıp kahve köşesine uğruyor ☕",
-        pos: { PM: P.mkt, Mirac: P.coffee, UX: P.ux, Mimar: P.mimar, Dev: P.dev, Proj: P.proj, AI: P.mirac },
-        walk: ["Mirac"], work: ["AI"], carry: { Mirac: "☕ Kahve", AI: "🎨 Analiz+Tasarım+UX" }
+        pill: '4. Mimar Onayı',
+        dur: 6,
+        caption: 'Kahvesini bitiren <b>Miraç</b> ve <b>YZ Robotu</b> hazır paketle <b>Mimar odasına</b> gidip hızlıca onay alıyor.',
+        status: {
+          mirac: 'Hazır teknik tasarım paketini Mimar’a sunuyor',
+          mimar: 'Hazır mimari tasarımı inceledi ve onayladı ✅',
+          ai: 'Mimar odasında teknik detayları destekliyor'
+        },
+        tracks: {
+          pm:    { path: [P.PM_DESK] },
+          mirac: {
+            path: [P.COFFEE, P.COFFEE_OUT, P.C2, P.MIMAR_DOOR, P.MIMAR_VISIT, P.MIMAR_VISIT],
+            doc: true, work: true, item: '📐 Hazır Paket'
+          },
+          ai:    {
+            path: [P.MIRAC_AI, P.MIRAC_DOOR, P.C3, P.C2, P.MIMAR_DOOR, { x: 42.0, y: 71.5 }],
+            work: true, doc: true
+          },
+          mimar: { path: [P.MIMAR_DESK], work: true, item: '✅ Mimar Onayı' },
+          ux:    { path: [P.UX_DESK] },
+          dev:   { path: [P.DEV_DESK] },
+          proj:  { path: [P.PROJ_DESK] }
+        }
       },
       {
-        short: "5. Mimar Onay Kapısı",
-        badge: "MİMAR · HIZLI ONAY KAPISI ✓", color: "#fb923c", focus: P.mimar,
-        text: "Miraç, YZ ile çıkan analiz + teknik tasarım + UI/UX paketini Mimara götürüyor — Mimar inceleyip ONAYLIYOR ✓",
-        pos: { PM: P.mkt, Mirac: { x: 60, y: 34 }, UX: P.ux, Mimar: P.mimar, Dev: P.dev, Proj: P.proj, AI: P.miracR },
-        walk: ["Mirac"], work: ["Mimar"], carry: { Mirac: "📐 Paket", Mimar: "✅ ONAY" }
+        pill: '5. YZ Kodluyor · ☕ Mola',
+        dur: 6,
+        caption: '<b>YZ Robotu</b> masaya dönüp kodu geliştirip test ederken <b>Miraç yine kahve köşesinde dinleniyor! ☕</b>',
+        status: {
+          ai: 'Onaylı tasarımdan kodu yazıyor ve test ediyor',
+          mirac: '☕ İkinci kahve molası — YZ geliştirme hattı çalışıyor!'
+        },
+        tracks: {
+          pm:    { path: [P.PM_DESK] },
+          ai:    {
+            path: [{ x: 42.0, y: 71.5 }, P.MIMAR_DOOR, P.C2, P.C3, P.MIRAC_DOOR, P.MIRAC_DESK, P.MIRAC_AI],
+            work: true, item: '⚡ Kod + Test', doc: true
+          },
+          mirac: {
+            path: [P.MIMAR_VISIT, P.MIMAR_DOOR, P.C2, P.COFFEE_OUT, P.COFFEE, P.COFFEE],
+            drinking: true, item: '☕ 2. Kahve Molası!'
+          },
+          ux:    { path: [P.UX_DESK] },
+          mimar: { path: [P.MIMAR_DESK] },
+          dev:   { path: [P.DEV_DESK] },
+          proj:  { path: [P.PROJ_DESK] }
+        }
       },
       {
-        short: "6. YZ Kodlama & Deploy",
-        badge: "🤖 YZ GELİŞTİRİR & DEPLOY EDER", color: "#00B5CB", focus: P.mirac, coffee: true,
-        text: "Onay sonrası YZ Robotu geliştirmeyi yapıp deploy ederken Miraç kahvesini yudumlayıp kabul kapılarını izliyor!",
-        pos: { PM: P.mkt, Mirac: P.coffee, UX: P.ux, Mimar: P.mimar, Dev: P.dev, Proj: P.proj, AI: P.mirac },
-        walk: ["Mirac"], work: ["AI"], carry: { Mirac: "☕ Gözetim", AI: "🚀 Kod + Deploy" }
-      },
-      {
-        short: "7. Projeler Doğrudan Alır",
-        badge: "CANLI TESLİMAT · PROJELER ✅", color: "#34d399", focus: P.proj,
-        text: "Deploy tamam! YZ Robotu ve Miraç özelliği canlıya alıyor; Proje ekipleri doğrudan alıp kullanmaya başlıyor!",
-        pos: { PM: P.mkt, Mirac: P.mirac, UX: P.ux, Mimar: P.mimar, Dev: P.dev, Proj: P.proj, AI: { x: 61, y: 66 } },
-        walk: ["AI", "Mirac"], work: ["Proj"], carry: { AI: "🚀 Canlı Paket", Proj: "✅ Kullanımda" }
+        pill: '6. Canlı Deploy → Projeler',
+        dur: 6,
+        caption: '<b>Miraç</b> masasına dönüp <b>deploy</b> komutunu veriyor; <b>YZ Robotu</b> özelliği doğrudan <b>Projeler odasına</b> canlı aktarıyor! 🚀',
+        status: {
+          mirac: 'Deploy onayını verdi — süreç günler içinde tamamlandı!',
+          ai: 'Özelliği doğrudan Projeler odasına canlı deploy etti 🚀',
+          proj: 'Yeni ürün özelliğini anında kullanmaya başladı!'
+        },
+        tracks: {
+          pm:    { path: [P.PM_DESK] },
+          mirac: { path: [P.COFFEE, P.COFFEE_OUT, P.C2, P.C3, P.MIRAC_DOOR, P.MIRAC_DESK], work: true, item: '🚀 Deploy!' },
+          ai:    {
+            path: [P.MIRAC_AI, P.MIRAC_DOOR, P.C4, P.PROJ_DOOR, P.PROJ_VISIT],
+            work: true, doc: true, item: '🚀 Canlı Deploy'
+          },
+          ux:    { path: [P.UX_DESK] },
+          mimar: { path: [P.MIMAR_DESK] },
+          dev:   { path: [P.DEV_DESK] },
+          proj:  { path: [P.PROJ_DESK], work: true, item: '✅ Canlıda Kullanım' }
+        }
       }
     ]
   }
 };
 
+// ================= RUNTIME ENGINE =================
+const officeFrame = document.getElementById('officeFrame');
+const routeSvg    = document.getElementById('routeSvg');
+const scrubber    = document.getElementById('scrubber');
+const timeReadout = document.getElementById('timeReadout');
+const stepBadge   = document.getElementById('stepBadge');
+const captionText = document.getElementById('captionText');
+const inspectPill = document.getElementById('inspectPill');
+const stepsNav    = document.getElementById('stepsNav');
+
+const actorEls = {};
+const prevX = {};
+let selectedActor = null;
 let mode = 'old';
-let stepIdx = 0;
+let elapsed = 0;
 let playing = true;
-let timer = null;
+let speed = 1;
+let lastTs = null;
+let lastStepIdx = -1;
+
+// Mount character DOM elements once
+Object.entries(CHARACTERS).forEach(([id, c]) => {
+  const el = document.createElement('div');
+  el.className = 'actor' + (c.isRobot ? ' robot' : '');
+  el.id = 'actor-' + id;
+  el.innerHTML = `
+    <div class="actor-inner">
+      <div class="char-item"></div>
+      <div class="char-tag" style="background:${c.tagBg}">${c.name}</div>
+      <div class="sprite-wrap">${c.svg}</div>
+      <div class="char-ring"></div>
+    </div>
+  `;
+  el.addEventListener('click', (e) => {
+    e.stopPropagation();
+    selectActor(id);
+  });
+  officeFrame.appendChild(el);
+  actorEls[id] = el;
+});
+
+officeFrame.addEventListener('click', () => {
+  if (selectedActor) {
+    actorEls[selectedActor].classList.remove('selected');
+    selectedActor = null;
+    inspectPill.innerHTML = 'Bir karaktere tıkla: rolünü ve anlık görevini gör';
+  }
+});
+
+function selectActor(id) {
+  Object.values(actorEls).forEach(el => el.classList.remove('selected'));
+  selectedActor = id;
+  actorEls[id].classList.add('selected');
+  updateInspectPill();
+}
+
+function updateInspectPill() {
+  if (!selectedActor) return;
+  const sc = SCENARIOS[mode];
+  const { stepIdx } = getStepAt(elapsed);
+  const st = sc.steps[stepIdx];
+  const c = CHARACTERS[selectedActor];
+  const live = (st.status && st.status[selectedActor]) ? st.status[selectedActor] : c.role;
+  inspectPill.innerHTML = `<strong>${c.name}:</strong> ${live}`;
+}
+
+function fmtTime(sec) {
+  const s = Math.max(0, Math.floor(sec));
+  const m = Math.floor(s / 60);
+  const r = s % 60;
+  return `${m}:${r < 10 ? '0' : ''}${r}`;
+}
+
+function getStepAt(t) {
+  const steps = SCENARIOS[mode].steps;
+  let acc = 0;
+  for (let i = 0; i < steps.length; i++) {
+    if (t < acc + steps[i].dur || i === steps.length - 1) {
+      const local = Math.min(1, Math.max(0, (t - acc) / steps[i].dur));
+      return { stepIdx: i, local };
+    }
+    acc += steps[i].dur;
+  }
+  return { stepIdx: 0, local: 0 };
+}
+
+function samplePath(path, u) {
+  if (!path || path.length === 0) return { x: 50, y: 50, moving: false, dx: 0 };
+  if (path.length === 1) return { x: path[0].x, y: path[0].y, moving: false, dx: 0 };
+
+  // Compute segment lengths so walking speed is uniform
+  const segs = [];
+  let total = 0;
+  for (let i = 0; i < path.length - 1; i++) {
+    const dx = path[i + 1].x - path[i].x;
+    const dy = path[i + 1].y - path[i].y;
+    const len = Math.hypot(dx, dy);
+    segs.push({ a: path[i], b: path[i + 1], len: Math.max(len, 1.5), realLen: len });
+    total += Math.max(len, 1.5);
+  }
+  let target = u * total;
+  for (let i = 0; i < segs.length; i++) {
+    const s = segs[i];
+    if (target <= s.len || i === segs.length - 1) {
+      const f = Math.min(1, Math.max(0, target / s.len));
+      const x = s.a.x + (s.b.x - s.a.x) * f;
+      const y = s.a.y + (s.b.y - s.a.y) * f;
+      const moving = s.realLen > 0.3 && u > 0.01 && u < 0.99;
+      return { x, y, moving, dx: s.b.x - s.a.x };
+    }
+    target -= s.len;
+  }
+  const last = path[path.length - 1];
+  return { x: last.x, y: last.y, moving: false, dx: 0 };
+}
+
+function buildStepPills() {
+  const steps = SCENARIOS[mode].steps;
+  stepsNav.innerHTML = '';
+  steps.forEach((s, i) => {
+    const btn = document.createElement('button');
+    btn.className = 'step-pill';
+    btn.textContent = s.pill;
+    btn.onclick = () => jumpToStep(i);
+    stepsNav.appendChild(btn);
+  });
+}
+
+function jumpToStep(idx) {
+  const steps = SCENARIOS[mode].steps;
+  let t = 0;
+  for (let i = 0; i < idx; i++) t += steps[i].dur;
+  elapsed = t;
+  lastStepIdx = -1;
+  renderFrame();
+}
+
+function stepBy(delta) {
+  const { stepIdx } = getStepAt(elapsed);
+  const steps = SCENARIOS[mode].steps;
+  const next = (stepIdx + delta + steps.length) % steps.length;
+  jumpToStep(next);
+}
+
+function drawActiveRoutes(st) {
+  const color = mode === 'now' ? '#22d3ee' : '#f59e0b';
+  let svgHtml = '';
+  Object.values(st.tracks).forEach(tr => {
+    if (tr.path && tr.path.length > 1) {
+      const pts = tr.path.map(p => `${p.x},${p.y}`).join(' ');
+      svgHtml += `<polyline points="${pts}" fill="none" stroke="${color}" stroke-width="0.45" stroke-dasharray="1.2 1.2" opacity="0.55" stroke-linecap="round" stroke-linejoin="round"/>`;
+    }
+  });
+  routeSvg.innerHTML = svgHtml;
+}
+
+function renderFrame() {
+  const sc = SCENARIOS[mode];
+  const { stepIdx, local } = getStepAt(elapsed);
+  const st = sc.steps[stepIdx];
+
+  // Update scrubber & time readout
+  scrubber.value = Math.round((elapsed / sc.totalSec) * 1000);
+  timeReadout.textContent = `${fmtTime(elapsed)} / ${fmtTime(sc.totalSec)}`;
+
+  // Update step UI when step changes
+  if (stepIdx !== lastStepIdx) {
+    lastStepIdx = stepIdx;
+    stepBadge.textContent = `ADIM ${stepIdx + 1} / ${sc.steps.length}`;
+    captionText.innerHTML = st.caption;
+    Array.from(stepsNav.children).forEach((el, i) => {
+      el.classList.toggle('active', i === stepIdx);
+      el.classList.toggle('done', i < stepIdx);
+    });
+    drawActiveRoutes(st);
+    updateInspectPill();
+  }
+
+  // Position & animate every character
+  Object.keys(CHARACTERS).forEach(id => {
+    const el = actorEls[id];
+    const tr = st.tracks[id];
+    if (!tr) {
+      el.classList.add('hidden-actor');
+      return;
+    }
+    el.classList.remove('hidden-actor');
+
+    const pos = samplePath(tr.path, local);
+    el.style.left = pos.x + '%';
+    el.style.top  = pos.y + '%';
+    el.style.zIndex = Math.round(pos.y * 10);
+
+    el.classList.toggle('walking', pos.moving && playing);
+    el.classList.toggle('working', !!tr.work);
+    el.classList.toggle('carrying-doc', !!tr.doc);
+    el.classList.toggle('drinking', !!tr.drinking && (!pos.moving || local > 0.55));
+
+    if (pos.moving && Math.abs(pos.dx) > 0.2) {
+      el.classList.toggle('facing-left', pos.dx < 0);
+    }
+
+    const itemEl = el.querySelector('.char-item');
+    if (tr.item && (!tr.drinking || local > 0.5)) {
+      itemEl.textContent = tr.item;
+      el.classList.add('has-item');
+    } else {
+      el.classList.remove('has-item');
+    }
+    prevX[id] = pos.x;
+  });
+}
+
+function tick(ts) {
+  if (lastTs === null) lastTs = ts;
+  const dt = (ts - lastTs) / 1000;
+  lastTs = ts;
+
+  if (playing) {
+    elapsed += dt * speed;
+    const total = SCENARIOS[mode].totalSec;
+    if (elapsed >= total) elapsed = 0; // loop smoothly
+    renderFrame();
+  }
+  requestAnimationFrame(tick);
+}
 
 function setMode(m) {
   mode = m;
-  stepIdx = 0;
-  document.getElementById('btnOld').classList.toggle('active', m === 'old');
-  document.getElementById('btnNow').classList.toggle('active', m === 'now');
-  document.getElementById('imgOld').classList.toggle('hidden', m === 'now');
-  document.getElementById('imgNow').classList.toggle('hidden', m === 'old');
-  document.getElementById('actAI').classList.toggle('hidden', m === 'old');
-  buildStepBar();
-  renderStep();
-  resetAuto();
-}
-
-function buildStepBar() {
-  const sc = SCENARIOS[mode];
-  document.getElementById('capMeta').textContent = sc.meta;
-  const bar = document.getElementById('stepBar');
-  bar.innerHTML = sc.steps.map((s, i) =>
-    `<button class="step-pill" id="sp-${i}" onclick="jumpTo(${i})">${s.short}</button>`
-  ).join('');
-}
-
-function renderStep() {
-  const sc = SCENARIOS[mode];
-  const s = sc.steps[stepIdx];
-
-  // Update glow
-  const glow = document.getElementById('glow');
-  glow.style.left = s.focus.x + '%';
-  glow.style.top = s.focus.y + '%';
-  glow.style.borderColor = s.color;
-
-  // Coffee pin
-  document.getElementById('coffeePin').classList.toggle('show', !!s.coffee);
-
-  // Move every actor
-  const names = ['PM', 'Mirac', 'UX', 'Mimar', 'Dev', 'Proj', 'AI'];
-  names.forEach(n => {
-    const el = document.getElementById('act' + n);
-    const car = document.getElementById('car' + n);
-    const target = (s.pos && s.pos[n]) ? s.pos[n] : HOME[n];
-    el.style.left = target.x + '%';
-    el.style.top = target.y + '%';
-    el.classList.toggle('walking', (s.walk || []).includes(n));
-    el.classList.toggle('working', (s.work || []).includes(n));
-    if (s.carry && s.carry[n]) {
-      car.textContent = s.carry[n];
-      car.classList.add('show');
-    } else {
-      car.classList.remove('show');
-    }
-  });
-
-  // Update bottom dock caption
-  const badge = document.getElementById('capBadge');
-  badge.textContent = s.badge;
-  badge.style.background = s.color;
-  badge.style.color = (s.color === '#a78bfa' || s.color === '#f472b6') ? '#ffffff' : '#061326';
-  document.getElementById('capText').textContent = s.text;
-
-  // Highlight step pills
-  sc.steps.forEach((_, i) => {
-    const p = document.getElementById('sp-' + i);
-    p.classList.toggle('active', i === stepIdx);
-    p.classList.toggle('done', i < stepIdx);
-  });
-}
-
-function stepBy(d) {
-  const max = SCENARIOS[mode].steps.length - 1;
-  stepIdx = Math.max(0, Math.min(max, stepIdx + d));
-  renderStep();
-  resetAuto();
-}
-
-function jumpTo(i) {
-  stepIdx = i;
-  renderStep();
-  resetAuto();
-}
-
-function restart() {
-  stepIdx = 0;
-  playing = true;
-  document.getElementById('playBtn').textContent = '⏸ Duraklat';
-  renderStep();
-  resetAuto();
+  document.body.className = 'mode-' + m;
+  document.getElementById('btnOld').className = 'mode-btn' + (m === 'old' ? ' active-old' : '');
+  document.getElementById('btnNow').className = 'mode-btn' + (m === 'now' ? ' active-now' : '');
+  elapsed = 0;
+  lastStepIdx = -1;
+  buildStepPills();
+  renderFrame();
 }
 
 function togglePlay() {
   playing = !playing;
-  document.getElementById('playBtn').textContent = playing ? '⏸ Duraklat' : '▶ Oynat';
-  resetAuto();
+  document.getElementById('btnPlay').textContent = playing ? '⏸ Duraklat' : '▶ Oynat';
+  renderFrame();
 }
 
-function resetAuto() {
-  if (timer) clearInterval(timer);
-  if (!playing) return;
-  timer = setInterval(() => {
-    const max = SCENARIOS[mode].steps.length - 1;
-    if (stepIdx < max) {
-      stepIdx++;
-      renderStep();
-    } else {
-      playing = false;
-      document.getElementById('playBtn').textContent = '▶ Tekrar Oynat';
-      clearInterval(timer);
-    }
-  }, 4600);
+function toggleSpeed() {
+  speed = speed === 1 ? 2 : 1;
+  document.getElementById('btnSpeed').textContent = speed + 'x';
 }
+
+function restart() {
+  elapsed = 0;
+  lastStepIdx = -1;
+  playing = true;
+  document.getElementById('btnPlay').textContent = '⏸ Duraklat';
+  renderFrame();
+}
+
+scrubber.addEventListener('input', () => {
+  elapsed = (Number(scrubber.value) / 1000) * SCENARIOS[mode].totalSec;
+  renderFrame();
+});
 
 document.addEventListener('keydown', (e) => {
   if (e.key === 'ArrowRight') stepBy(1);
@@ -574,6 +1166,7 @@ document.addEventListener('keydown', (e) => {
 });
 
 setMode('old');
+requestAnimationFrame(tick);
 </script>
 </body>
 </html>
