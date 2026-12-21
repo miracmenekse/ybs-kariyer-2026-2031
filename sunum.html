@@ -248,6 +248,88 @@
     .slide { display: flex !important; page-break-after: always; break-after: page; height: 100vh; width: 100vw; }
     .hud, .progress, .notes-drawer { display: none !important; }
   }
+
+  /* Visual enhancements for Slides 1-4 */
+  .hero-badge {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: rgba(56,189,248,0.12); border: 1px solid rgba(56,189,248,0.35);
+    color: var(--cyan); padding: 5px 12px; border-radius: 999px;
+    font-size: 11.5px; font-weight: 700; letter-spacing: 1px; margin-bottom: 10px;
+  }
+  .dot-live { width: 8px; height: 8px; border-radius: 50%; background: var(--green); box-shadow: 0 0 8px var(--green); display: inline-block; }
+  .acad-flow { display: grid; grid-template-columns: 1fr 34px 1fr 34px 1.12fr; align-items: stretch; gap: 6px; }
+  .acad-card {
+    background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
+    padding: 20px; display: flex; flex-direction: column; justify-content: space-between;
+    position: relative; overflow: hidden;
+  }
+  .acad-card::before {
+    content: ""; position: absolute; top: 0; left: 0; right: 0; height: 4px;
+    background: linear-gradient(90deg, var(--cyan), var(--indigo));
+  }
+  .acad-card.phd { border-color: rgba(52,211,153,0.5); background: linear-gradient(180deg, rgba(52,211,153,0.08), var(--surface)); }
+  .acad-card.phd::before { background: linear-gradient(90deg, var(--green), var(--cyan)); }
+  .icon-box {
+    width: 44px; height: 44px; border-radius: 12px; display: flex; align-items: center; justify-content: center;
+    background: rgba(56,189,248,0.12); border: 1px solid rgba(56,189,248,0.3); margin-bottom: 12px;
+  }
+  .acad-card.phd .icon-box { background: rgba(52,211,153,0.14); border-color: rgba(52,211,153,0.4); }
+  .arrow-col { display: flex; align-items: center; justify-content: center; color: var(--cyan); opacity: 0.75; }
+  .tag-row { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+  .chip {
+    background: var(--surface2); border: 1px solid var(--border); border-radius: 8px;
+    padding: 4px 9px; font-size: 12px; color: #e2e8f0; font-weight: 600;
+  }
+  .chip.green-c { background: rgba(52,211,153,0.12); border-color: rgba(52,211,153,0.4); color: var(--green); }
+  .chip.cyan-c { background: rgba(56,189,248,0.12); border-color: rgba(56,189,248,0.4); color: var(--cyan); }
+  .chip.amber-c { background: rgba(251,191,36,0.12); border-color: rgba(251,191,36,0.4); color: var(--amber); }
+  .co-head { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; padding-bottom: 10px; border-bottom: 1px solid var(--border); }
+  .co-logo {
+    width: 42px; height: 42px; border-radius: 11px; display: flex; align-items: center; justify-content: center;
+    font-weight: 900; font-size: 16px; flex-shrink: 0;
+  }
+  .co-logo.hav { background: linear-gradient(135deg, #1e3a8a, #38bdf8); color: #fff; }
+  .co-logo.eti { background: linear-gradient(135deg, #059669, #38bdf8); color: #fff; }
+  .role-pills { display: flex; flex-direction: column; gap: 7px; margin-bottom: 12px; }
+  .role-pill {
+    display: flex; align-items: center; justify-content: space-between; gap: 8px;
+    background: var(--surface2); border: 1px solid var(--border); border-radius: 9px;
+    padding: 7px 11px; font-size: 13.5px;
+  }
+  .proj-grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 8px; }
+  .proj-tile {
+    background: rgba(15,23,42,0.7); border: 1px solid var(--border); border-radius: 10px;
+    padding: 9px 11px; font-size: 12.5px; line-height: 1.35;
+  }
+  .proj-tile strong { display: block; font-size: 13.5px; color: var(--text); margin-bottom: 2px; }
+  .proj-tile .m-badge { color: var(--cyan); font-weight: 700; font-size: 12px; }
+  .etiya-kpis { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  .e-kpi {
+    background: var(--surface); border: 1px solid var(--border); border-radius: 14px;
+    padding: 14px 18px; display: flex; align-items: center; gap: 14px;
+  }
+  .e-kpi-num { font-size: 28px; font-weight: 900; line-height: 1.1; }
+  .e-kpi-lbl { font-size: 12.5px; color: var(--muted); }
+  .stack-box { display: flex; flex-direction: column; gap: 8px; margin-top: 8px; }
+  .stack-layer {
+    background: var(--surface2); border: 1px solid var(--border); border-left: 4px solid var(--cyan);
+    border-radius: 9px; padding: 9px 12px; font-size: 13.5px;
+  }
+  .stack-layer.l1 { border-left-color: var(--green); }
+  .stack-layer.l2 { border-left-color: var(--cyan); }
+  .stack-layer.l3 { border-left-color: var(--indigo); }
+  .award-list { display: flex; flex-direction: column; gap: 8px; margin-top: 8px; }
+  .award-row {
+    display: flex; align-items: center; gap: 10px;
+    background: rgba(52,211,153,0.07); border: 1px solid rgba(52,211,153,0.28);
+    border-radius: 10px; padding: 8px 12px; font-size: 13.5px;
+  }
+  .hub-bar {
+    display: flex; flex-wrap: wrap; align-items: center; gap: 8px;
+    background: var(--surface2); border: 1px solid var(--border); border-radius: 12px;
+    padding: 10px 14px; font-size: 12.5px; color: var(--muted);
+  }
+
 </style>
 </head>
 <body>
@@ -256,21 +338,26 @@
 
     <section class="slide active" data-index="1" data-note="00:00–01:30 | Salona enerjik bir açılış yapın: 'Bugün size sosyal medya efsaneleri ya da kendini geliştir klişesi değil; 55 binden fazla çalışanın anketi, milyonlarca bordro verisi ve kendi yaşadığım 6 yıllık yolculukla gerçek 5 yıllık haritayı getirdim.'">
       <header class="s-head">
-        <div class="kicker">YBS (MIS) SON SINIF KARİYER KONUŞMASI · ARALIK 2026</div>
-        <h1>Yapay Zekâ Çağında<br><span class='grad'>YBS Mezunu Olmak</span></h1>
-        <p class="subtitle">Önümüzdeki 5 Yıl (2026–2031): Veri, Saha ve Yaşanmış Bir Kariyer Yolculuğu</p>
+        <div class="hero-badge"><span class="dot-live"></span> YBS (MIS) SON SINIF KARİYER KONUŞMASI · ARALIK 2026</div>
+        <h1>Yapay Zekâ Çağında<br><span class="grad">YBS Mezunu Olmak</span></h1>
+        <p class="subtitle">Önümüzdeki 5 Yıl (2026–2031): Veri, Saha ve Eylem Planı</p>
       </header>
       <main class="s-body">
         <div class="cover-grid">
           <div class="cover-left">
-            <div class="speaker-card">
-              <div class="speaker-name">Miraç Menekşe</div>
-              <div class="speaker-role">Kıdemli Teknik Ürün Sahibi · <strong>ETİYA</strong></div>
-              <div class="speaker-role">Yönetim Bilişim Sistemleri Doktora Adayı · <strong>Gazi Üniversitesi</strong></div>
+            <div class="speaker-card" style="position:relative;overflow:hidden">
+              <div style="display:flex;align-items:center;gap:14px;margin-bottom:12px">
+                <div class="co-logo eti" style="width:52px;height:52px;font-size:20px;border-radius:14px">MM</div>
+                <div>
+                  <div class="speaker-name" style="margin-bottom:2px">Miraç Menekşe</div>
+                  <div class="speaker-role">Kıdemli Teknik Ürün Sahibi · <strong>ETİYA</strong></div>
+                  <div class="speaker-role">YBS Doktora Adayı · <strong>Gazi Üniversitesi</strong></div>
+                </div>
+              </div>
               <div class="pill-row">
-                <span class="pill">35–40 Dakika</span>
-                <span class="pill">MiR&amp;D Kanıta Dayalı (D1–D4)</span>
-                <span class="pill">5 Etkileşim Sorusu</span>
+                <span class="pill">⏱ 35–40 Dakika</span>
+                <span class="pill">📊 MiR&amp;D Kanıta Dayalı (D1–D4)</span>
+                <span class="pill">💬 5 Etkileşim Sorusu</span>
               </div>
             </div>
           </div>
@@ -288,9 +375,9 @@
             <div class="qr-url">github.com/miracmenekse/ybs-kariyer-2026-2031</div>
           </div>
         </div>
-        </main>
+      </main>
       <footer class="s-foot">
-        <span class="src">MiR&D Doğrulanabilir Araştırma Protokolü · D1–D4 (YZ çıktısı kaynak sayılmamıştır)</span>
+        <span class="src">MiR&amp;D Doğrulanabilir Araştırma Protokolü · D1–D4 (YZ çıktısı kaynak sayılmamıştır)</span>
         <span class="pg">1 / 21</span>
       </footer>
     </section>
@@ -301,25 +388,69 @@
         <h1>Akademik Geçmişim</h1>
       </header>
       <main class="s-body">
-        <div class="three-col">
-          <div class="card">
-            <div class="card-tag">2020 · LİSANS</div>
-            <h3>Ege Üniversitesi</h3>
-            <p><strong>İstatistik</strong> (İzmir)</p>
-            <p class="muted" style="margin-top:8px">Olasılık, istatistiksel modelleme, veri analitiği ve nicel problem çözme temeli.</p>
+        <div class="acad-flow">
+          <div class="acad-card">
+            <div>
+              <div class="icon-box">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><rect x="7" y="12" width="3" height="6"/><rect x="12" y="8" width="3" height="10"/><rect x="17" y="5" width="3" height="13"/></svg>
+              </div>
+              <div class="card-tag">2020 · LİSANS</div>
+              <h3>Ege Üniversitesi</h3>
+              <p><strong>İstatistik</strong> · İzmir</p>
+              <p class="muted" style="margin-top:8px">Olasılık, istatistiksel modelleme, veri analitiği ve nicel problem çözme temeli.</p>
+            </div>
+            <div class="tag-row">
+              <span class="chip">Olasılık</span>
+              <span class="chip">Modelleme</span>
+              <span class="chip">Veri Analizi</span>
+            </div>
           </div>
-          <div class="card">
-            <div class="card-tag">2021–2024 · YÜKSEK LİSANS</div>
-            <h3>Gazi Üniversitesi</h3>
-            <p><strong>İstatistik (Veri Analitiği / YZ)</strong></p>
-            <p class="muted" style="margin-top:8px"><strong>Tez:</strong> YouTube Üzerinde Sözlük Tabanlı Duygu Analizi (NLP).<br>Makine Öğrenmesi, Veri Madenciliği, Büyük Veri, Çok Kriterli Karar Verme.</p>
+
+          <div class="arrow-col">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
           </div>
-          <div class="card good">
-            <div class="card-tag">2025–GÜNÜMÜZ · DOKTORA</div>
-            <h3>Gazi Üniversitesi</h3>
-            <p><strong>Yönetim Bilişim Sistemleri (YBS)</strong></p>
-            <p class="muted" style="margin-top:8px"><strong>Araştırma Odağı:</strong> YZ ajanlı yazılım teslimatında yönetişim ve doğrulama.<br><strong>Araştırma Ürünü:</strong> <strong>MDK</strong> (kanıt kapılı çoklu ajan orkestrasyon sistemi).</p>
+
+          <div class="acad-card">
+            <div>
+              <div class="icon-box">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#818cf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
+              </div>
+              <div class="card-tag">2021–2024 · YÜKSEK LİSANS</div>
+              <h3>Gazi Üniversitesi</h3>
+              <p><strong>İstatistik (Veri Analitiği / YZ)</strong></p>
+              <p class="muted" style="margin-top:8px"><strong>Tez:</strong> YouTube Üzerinde Sözlük Tabanlı Duygu Analizi (NLP).</p>
+            </div>
+            <div class="tag-row">
+              <span class="chip cyan-c">NLP Tezi</span>
+              <span class="chip">Makine Öğrenmesi</span>
+              <span class="chip">Büyük Veri</span>
+            </div>
           </div>
+
+          <div class="arrow-col">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#34d399" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </div>
+
+          <div class="acad-card phd">
+            <div>
+              <div class="icon-box">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#34d399" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="6" height="6" rx="1"/><rect x="15" y="3" width="6" height="6" rx="1"/><rect x="9" y="15" width="6" height="6" rx="1"/><path d="M6 9v3a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V9"/><path d="M12 14v1"/></svg>
+              </div>
+              <div class="card-tag" style="color:var(--green)">2025–GÜNÜMÜZ · DOKTORA</div>
+              <h3>Gazi Üniversitesi</h3>
+              <p><strong>Yönetim Bilişim Sistemleri (YBS)</strong></p>
+              <p class="muted" style="margin-top:8px">YZ ajanlı yazılım teslimatında <strong>yönetişim ve doğrulama</strong>; araştırma ürünü: <strong>MDK</strong>.</p>
+            </div>
+            <div class="tag-row">
+              <span class="chip green-c">MDK Orkestrasyon</span>
+              <span class="chip">YZ Yönetişimi</span>
+              <span class="chip">Strateji</span>
+            </div>
+          </div>
+        </div>
+        <div class="hub-bar" style="justify-content:space-between">
+          <span><strong>Akademik Yörünge:</strong> Nicel Temel (İstatistik) → Yapay Zekâ &amp; NLP → Sosyoteknik Sistemler &amp; Ajan Yönetişimi (YBS)</span>
+          <span class="chip cyan-c">Ankara · Gazi Üniv.</span>
         </div>
       </main>
       <footer class="s-foot">
@@ -328,7 +459,7 @@
       </footer>
     </section>
 
-    <section class="slide" data-index="3" data-note="03:00–05:00 | İş deneyimimi HAVELSAN ve ETİYA başlıklarında, doğrudan rol ve projeler üzerinden özetleyin.">
+    <section class="slide" data-index="3" data-note="03:00–05:00 | İş deneyimimi HAVELSAN ve ETİYA başlıklarında, doğrudan roller ve projeler üzerinden özetleyin.">
       <header class="s-head">
         <div class="kicker">SLAYT 3 · BEN KİMİM? (2/2)</div>
         <h1>İş Deneyimim &amp; Projelerim</h1>
@@ -336,32 +467,51 @@
       <main class="s-body">
         <div class="two-col">
           <div class="card">
-            <div class="card-tag">HAVELSAN A.Ş. · 2021–2023</div>
-            <h3>Roller &amp; Sorumluluklar</h3>
-            <ul class="clean-list" style="margin-bottom:12px">
-              <li><strong>İş Geliştirme Direktörlüğü</strong> — Çözüm Mühendisliği</li>
-              <li><strong>Proje Gözetleme Ofisi (PMO)</strong></li>
-              <li><strong>İş Süreçleri Mühendisi</strong> — <strong>CMMI Seviye 3</strong> dokümantasyon hazırlama</li>
-            </ul>
-            <div class="card-tag" style="margin-top:10px">PROJELERİM</div>
-            <ul class="clean-list">
-              <li><strong>Hazine ve Maliye Bakanlığı Dijital Dönüşüm:</strong> 4,5M+ kullanıcı, 10+ modül gereksinim &amp; süreç analizi</li>
-              <li><strong>KOVAN ERP İK / Bordro Modülü:</strong> 5.000+ çalışanlı kurum için ERP uyarlama</li>
-            </ul>
+            <div class="co-head">
+              <div class="co-logo hav">H</div>
+              <div>
+                <h3 style="margin:0">HAVELSAN A.Ş.</h3>
+                <div class="muted">2021–2023 · Ankara · Savunma &amp; Kamu Dijital Dönüşüm</div>
+              </div>
+            </div>
+            <div class="role-pills">
+              <div class="role-pill"><span><strong>İş Geliştirme Direktörlüğü</strong></span><span class="chip cyan-c">Çözüm Mühendisliği</span></div>
+              <div class="role-pill"><span><strong>Proje Gözetleme Ofisi</strong></span><span class="chip">PMO</span></div>
+              <div class="role-pill"><span><strong>İş Süreçleri Mühendisi</strong></span><span class="chip amber-c">CMMI Seviye 3</span></div>
+            </div>
+            <div class="card-tag">ÖNE ÇIKAN PROJELERİM</div>
+            <div class="proj-grid-2">
+              <div class="proj-tile">
+                <strong>Hazine &amp; Maliye Platformu</strong>
+                <span class="m-badge">4,5M+ Kullanıcı · 10+ Modül</span><br>Gereksinim, süreç &amp; SRS analizi
+              </div>
+              <div class="proj-tile">
+                <strong>KOVAN ERP İK / Bordro</strong>
+                <span class="m-badge">5.000+ Çalışan</span><br>Kurumsal ERP bordro uyarlama
+              </div>
+            </div>
           </div>
+
           <div class="card good">
-            <div class="card-tag">ETİYA A.Ş. · 2023–GÜNÜMÜZ</div>
-            <h3>Ürünler &amp; Öne Çıkan Çalışmalar</h3>
-            <ul class="clean-list" style="margin-bottom:12px">
-              <li><strong>Loyalty Ürünü:</strong> Fikirden lansmana, 7 mikroservisli Open API mimarisi</li>
-              <li><strong>YZ Hackathon (40 Takımda 1.lik):</strong> RAG tabanlı kurumsal chatbot platformu (+%35 analist verimliliği)</li>
-              <li><strong>Sipariş Altyapısı (OMS):</strong> E-ticaret satış ve sipariş yönetimi platformu (5 proje / 2 canlı)</li>
-            </ul>
-            <div class="card-tag" style="margin-top:10px">YAPTIĞIM PROJELER</div>
-            <ul class="clean-list">
-              <li><strong>DBeaver-MM</strong> (50 kullanıcılı iç araç) · <strong>TuvAI</strong> (on-premise LLM Ar-Ge)</li>
-              <li><strong>NexusOS</strong> (TM Forum Catalyst — Moonshot Ödülü) · <strong>adımadım</strong> (sesten kılavuz)</li>
-            </ul>
+            <div class="co-head">
+              <div class="co-logo eti">E</div>
+              <div>
+                <h3 style="margin:0">ETİYA A.Ş.</h3>
+                <div class="muted">2023–Günümüz · Ankara · Telekom BSS &amp; YZ Ürün Yönetimi</div>
+              </div>
+            </div>
+            <div class="role-pills">
+              <div class="role-pill"><span><strong>Loyalty Ürünü</strong></span><span class="chip green-c">7 Mikroservis · Open API</span></div>
+              <div class="role-pill"><span><strong>YZ Hackathon (RAG Chatbot)</strong></span><span class="chip amber-c">1. / 40 Takım · +%35 Verim</span></div>
+              <div class="role-pill"><span><strong>Sipariş Altyapısı (OMS)</strong></span><span class="chip cyan-c">5 Proje · 2 Canlı</span></div>
+            </div>
+            <div class="card-tag" style="color:var(--green)">YAPTIĞIM PROJELER</div>
+            <div class="proj-grid-2">
+              <div class="proj-tile"><strong>DBeaver-MM</strong><span class="m-badge">50 Kullanıcı</span> · İç veritabanı aracı</div>
+              <div class="proj-tile"><strong>TuvAI (Ar-Ge)</strong><span class="m-badge">On-Premise LLM</span> · Lisans bağımsız</div>
+              <div class="proj-tile"><strong>NexusOS</strong><span class="m-badge">Moonshot Ödülü</span> · TM Forum Catalyst</div>
+              <div class="proj-tile"><strong>adımadım</strong><span class="m-badge">Ses → Kılavuz</span> · Dokümantasyon aracı</div>
+            </div>
           </div>
         </div>
       </main>
@@ -377,29 +527,56 @@
         <h1>ETİYA Kimdir?</h1>
       </header>
       <main class="s-body">
-        <div class="strip">
-          <div><strong class="cyan-txt" style="font-size:20px">2004</strong> Kuruluş (Türkiye merkezli global yazılım şirketi)</div>
-          <div><strong class="green" style="font-size:20px">3 Kıta · 7 Ülke</strong> İstanbul, Ankara, İzmir · Amsterdam, Montreal, Dubai, Singapur, Lviv, ABD</div>
-          <div><strong class="amber" style="font-size:20px">1.600+</strong> Teknoloji Uzmanı</div>
+        <div class="etiya-kpis">
+          <div class="e-kpi">
+            <div class="icon-box" style="margin:0">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+            </div>
+            <div><div class="e-kpi-num cyan">2004</div><div class="e-kpi-lbl">Türkiye merkezli küresel yazılım şirketi</div></div>
+          </div>
+          <div class="e-kpi">
+            <div class="icon-box" style="margin:0;background:rgba(52,211,153,0.14);border-color:rgba(52,211,153,0.4)">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#34d399" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </div>
+            <div><div class="e-kpi-num green">3 Kıta · 7 Ülke</div><div class="e-kpi-lbl">Küresel ofis ve teslimat ağı</div></div>
+          </div>
+          <div class="e-kpi">
+            <div class="icon-box" style="margin:0;background:rgba(251,191,36,0.14);border-color:rgba(251,191,36,0.4)">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fbbf24" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <div><div class="e-kpi-num amber">1.600+</div><div class="e-kpi-lbl">Teknoloji ve dönüşüm uzmanı</div></div>
+          </div>
         </div>
+
         <div class="two-col">
           <div class="card">
-            <div class="card-tag">NE YAPIYORUZ? · TELEKOM BSS &amp; YAPAY ZEKÂ</div>
-            <ul class="clean-list">
-              <li><strong>Autonomous BSS &amp; Agentic AI:</strong> Telekom operatörleri, finans ve perakende için YZ-yerel (AI-native) dijital dönüşüm platformları.</li>
-              <li><strong>Çekirdek Ürünler:</strong> CRM, Ürün Kataloğu, Sipariş Yönetimi (OMS), Faturalama ve <strong>Müşterinin Dijital İkizi (DoTC)</strong>.</li>
-              <li><strong>Küresel Standart:</strong> Bulut-yerel mikroservisler ve <strong>TM Forum Open Digital Architecture (ODA)</strong> / Open API uyumluluğu.</li>
-            </ul>
+            <div class="card-tag">MİMARİ &amp; ÜRÜN YIĞINI · AUTONOMOUS BSS</div>
+            <div class="stack-box">
+              <div class="stack-layer l1"><strong>Agentic AI &amp; Müşterinin Dijital İkizi (DoTC)</strong><br><span class="muted">İnsan yönetişiminde otonom büyüme ve simülasyon</span></div>
+              <div class="stack-layer l2"><strong>Çekirdek BSS Platformu</strong><br><span class="muted">CRM · Ürün Kataloğu · Sipariş Yönetimi (OMS) · Faturalama</span></div>
+              <div class="stack-layer l3"><strong>Bulut-Yerel &amp; TM Forum ODA</strong><br><span class="muted">Mikroservis mimarisi ve küresel Open API standartları</span></div>
+            </div>
           </div>
           <div class="card good">
-            <div class="card-tag">2025–2026 ULUSLARARASI BAŞARILAR</div>
-            <ul class="clean-list">
-              <li><strong>Gartner Magic Quadrant (2026):</strong> <em>CSP AI-Enabled Marketing &amp; Sales</em> kategorisinde <strong>Visionary</strong>.</li>
-              <li><strong>The Fast Mode Awards (2026):</strong> Autonomous BSS ile <strong>“AI Gamechanger for Growth”</strong>.</li>
-              <li><strong>Pipeline Innovation Awards (2025):</strong> <em>Most Innovative Technology Provider</em> dahil <strong>5 büyük ödül</strong>.</li>
-              <li><strong>İhracat &amp; İşveren:</strong> Yazılım hizmet ihracatı şampiyonları &amp; LinkedIn Top Companies listeleri.</li>
-            </ul>
+            <div class="card-tag" style="color:var(--green)">2025–2026 ULUSLARARASI ÖDÜLLER</div>
+            <div class="award-list">
+              <div class="award-row"><span>🏆</span><div><strong>Gartner Magic Quadrant (2026)</strong> — CSP AI Marketing &amp; Sales <strong>Visionary</strong></div></div>
+              <div class="award-row"><span>🚀</span><div><strong>The Fast Mode Awards (2026)</strong> — Autonomous BSS ile <strong>AI Gamechanger</strong></div></div>
+              <div class="award-row"><span>⭐</span><div><strong>Pipeline Innovation Awards (2025)</strong> — <em>Most Innovative Provider</em> dahil <strong>5 Ödül</strong></div></div>
+              <div class="award-row"><span>🌍</span><div><strong>Yazılım Hizmet İhracatı Şampiyonları</strong> &amp; LinkedIn Top Companies</div></div>
+            </div>
           </div>
+        </div>
+
+        <div class="hub-bar">
+          <strong>Küresel Ofisler:</strong>
+          <span class="chip cyan-c">🇹🇷 İstanbul · Ankara · İzmir</span>
+          <span class="chip">🇳🇱 Amsterdam</span>
+          <span class="chip">🇨🇦 Montreal</span>
+          <span class="chip">🇦🇪 Dubai</span>
+          <span class="chip">🇸🇬 Singapur</span>
+          <span class="chip">🇺🇦 Lviv</span>
+          <span class="chip">🇺🇸 ABD</span>
         </div>
       </main>
       <footer class="s-foot">
