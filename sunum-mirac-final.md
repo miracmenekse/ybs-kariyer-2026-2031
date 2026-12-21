@@ -202,7 +202,19 @@ Kıdemli Teknik Ürün Sahibi (ETİYA) · YBS Doktora Adayı (Gazi Üniversitesi
 
 ---
 
-## Slayt 14: Tuzak Uyarısı — "Sertifika Koleksiyonculuğu"
+## Slayt 14: Yetkinlik Profillerinin Evrimi — Geçmiş → Bugün → Yarın
+
+| Dönem | Profil | Yapı | Ne Değişti? |
+|---|---|---|---|
+| **Geçmiş (1990–2023)** | **`I` → `T-Tipi`** | 1 dikey uzmanlık + yatay iş/iletişim barı | Klasik YBS/IS2020 vaadi `[D1-24]`. Risk: çok disiplinli belirsizlik (`Ucucu, Gök & Gökçen, 2025` — Gazi YBS `[D1-21]`). |
+| **Bugün (2023–2026)** | **`π` (Pi) & `M-Tipi`** | 2–3 derin dikey + geniş yatay temel | Tekil rutin dikey metalaştı; 22.352 ilanda hibrit KSA + 12 GenAI okuryazarlığı yetkinliği aranıyor `[D1-19]`, `[D1-20]`, `[D1-23]`. |
+| **Yarın (2026–2031)** | **`A-Tipi` (Ajan Çağı)** `[D4-08]` `[Yorum]` | **Sol Bacak:** Alan Yargısı + **Sağ Bacak:** YZ/Ajan Akıcılığı + **Yatay Köprü:** Orkestrasyon & Doğrulama | Ajan yürütür; insan **karar, doğrulama kapısı ve hesap verebilirliği** üstlenir `[D1-02]`, `[D2-03]`. |
+
+> **Konuşmacı Notu:** *"Tuzak: 'Her şeyden biraz biliyorum' diyen sığ çizgi (`—`) profili! Hedef: Mezuniyette **π-tipi** (1 alan bacağı + 1 veri/YZ bacağı), ilk 2 iş yılında **A-tipi** (iki bacağı doğrulama ve orkestrasyon köprüsüyle birleştiren YBS profesyoneli)."*
+
+---
+
+## Slayt 15: Tuzak Uyarısı — "Sertifika Koleksiyonculuğu"
 
 > *"Most people who want to become AI PMs are going about it completely backwards. They're collecting certificates, taking courses after courses, and building zero real-world experience."*  
 > — Aishwarya Srinivasan (Eski Google, Microsoft, IBM, 2026) `[D4-02]`

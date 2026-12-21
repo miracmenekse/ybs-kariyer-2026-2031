@@ -14,7 +14,8 @@ Bu depo, **Yönetim Bilişim Sistemleri (YBS / MIS) son sınıf öğrencileri** 
 |---|---|
 | **0. Canlı Sunum (Tarayıcıda Tam Ekran Aç — `←/→`, `F`)** | **[sunum.html (Canlı GitHub Pages)](https://miracmenekse.github.io/ybs-kariyer-2026-2031/sunum.html)** · [Dosyayı İndir](sunum.html) |
 | **1. Nereye Başvuracağım? (22 Aday / Genç Yetenek Programı + Resmi Linkler)** | [aday-programlari-rehberi.md](aday-programlari-rehberi.md) |
-| **2. Sunum Slaytları (18 Slayt — Konuşmacı Notlarıyla)** | [sunum-mirac-final.md](sunum-mirac-final.md) |
+| **2. Sunum Slaytları (19 Slayt — Konuşmacı Notlarıyla)** | [sunum-mirac-final.md](sunum-mirac-final.md) |
+| **2B. Yetkinlik Profillerinin Evrimi (`I → T → π/M → A-Tipi`: Geçmiş, Bugün, Yarın)** | [yetkinlik-profilleri-donusumu.md](yetkinlik-profilleri-donusumu.md) |
 | **3. Hızlı Özet Rapor (Rol Tablosu, Öngörülebilirlik Matrisi, Yetkinlik Haritası, İnsanlar Ne Diyor?)** | [rapor.md](rapor.md) |
 | **4. Kapsamlı Detaylı Rapor (Tam Analiz ve Metodoloji)** | [detayli-rapor.md](detayli-rapor.md) |
 | **5. Doğrulanmış Tam Kaynakça (D1–D4: 37 Kaynak Grubu, DOI & Birincil URL)** | [kaynakca.md](kaynakca.md) |

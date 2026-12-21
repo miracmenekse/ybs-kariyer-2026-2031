@@ -152,6 +152,48 @@
   3. **Data Scientists (Veri Bilimcileri):** https://www.bls.gov/ooh/math/data-scientists.htm  
      - 2025 İş Sayısı: `275,600` | 2025–2035 Büyüme: **`+35% (Much faster than average)`** (`+95,400` net artış) | 2025 Medyan Ücret: `$120,230/yıl`
 
+### `[D1-19]` Annapureddy, R., Fornaroli, A., & Gatica-Perez, D. (2025)
+- **Başlık:** Generative AI Literacy: Twelve Defining Competencies
+- **Yayın Yeri:** *Digital Government: Research and Practice* (ACM)
+- **DOI / URL:** `10.1145/3685680` — https://doi.org/10.1145/3685680
+- **Atıf (OpenAlex):** 530 | **Doğrulama:** K1–K2 (`ham/q5_competency_profiles.json`)
+- **Özet Kanıt:** Üretken YZ okuryazarlığını temel YZ bilgisinden prompt mühendisliğine, programlama okuryazarlığından etik/hukuki değerlendirmeye uzanan **12 tanımlayıcı yetkinlik** olarak modeller.
+
+### `[D1-20]` Bluemelhuber, B., & Langer, B. (2026)
+- **Başlık:** Generative AI Competencies in Demand: A Job Market Analysis of Knowledge, Skills, and Abilities
+- **Yayın Yeri:** *Hawaii International Conference on System Sciences (HICSS)*
+- **DOI / URL:** `10.24251/hicss.2026.025` — https://doi.org/10.24251/hicss.2026.025
+- **Atıf (OpenAlex):** 5 | **Doğrulama:** K1–K2 (`ham/q5_competency_profiles.json`)
+- **Özet Kanıt:** 22.352 GenAI iş ilanını (Stepstone) analiz ederek yeni rollerde talep edilen bilgi, beceri ve yetenek (KSA) bileşimlerini haritalar.
+
+### `[D1-21]` Ucucu, A., Gok, B., & Gokcen, H. (2025)
+- **Başlık:** Standardizing Competencies in Management Information Systems
+- **Yayın Yeri:** *The Eurasia Proceedings of Science Technology Engineering and Mathematics (EPSTEM)*
+- **DOI / URL:** `10.55549/epstem.1805189` — https://doi.org/10.55549/epstem.1805189
+- **Atıf (OpenAlex):** 1 | **Doğrulama:** K1–K2 (`ham/q5_competency_profiles.json`)
+- **Özet Kanıt:** YBS (MIS) disiplininin çok disiplinli doğasının geniş istihdam alanı sağlarken çekirdek mezun yetkinliklerinin tanımlanması ve standartlaştırılmasında belirsizlik yarattığını inceler.
+
+### `[D1-22]` Chen, L. (2022)
+- **Başlık:** Current and Future Artificial Intelligence (AI) Curriculum in Business School: A Text Mining Analysis
+- **Yayın Yeri:** *Journal of Information Systems Education (JISE)*
+- **DOI / URL:** `10.62273/afmz5171` — https://doi.org/10.62273/afmz5171
+- **Atıf (OpenAlex):** 52 | **Doğrulama:** K1–K2 (`ham/q5_competency_profiles.json`)
+- **Özet Kanıt:** IS2020 ve MSIS2016 küresel YBS yetkinlik modellerine dayalı olarak işletme okulları için teknik YZ müfredatı ve yetkinlik modeli geliştirir.
+
+### `[D1-23]` Khukhunaishvili, N., & Zhghenti, T. (2026)
+- **Başlık:** Mapping the Skill Architecture of Generative AI Occupations: Evidence from Global Job Postings
+- **Yayın Yeri:** *Humanities and Social Sciences Quarterly*
+- **DOI / URL:** `10.7862/rz.2026.hss.03` — https://doi.org/10.7862/rz.2026.hss.03
+- **Atıf (OpenAlex):** 2 | **Doğrulama:** K1–K2 (`ham/q5_competency_profiles.json`)
+- **Özet Kanıt:** 703 küresel iş ilanıyla GenAI'nın ara sıra kullanılan bir araçtan çıkıp mesleklerin çekirdek beceri mimarisine dönüşümünü inceler.
+
+### `[D1-24]` Leidig, P. M., & Salmela, H. — ACM / AIS Joint Task Force (2020)
+- **Başlık:** IS2020: A Competency Model for Undergraduate Programs in Information Systems
+- **Yayın Yeri:** *ACM / AIS*
+- **DOI / URL:** `10.1145/3460863` — https://doi.org/10.1145/3460863
+- **Doğrulama:** K1 (MiR&D `tez/kaynakca/notebooklm-tur3.md` A2 standart kaydı)
+- **Özet Kanıt:** YBS lisans eğitimini ders listesinden çıkarıp bilgi, beceri ve yatkınlık (*knowledge, skills, dispositions*) temelli T-tipi yetkinlik modeline taşır.
+
 ---
 
 ## D2 — Yöntemi Açık Kurumsal ve Uluslararası Kuruluş Raporları
@@ -318,6 +360,10 @@
   - BilgisayarKavramlari — *Yönetim Bilişim Sistemleri'nde Kariyer Yolculuğu: YBS Okuyorum/Mezun Oldum, Peki Ya Sonra Ne Olacak?* (https://www.youtube.com/watch?v=NQp-716IbzE)
   - Yunus Efe — *ybs soru-cevap | işsiz kalmak, hangi şehir??* (https://www.youtube.com/watch?v=atIZNvMP0cQ, 27K+ izlenme)
 - **Not:** Forum özetlerinde (DonanımHaber, Ekşi/Reddit yansımaları, kariyer blogları) öne çıkan temalar K2 düzeyinde ikincil topluluk nabzı olarak raporlanmıştır.
+
+### `[D4-08]` Yetkinlik Şekilleri Sektör Çerçeveleri (`I → T → π/M → A-Tipi`, 2025–2026)
+- **Kapsam:** İnsan kaynakları ve yetenek yönetimi pratisyen literatürü (i4cp, CFA Institute, PeerGrowth, CertiProf 2025–2026 web derlemesi — D4 gri literatür).
+- **Özet Kanıt:** Tekil dikey uzmanlığın (`I-tipi`) YZ ile metalaşması sonucu çoklu dikey (`π` ve `M-tipi`) ile alan uzmanlığı + YZ akıcılığı + orkestrasyon köprüsünü birleştiren `A-tipi` (*A-shaped*) yetkinlik çerçevesine geçiş tartışılmaktadır.
 
 ---
 

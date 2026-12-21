@@ -1,0 +1,3371 @@
+{
+  "queries": [
+    "T-shaped skills generative AI workforce",
+    "T-shaped Pi-shaped M-shaped competencies information systems",
+    "IS2020 competency model generative AI"
+  ],
+  "start_year": 2020,
+  "end_year": 2026,
+  "per_source_hits": {
+    "open_alex": 36,
+    "arxiv": 12,
+    "crossref": 24
+  },
+  "unique_papers": 72,
+  "duplicates_merged": 0,
+  "papers_dropped_by_min_score": 0,
+  "papers": [
+    {
+      "title": "Current and Future Artificial Intelligence (AI) Curriculum in Business School: A Text Mining Analysis",
+      "authors": [
+        "Liqiang Chen"
+      ],
+      "year": 2022,
+      "abstract": "This study examines the current status of the AI curriculum in both undergraduate and graduate business schools and provides recommendations for future AI curriculum development. The study develops a technical competency model for AI curriculum based on both MSIS2016 - Global Competency Model for Graduate Degree Programs in Information Systems and IS2020 - A Competency Model for Undergraduate Programs in Information Systems and the AI technical competencies.",
+      "url": "https://doi.org/10.62273/afmz5171",
+      "venue": "Journal of Information Systems Education",
+      "citation_count": 52,
+      "publication_date": "2022-01-01",
+      "source": "open_alex",
+      "doi": "10.62273/afmz5171",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W7172277975",
+          "doi": "https://doi.org/10.62273/afmz5171",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": true,
+          "oa_status": "bronze",
+          "authors": [
+            {
+              "raw_name": "Liqiang Chen",
+              "display_name": "Liqiang Chen",
+              "id": "https://openalex.org/A5100768112",
+              "orcid": "https://orcid.org/0009-0009-1778-4132"
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://doi.org/10.62273/afmz5171",
+              "pdf_url": "https://jise.org/Volume33/n4/JISE2022v33n4pp416-426.pdf",
+              "is_oa": true,
+              "license": null,
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S5407008305"
+            },
+            {
+              "landing_page_url": "https://aisel.aisnet.org/jise/vol33/iss4/8",
+              "pdf_url": null,
+              "is_oa": false,
+              "license": null,
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S7407122630"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 6,
+      "is_survey": false
+    },
+    {
+      "title": "MAPPING THE SKILL ARCHITECTURE OF GENERATIVE AI OCCUPATIONS: EVIDENCE FROM GLOBAL JOB POSTINGS",
+      "authors": [
+        "Natia KHUKHUNAISHVILI",
+        "Tsotne ZHGHENTI"
+      ],
+      "year": 2026,
+      "abstract": "Generative artificial intelligence is creating new occupational fields in which working with these systems is the core task rather than an occasional tool, yet most labour-market discussion remains theoretical and disconnected from concrete skill requirements. This study addresses this gap by examining how employers structure skill demands and roles in GenAI-intensive occupations in mature labour markets. Using 703 job postings from North America, the European Economic Area and the United Kingdom, postings were coded by business use case, technical and governance-related skills, and occupation based on the International Standard Classification of Occupations and analysed through skill co-occurrence patterns. The results reveal a clear competency hierarchy, with cloud infrastructure, model deployment and security and compliance forming a shared backbone across use cases, while frontend and prompt-interaction skills remain niche. Employers typically demand recurring skill bundles rather than isolated skills, anchoring technical core roles, while business-facing roles concentrate on governance and decision-support applications. Overall, these labour markets are consolidating around common infrastructural bundles while simultaneously producing specialised organisational niches, offering practical insights for curriculum design, workforce development and organisational planning.",
+      "url": "https://doi.org/10.7862/rz.2026.hss.03",
+      "venue": "Humanities and Social Sciences quarterly",
+      "citation_count": 2,
+      "publication_date": "2026-03-31",
+      "source": "open_alex",
+      "doi": "10.7862/rz.2026.hss.03",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W7160184820",
+          "doi": "https://doi.org/10.7862/rz.2026.hss.03",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": true,
+          "oa_status": "diamond",
+          "authors": [
+            {
+              "raw_name": "Natia KHUKHUNAISHVILI",
+              "display_name": "Natia Khukhunaishvili",
+              "id": "https://openalex.org/A5119817427",
+              "orcid": "https://orcid.org/0009-0001-7256-9445"
+            },
+            {
+              "raw_name": "Tsotne ZHGHENTI",
+              "display_name": "Tsotne Zhghenti",
+              "id": "https://openalex.org/A5029929433",
+              "orcid": "https://orcid.org/0000-0002-6779-172X"
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://doi.org/10.7862/rz.2026.hss.03",
+              "pdf_url": "https://journals.prz.edu.pl/hss/article/download/2228/1612",
+              "is_oa": true,
+              "license": "cc-by-nc-nd",
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S4210186452"
+            },
+            {
+              "landing_page_url": "https://doaj.org/article/db549505e15342c0a58dea361a997722",
+              "pdf_url": null,
+              "is_oa": false,
+              "license": null,
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S4306401280"
+            },
+            {
+              "landing_page_url": "https://zenodo.org/records/21356089",
+              "pdf_url": null,
+              "is_oa": true,
+              "license": "other-oa",
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S4306400562"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 6,
+      "is_survey": false
+    },
+    {
+      "title": "Generative AI Competencies – Framework and Maturity Model for Users in Their Work Settings",
+      "authors": [
+        "Sascha Armutat",
+        "Malte Wattenberg",
+        "Nina Mauritz",
+        "Swetlana Franken"
+      ],
+      "year": 2025,
+      "abstract": "The increasing use of generative artificial intelligence (GenAI) is changing work processes in companies and requires new competencies from employees. While existing competency models primarily focus on general AI, they do not sufficiently account for the unique features of generative systems. The aim of this article is therefore to develop a specific AI competency framework and maturity model for the successful and reflective use of GenAI in a corporate context. Based on a design science approach, relevant skills were tested for their transferability, supplemented with GenAI-specific competencies, and operationalized along defined maturity levels. A consultation with experts was conducted to evaluate the model. The result encompasses three competency areas – digital/technological, social, and cognitive competencies – with a total of 18 individual competencies, mapped to three maturity levels of GenAI use in companies. The model supports researchers and practitioners alike in systematically assessing competency levels within companies, identifying potential areas for improvement, and developing targeted strategies for competency development.",
+      "url": "https://doi.org/10.34190/icair.5.1.4371",
+      "venue": "Proceedings of the International Conference on AI Research",
+      "citation_count": 2,
+      "publication_date": "2025-12-04",
+      "source": "open_alex",
+      "doi": "10.34190/icair.5.1.4371",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W4417025828",
+          "doi": "https://doi.org/10.34190/icair.5.1.4371",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": true,
+          "oa_status": "diamond",
+          "authors": [
+            {
+              "raw_name": "Sascha Armutat",
+              "display_name": "Sascha Armutat",
+              "id": "https://openalex.org/A5059735001",
+              "orcid": null
+            },
+            {
+              "raw_name": "Malte Wattenberg",
+              "display_name": "Malte Wattenberg",
+              "id": "https://openalex.org/A5045546505",
+              "orcid": "https://orcid.org/0000-0001-5628-2877"
+            },
+            {
+              "raw_name": "Nina Mauritz",
+              "display_name": "Nina Mauritz",
+              "id": "https://openalex.org/A5046638007",
+              "orcid": null
+            },
+            {
+              "raw_name": "Swetlana Franken",
+              "display_name": "Swetlana Franken",
+              "id": "https://openalex.org/A5049165093",
+              "orcid": "https://orcid.org/0000-0002-9991-3015"
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://doi.org/10.34190/icair.5.1.4371",
+              "pdf_url": "https://papers.academic-conferences.org/index.php/icair/article/download/4371/3947",
+              "is_oa": true,
+              "license": "cc-by-nc-nd",
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S4404676433"
+            },
+            {
+              "landing_page_url": "https://papers.academic-conferences.org/index.php/icair/article/view/4371",
+              "pdf_url": "https://papers.academic-conferences.org/index.php/icair/article/download/4371/4019",
+              "is_oa": true,
+              "license": "cc-by-nc-nd",
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S4404676433"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 6,
+      "is_survey": false
+    },
+    {
+      "title": "Generative AI Literacy: Twelve Defining Competencies",
+      "authors": [
+        "Ravinithesh Annapureddy",
+        "Alessandro Fornaroli",
+        "Daniel Gatica-Perez"
+      ],
+      "year": 2025,
+      "abstract": "This article introduces a competency-based model for generative artificial intelligence (AI) literacy covering essential skills and knowledge areas necessary to interact with generative AI. The competencies range from foundational AI literacy to prompt engineering and programming skills, including ethical and legal considerations. These 12 competencies offer a framework for individuals, policymakers, government officials, and educators looking to navigate and take advantage of the potential of generative AI responsibly. Embedding these competencies into educational programs and professional training initiatives can equip individuals to become responsible and informed users and creators of generative AI. The competencies follow a logical progression and serve as a roadmap for individuals seeking to become familiar with generative AI and for researchers and policymakers to develop assessments, educational programs, guidelines, and regulations.",
+      "url": "https://doi.org/10.1145/3685680",
+      "venue": "Digital Government: Research and Practice",
+      "citation_count": 530,
+      "publication_date": "2025-02-13",
+      "source": "open_alex",
+      "doi": "10.1145/3685680",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W4401288535",
+          "doi": "https://doi.org/10.1145/3685680",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": true,
+          "oa_status": "green",
+          "authors": [
+            {
+              "raw_name": "Ravinithesh Annapureddy",
+              "display_name": "Ravinithesh Reddy Annapureddy",
+              "id": "https://openalex.org/A5067279833",
+              "orcid": "https://orcid.org/0000-0003-4383-020X"
+            },
+            {
+              "raw_name": "Alessandro Fornaroli",
+              "display_name": "Alessandro Fornaroli",
+              "id": "https://openalex.org/A5092581384",
+              "orcid": "https://orcid.org/0000-0002-4231-8231"
+            },
+            {
+              "raw_name": "Daniel Gatica-Perez",
+              "display_name": "Daniel Gática-Pérez",
+              "id": "https://openalex.org/A5012965551",
+              "orcid": "https://orcid.org/0000-0001-5488-2182"
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "http://arxiv.org/abs/2412.12107",
+              "pdf_url": "https://arxiv.org/pdf/2412.12107",
+              "is_oa": true,
+              "license": null,
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S4306400194"
+            },
+            {
+              "landing_page_url": "https://doi.org/10.1145/3685680",
+              "pdf_url": null,
+              "is_oa": false,
+              "license": null,
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S4210232200"
+            },
+            {
+              "landing_page_url": "https://infoscience.epfl.ch/handle/20.500.14299/249650",
+              "pdf_url": null,
+              "is_oa": false,
+              "license": null,
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S4306400487"
+            },
+            {
+              "landing_page_url": "https://zenodo.org/records/13774052",
+              "pdf_url": null,
+              "is_oa": true,
+              "license": "cc-by",
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S4306400562"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 5,
+      "is_survey": false
+    },
+    {
+      "title": "Generative AI Competencies in Demand: A Job Market Analysis of Knowledge, Skills, and Abilities",
+      "authors": [
+        "Benedikt Bluemelhuber",
+        "Benedict Langer"
+      ],
+      "year": 2026,
+      "abstract": "The emergence of generative AI (GenAI) technologies and their rapid organizational adoption are transforming workforce requirements, yet little is known about the evolving competencies needed for GenAI-related roles. It is unclear which knowledge, skills, and abilities (KSAs) are needed to work in this emerging field. To address this knowledge gap, we processed 22,352 job postings from Stepstone in the field of GenAI. Through a text mining approach combining BERTopic modeling, clustering, and expert assessment, we identified 32 distinct KSA topics and classified them into business, technical, and analytical domains. Our findings show that GenAI roles require a diverse set of skills: new GenAI-specific competencies combined with established expertise in technical domains and business functions. We contribute to research by empirically demonstrating which competencies are demanded to work successfully in the GenAI field. Understanding these competencies can guide organizations in workforce planning and support professionals in targeted skill development.",
+      "url": "https://doi.org/10.24251/hicss.2026.025",
+      "venue": "Hawaii International Conference on System Sciences (HICSS)",
+      "citation_count": 5,
+      "publication_date": "2026-01-01",
+      "source": "open_alex",
+      "doi": "10.24251/hicss.2026.025",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W7154259751",
+          "doi": "https://doi.org/10.24251/hicss.2026.025",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": true,
+          "oa_status": "hybrid",
+          "authors": [
+            {
+              "raw_name": "Benedikt Bluemelhuber",
+              "display_name": "Benedikt Bluemelhuber",
+              "id": "https://openalex.org/A5121335013",
+              "orcid": null
+            },
+            {
+              "raw_name": "Benedict Langer",
+              "display_name": "Benedict Langer",
+              "id": "https://openalex.org/A5113422769",
+              "orcid": "https://orcid.org/0000-0002-1893-1896"
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://doi.org/10.24251/hicss.2026.025",
+              "pdf_url": "https://scholarspace.manoa.hawaii.edu/bitstreams/795c1f1d-9eac-4017-a56a-1e08ace84771/download",
+              "is_oa": true,
+              "license": "cc-by-nc-nd",
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S4210195248"
+            },
+            {
+              "landing_page_url": "https://hdl.handle.net/10125/111417",
+              "pdf_url": null,
+              "is_oa": true,
+              "license": "cc-by-nc-nd",
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S4306401722"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 5,
+      "is_survey": false
+    },
+    {
+      "title": "Articulating generative AI information literacy competencies: An ACRL Framework–driven model for academic libraries",
+      "authors": [
+        "Ladislava Khailova",
+        "Melissa Netzband Wathen",
+        "Melissa  S. Jones"
+      ],
+      "year": 2026,
+      "abstract": "Responding to the rapid rise of generative AI (GenAI) use in academic research, this project addresses the growing need for GenAI literacy in higher education by articulating a set of core GenAI information literacy (IL) competencies aligned with the ACRL Framework for Information Literacy for Higher Education (2015). The project drew on a targeted review of emerging GenAI literacy scholarship, mapping identified competencies to the Framework and refining them through iterative synthesis supported by ChatGPT-assisted prompting and human evaluation. Human oversight and disciplinary judgment remained central throughout the process. The resulting ACRL-aligned competency model situates GenAI literacy within established IL principles, providing a foundation for instruction, consultations, and campus-wide GenAI literacy initiatives. The article also discusses early implementations of the competencies at Georgetown University through a train-the-trainer initiative, course-integrated instruction, and workshops.",
+      "url": "https://doi.org/10.11645/20.1.883",
+      "venue": "Journal of Information Literacy",
+      "citation_count": 5,
+      "publication_date": "2026-06-02",
+      "source": "open_alex",
+      "doi": "10.11645/20.1.883",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W7162756187",
+          "doi": "https://doi.org/10.11645/20.1.883",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": true,
+          "oa_status": "diamond",
+          "authors": [
+            {
+              "raw_name": "Ladislava Khailova",
+              "display_name": "Ladislava Khailova",
+              "id": "https://openalex.org/A5051339041",
+              "orcid": null
+            },
+            {
+              "raw_name": "Melissa Netzband Wathen",
+              "display_name": "Melissa Netzband",
+              "id": "https://openalex.org/A5068252527",
+              "orcid": "https://orcid.org/0009-0005-5444-1359"
+            },
+            {
+              "raw_name": "Melissa  S. Jones",
+              "display_name": "Melissa Jones",
+              "id": "https://openalex.org/A5137312593",
+              "orcid": "https://orcid.org/0000-0002-9669-6625"
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://doi.org/10.11645/20.1.883",
+              "pdf_url": "https://journals.cilip.org.uk/jil/article/download/883/771",
+              "is_oa": true,
+              "license": "cc-by-sa",
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S2738112162"
+            },
+            {
+              "landing_page_url": "https://doaj.org/article/53cce438aa5e4342b7638980bd49b38e",
+              "pdf_url": null,
+              "is_oa": false,
+              "license": null,
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S4306401280"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 5,
+      "is_survey": false
+    },
+    {
+      "title": "Modelling information-communicative competence for AI-era designers",
+      "authors": [
+        "Oleksandr O. Musiienko"
+      ],
+      "year": 2026,
+      "abstract": "The rapid diffusion of generative artificial intelligence (AI) in design practice is transforming the professional competencies required of designers, yet the theoretical foundations guiding educational responses remain underdeveloped. A recent scoping review found that 73.7% of studies on generative AI in design education are entirely atheoretical, while domain-specific competency constructs for the AI era remain scarce. This conceptual paper proposes an integrative theoretical framework that (1) operationalises information-communicative competence (ICC) as a four-component construct for designers in the context of AI-driven professional transformation; (2) adapts the TPACK model to account for AI tools and studio pedagogy; and (3) identifies gaps when mapping national design competency standards to ICC. The study employs a conceptual analysis approach combining theory synthesis with framework adaptation. Terminological differentiation situates ICC among adjacent constructs (digital competence, ICT competence, information literacy, media competence). The framework is developed through systematic integration of TPACK, studio pedagogy theory, and competency-based education. ICC is operationalised as a four-component model comprising information-analytical, communicative, technological, and reflective components, each incorporating AI-specific descriptors. An adapted TPACK model reconceptualises Technological Knowledge to encompass prompt engineering, AI tool selection, and critical evaluation of AI outputs. A gap analysis of the Ukrainian B2 Design standard against ICC reveals systematic omissions in AI-related competencies across all four components. The integrative framework synthesises these three pillars into a coherent theoretical foundation for curriculum transformation. The proposed framework addresses the dominant atheoretical trend in generative AI design education research by providing a domain-specific theoretical architecture that can guide curriculum redesign. Its three-pillar structure - what knowledge is needed (TPACK), how it is acquired (studio pedagogy), and what standards require (competency mapping) - offers a replicable model for other professional fields undergoing AI transformation.",
+      "url": "https://doi.org/10.55056/cte.1277",
+      "venue": "CTE Workshop Proceedings",
+      "citation_count": 5,
+      "publication_date": "2026-03-21",
+      "source": "open_alex",
+      "doi": "10.55056/cte.1277",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W7140044697",
+          "doi": "https://doi.org/10.55056/cte.1277",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": true,
+          "oa_status": "diamond",
+          "authors": [
+            {
+              "raw_name": "Oleksandr O. Musiienko",
+              "display_name": "Oleksandr O. Musiienko",
+              "id": "https://openalex.org/A5122896976",
+              "orcid": "https://orcid.org/0000-0003-4906-8172"
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://doi.org/10.55056/cte.1277",
+              "pdf_url": "https://acnsci.org/journal/index.php/cte/article/download/1277/979",
+              "is_oa": true,
+              "license": "cc-by",
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S4387282930"
+            },
+            {
+              "landing_page_url": "https://doaj.org/article/b787f78b73214f37813b67d54389194e",
+              "pdf_url": null,
+              "is_oa": false,
+              "license": null,
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S4306401280"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 5,
+      "is_survey": false
+    },
+    {
+      "title": "Future Skills and (generative) AI – new era, new competencies?",
+      "authors": [
+        "Sarah Haase"
+      ],
+      "year": 2024,
+      "abstract": "Generative Artificial Intelligence (AI) becomes increasingly important. This is why it is crucial to develop skills that complement and exploit the capabilities of AI. The question is what kind of skills individuals will need in the coming years, especially as it is important to use AI tools appropriately. Companies have realised that it is vital to constantly requalify their employees by setting up training programmes. Universities are proposing modules to teach their students how to work with e. g. ChatGPT and researchers as well as institutions are trying to develop competence frameworks. In our paper, we take a closer look at the Digital Competence Framework for Citizens (DigComp 2.2) and the Artificial Intelligence Competences framework (AIComp), two competency models developed to face the challenges focussing on the competence elements for non-technical learners.",
+      "url": "https://doi.org/10.54941/ahfe1005096",
+      "venue": "AHFE international",
+      "citation_count": 2,
+      "publication_date": "2024-01-01",
+      "source": "open_alex",
+      "doi": "10.54941/ahfe1005096",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W4399479556",
+          "doi": "https://doi.org/10.54941/ahfe1005096",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": false,
+          "oa_status": "closed",
+          "authors": [
+            {
+              "raw_name": "Sarah Haase",
+              "display_name": "Sarah Haase",
+              "id": "https://openalex.org/A5109730648",
+              "orcid": null
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "http://dx.doi.org/10.54941/ahfe1005096",
+              "pdf_url": null,
+              "is_oa": false,
+              "license": null,
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S4220651959"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 5,
+      "is_survey": false
+    },
+    {
+      "title": "Standardizing Competencies in Management Information Systems",
+      "authors": [
+        "Ali UCUCU",
+        "Basak GOK",
+        "Hadi GOKCEN"
+      ],
+      "year": 2025,
+      "abstract": "The discipline of Management Information Systems (MIS) is inherently multidisciplinary. Whilethis characteristic enables graduates to be employed across diverse sectors and domains, it also leads toambiguity in the academic positioning of the field. This ambiguity presents significant challenges in definingand standardizing the core competencies expected of MIS graduates. The primary aim of this study is to identifythe fundamental competencies expected from MIS graduates in Türkiye and to categorize these competencieswithin a systematic framework. The research draws upon three primary data sources: university programlearning outcomes, expert opinions, and global competency trends identified by the World Economic Forum. Aqualitative content analysis was conducted using QDA Miner software on the publicly available programoutcomes of 64 MIS programs in Türkiye and the 22 expert opinions in the field. During the analysis, a thematicframework was developed based on six foundational disciplines that inform the MIS field: Computer Science,Operations Research, Management Science, Sociology, Psychology, and Economics. The 29 identifiedcompetencies were synthesized based on their frequency and significance within the data sources. Finally, thesecompetencies were classified into two overarching categories: “personal skills” and “professional skills.” Thisclassification contributes to aligning MIS curricula with industry expectations and global trends and serves as avaluable reference for accreditation and quality assurance processes",
+      "url": "https://doi.org/10.55549/epstem.1805189",
+      "venue": "The Eurasia Proceedings of Science Technology Engineering and Mathematics",
+      "citation_count": 1,
+      "publication_date": "2025-10-27",
+      "source": "open_alex",
+      "doi": "10.55549/epstem.1805189",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W4415501299",
+          "doi": "https://doi.org/10.55549/epstem.1805189",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": true,
+          "oa_status": "hybrid",
+          "authors": [
+            {
+              "raw_name": "Ali UCUCU",
+              "display_name": "Ali Uçucu",
+              "id": "https://openalex.org/A5024114438",
+              "orcid": "https://orcid.org/0000-0002-6135-6735"
+            },
+            {
+              "raw_name": "Basak GOK",
+              "display_name": "Başak Gök",
+              "id": "https://openalex.org/A5029258124",
+              "orcid": "https://orcid.org/0000-0002-8687-5961"
+            },
+            {
+              "raw_name": "Hadi GOKCEN",
+              "display_name": "Hadı Gökċen",
+              "id": "https://openalex.org/A5068530867",
+              "orcid": "https://orcid.org/0000-0002-5163-0008"
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://doi.org/10.55549/epstem.1805189",
+              "pdf_url": "https://epstem.net/index.php/epstem/article/download/1133/1133",
+              "is_oa": true,
+              "license": "cc-by-nc-sa",
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S4387278851"
+            },
+            {
+              "landing_page_url": "https://dergipark.org.tr/en/pub/epstem/article/1805189",
+              "pdf_url": null,
+              "is_oa": false,
+              "license": null,
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S4387278851"
+            },
+            {
+              "landing_page_url": "https://avesis.gazi.edu.tr/publication/details/368deeec-a9a0-4d2d-99be-4a08d131766f/oai",
+              "pdf_url": null,
+              "is_oa": false,
+              "license": null,
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S7407155191"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 5,
+      "is_survey": false
+    },
+    {
+      "title": "Harmonious Competencies and their Role in Enhancing the Effectiveness of Management Information Systems",
+      "authors": [
+        "Sohaib Abdulrahman Tuama"
+      ],
+      "year": 2023,
+      "abstract": "The study aimed to determine the relationship of the impact of the independent variable (harmonious competencies) and its dimensions (communication and communicating skill, knowledge, leader capabilities, and accumulated experiences) on the dependent variable (the effectiveness of management information systems), and to indicate the level of respondents’ response to the variables and the ranking of their dimensions according to priorities and importance, as well as the significance of the hypotheses in the response of the surveyed sample according to personal variables (age, gender, educational qualification, number of years of service in the current job). A total of (60) questionnaires were distributed to the administrative leaders and employees of the Salah al-Din Communications and Post Department, 57 questionnaires were retrieved . the SPSS software was used to extract the statistical data. The study reached a set of conclusions, most notably: The results of the study showed a statistically significant impact at the significance level (0.05) between the two variables the dimensions of harmonious competencies and the effectiveness of management information systems), where the results indicate a strong direct impact, at (0.63), which indicates a the ratio of responsibility (R2 = 0.40), which indicates that the harmonious competencies through its dimensions is responsible for (40%) of the change that occurs in the management information systems in the directorate, and in light of these conclusions, the study reached a number of recommendations, the most important of which are: the investigated organization should review its policy related to the harmonization of competency modeling in line with meeting its needs , and strengthening it through the use of best practices in the application of management information systems in a more effective manner.",
+      "url": "https://openalex.org/W7219318775",
+      "venue": "American Journal of Economics and Business Management",
+      "citation_count": 0,
+      "publication_date": "2023-09-30",
+      "source": "open_alex",
+      "doi": null,
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W7219318775",
+          "doi": null,
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": true,
+          "oa_status": "diamond",
+          "authors": [
+            {
+              "raw_name": "Sohaib Abdulrahman Tuama",
+              "display_name": "Sohaib Abdulrahman Tuama",
+              "id": "https://openalex.org/A5072192032",
+              "orcid": null
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://www.globalresearchnetwork.us/index.php/ajebm/article/view/2451",
+              "pdf_url": "https://www.globalresearchnetwork.us/index.php/ajebm/article/download/2451/2181",
+              "is_oa": true,
+              "license": "cc-by",
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S4210175354"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 5,
+      "is_survey": false
+    },
+    {
+      "title": "DEVELOPING UNIVERSITY STUDENTS’ INDEPENDENT THINKING AND ACADEMIC RESPONSIBILITY COMPETENCIES THROUGH THE USE OF GENERATIVE ARTIFICIAL INTELLIGENCE TECHNOLOGIES IN HIGHER EDUCATION",
+      "authors": [
+        "Abdullayevich Mamadaliev Foziljon",
+        "Mihidil Shavkatjon qizi Ismonova"
+      ],
+      "year": 2026,
+      "abstract": "This article examines the development of university students’ independent thinking, critical analysis, and academic responsibility competencies through the pedagogically purposeful and responsible use of generative artificial intelligence technologies. In contrast to approaches based either on prohibiting generative AI or allowing its unrestricted use, an integrative pedagogical model is proposed that preserves the primacy of human intellectual activity and human decision-making. Within the proposed model, student interaction with artificial intelligence is organized through the sequential stages of problem formulation - initial independent reasoning - interaction with AI - verification against reliable sources - comparison of alternative viewpoints - critical evaluation - independent decision-making - academic responsibility - reflection. A system of criteria is developed for assessing students’ independent thinking and academic responsibility. It includes cognitive, analytical-critical, information-verification, academic-ethical, and reflective components. An integrative competency index based on normalized indicators is proposed for comprehensive assessment. The model conceptualizes generative artificial intelligence not as a substitute for human thinking but as a pedagogical tool capable of strengthening students’ independent intellectual activity when used within a properly designed educational framework.",
+      "url": "https://doi.org/10.70728/c.series.ped.v08.i10.002",
+      "venue": "Qo‘qon DPI Ilmiy xabarlar jurnali",
+      "citation_count": 0,
+      "publication_date": "2026-11-13",
+      "source": "open_alex",
+      "doi": "10.70728/c.series.ped.v08.i10.002",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W7226005971",
+          "doi": "https://doi.org/10.70728/c.series.ped.v08.i10.002",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": true,
+          "oa_status": "hybrid",
+          "authors": [
+            {
+              "raw_name": "Abdullayevich Mamadaliev Foziljon",
+              "display_name": "Abdullayevich Mamadaliev Foziljon",
+              "id": "https://openalex.org/A5161852684",
+              "orcid": null
+            },
+            {
+              "raw_name": "Mihidil Shavkatjon qizi Ismonova",
+              "display_name": "Mihidil Shavkatjon qizi Ismonova",
+              "id": "https://openalex.org/A5161938077",
+              "orcid": null
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://doi.org/10.70728/c.series.ped.v08.i10.002",
+              "pdf_url": "https://journals-kokandsu.uz/index.php/kspi/article/download/8317/8173",
+              "is_oa": true,
+              "license": "cc-by",
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S5407045222"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 5,
+      "is_survey": false
+    },
+    {
+      "title": "Recruiting for Scarcity: A Soft-Systems Analysis of the Niche-Technology Skills Gap in the Indian IT Workforce, Revisited in the Generative-AI Era",
+      "authors": [
+        "Tanmay Srivastava"
+      ],
+      "year": null,
+      "abstract": "<jats:p>This paper examines the recruitment and retention of niche-technology talent in the Indian information-technology (IT) sector using a soft-systems perspective. The analysis was originally developed as a management-consultancy coursework exercise in 2023, built on stakeholder mapping, Soft Systems Methodology (SSM), CATWOE analysis, and a BCG growth-share prioritisation of interventions. The present paper retains that conceptual architecture but reexamines it against 2025-2026 evidence on India's artificial-intelligence (AI) talent gap, IT-sector attrition, and the accelerating adoption of AI in hiring. The re-analysis finds that the structural conflict identified in 2023-IT firms and clients competing for a scarce pool of experienced, nicheskilled professionals, while candidates and hiring teams negotiate under asymmetric informationhas not resolved; if anything, the gap has narrowed in generality (fewer roles are affected) but sharpened in intensity (the affected roles, concentrated in AI, cloud, and data engineering, are harder to fill than before). The paper argues that AI has entered the system twice over: as a driver of the skills shortage (because AI-related roles are now the hardest to fill) and as a candidate solution to it (because AI-assisted screening, upskilling, and workforce analytics are now mainstream HR practice in India). The original recommendation-that firms should prioritise structured training of early-career talent over competing for scarce experienced hires-is reassessed against current evidence and found to remain broadly sound, with an added caveat that AI-literacy training must now be treated as a first-order component of that pipeline rather than an auxiliary skill. Declaration of Generative AI Use Generative AI tools were used under the author's supervision to support literature search and synthesis, drafting assistance, and formatting of this manuscript from the author's original 2023 coursework analysis. All conceptual frameworks, stakeholder judgements, and interpretive conclusions are the author's own. The author reviewed and takes full responsibility for the final content.</jats:p>",
+      "url": "https://doi.org/10.2139/ssrn.7167239",
+      "venue": "",
+      "citation_count": 0,
+      "publication_date": null,
+      "source": "crossref",
+      "doi": "10.2139/ssrn.7167239",
+      "arxiv_id": null,
+      "crossref_metadata": {
+        "type": "posted-content",
+        "is_review_of": []
+      },
+      "found_in": [
+        "crossref"
+      ],
+      "relevance_score": 5,
+      "is_survey": false
+    },
+    {
+      "title": "A Competency Model for Undergraduate Programs in Information Systems",
+      "authors": [
+        "The Joint ACM/AIS IS2020 Task Force",
+        "Paul Leidig",
+        "Hannu Salmela"
+      ],
+      "year": 2021,
+      "abstract": "",
+      "url": "https://doi.org/10.1145/3460863",
+      "venue": "ACM eBooks",
+      "citation_count": 51,
+      "publication_date": "2021-01-03",
+      "source": "open_alex",
+      "doi": "10.1145/3460863",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W4389988086",
+          "doi": "https://doi.org/10.1145/3460863",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": false,
+          "oa_status": "closed",
+          "authors": [
+            {
+              "raw_name": "The Joint ACM/AIS IS2020 Task Force",
+              "display_name": "The Joint ACM AIS IS Task Force",
+              "id": "https://openalex.org/A5093539228",
+              "orcid": null
+            },
+            {
+              "raw_name": "Paul Leidig",
+              "display_name": "Paul M. Leidig",
+              "id": "https://openalex.org/A5021369694",
+              "orcid": "https://orcid.org/0009-0002-2662-8288"
+            },
+            {
+              "raw_name": "Hannu Salmela",
+              "display_name": "Hannu Salmela",
+              "id": "https://openalex.org/A5102969108",
+              "orcid": "https://orcid.org/0000-0002-8302-1397"
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://doi.org/10.1145/3460863",
+              "pdf_url": null,
+              "is_oa": false,
+              "license": null,
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S4306462769"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 4,
+      "is_survey": false
+    },
+    {
+      "title": "Skill Deprioritization: Reorganizing in the Age of Generative Artificial Intelligence",
+      "authors": [
+        "Matteo Devigili",
+        "Erdem Dogukan Yilmaz",
+        "Vibha Gaba",
+        "Henrich Greve"
+      ],
+      "year": 2026,
+      "abstract": "How does generative artificial intelligence (GenAI) reshape the skills that organizations seek as they adapt to a new general-purpose technology? GenAI effectively retrieves data, performs analysis, and conveys information, so it can substitute for workers doing these activities and complement workers relying on them. A natural consequence is skill deprioritization, a systematic reduction in firms’ demand for human skills that GenAI can effectively address as organizations adjust the division of labor and integration of effort. We draw on a theoretically grounded classification of organizing skills—task division, task allocation, information provision, reward distribution, and exception management—and a queuing theory model of organizing efficiency to predict which skills firms will deprioritize first. Using a quasiexperimental design that leverages the introduction of ChatGPT as an exogenous shock, we analyze 1,820 publicly listed U.S. companies and track changes in their hiring demand patterns over a period of a ±12-month window surrounds the shock. We find significant declines in demand for monitoring (reward distribution), operational exceptions, and task division skills, with information provision also showing declines. Task allocation and conflict resolution showed greater stability, suggesting greater reliance on human judgment. These effects intensify following GPT-4’s release, indicating that capability improvements also drive adaptation. Our findings demonstrate that firms engage in immediate and selective skill deprioritization, raising questions about longer-term hollowing out of human expertise in automated domains. We contribute a novel taxonomy of organizing skills, extend queuing theory to the GenAI context, and provide early empirical evidence on how GenAI is reshaping organizational skill demands. This paper was accepted by Anita McGahan, Business Strategy. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.01859 .",
+      "url": "https://doi.org/10.1287/mnsc.2025.01859",
+      "venue": "Management Science",
+      "citation_count": 21,
+      "publication_date": "2026-07-24",
+      "source": "open_alex",
+      "doi": "10.1287/mnsc.2025.01859",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W7170761526",
+          "doi": "https://doi.org/10.1287/mnsc.2025.01859",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": false,
+          "oa_status": "closed",
+          "authors": [
+            {
+              "raw_name": "Matteo Devigili",
+              "display_name": "Matteo Devigili",
+              "id": "https://openalex.org/A5042273817",
+              "orcid": "https://orcid.org/0009-0009-3680-4645"
+            },
+            {
+              "raw_name": "Erdem Dogukan Yilmaz",
+              "display_name": "Erdem Dogukan Yilmaz",
+              "id": "https://openalex.org/A5060998181",
+              "orcid": "https://orcid.org/0000-0002-2727-3557"
+            },
+            {
+              "raw_name": "Vibha Gaba",
+              "display_name": "Vibha Gaba",
+              "id": "https://openalex.org/A5029211774",
+              "orcid": "https://orcid.org/0000-0002-0182-8948"
+            },
+            {
+              "raw_name": "Henrich Greve",
+              "display_name": "Henrich R. Greve",
+              "id": "https://openalex.org/A5091476524",
+              "orcid": "https://orcid.org/0000-0002-7927-6573"
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://doi.org/10.1287/mnsc.2025.01859",
+              "pdf_url": null,
+              "is_oa": false,
+              "license": null,
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S33323087"
+            },
+            {
+              "landing_page_url": "https://hdl.handle.net/11565/4086199",
+              "pdf_url": null,
+              "is_oa": false,
+              "license": null,
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S7407055170"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 4,
+      "is_survey": false
+    },
+    {
+      "title": "Generative AI and the Workforce: What Are the Risks?",
+      "authors": [
+        "Emmanuelle Walkowiak",
+        "Trent MacDonald"
+      ],
+      "year": null,
+      "abstract": "<jats:p>&lt;p&gt;&lt;span&gt;The unprecedented and rapid diffusion of generative AI represents a major disruption for the labour market, bringing new opportunities and risks within the same transformation. Our paper addresses two significant questions: What are the occupations exposed to generative AI in Australia? What are the risks associated with the diffusion of generative AI within occupations? &lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span&gt;This paper introduces a novel methodology to quantify, map, and analyse workers’ exposure to generative AI (GenAI) risks with a task-based approach. By combining the Australian Labour Force Survey, the Australian Skills Classification, and synthetic data, we provide the first evidence-based analysis of the occupational context of risks associated with workers’ use of generative AI. &lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span&gt;The exposure of the Australian workforce to GenAI is substantial with 80% of workers allocating 20% of their time to tasks exposed to Large Language Models (LLMs). LLM use also changes the quality of jobs by exposing workers to new risks, including potential privacy risks in 12% of tasks, cybersecurity in 14%, professional standards breaches in 14%, unethical bias in 14%, misinformation and manipulation in 11%, safety and physical harm in 26%, liability and accountability in 26%, and intellectual property risks in 10%. These mapping demonstrates large potential for productivity gains, for job displacements, and for the transformation of the quality of jobs that could occur with the diffusion of GenAI.&amp;nbsp;&lt;/span&gt;&lt;/p&gt;</jats:p>",
+      "url": "https://doi.org/10.2139/ssrn.4568684",
+      "venue": "",
+      "citation_count": 19,
+      "publication_date": null,
+      "source": "crossref",
+      "doi": "10.2139/ssrn.4568684",
+      "arxiv_id": null,
+      "crossref_metadata": {
+        "type": "posted-content",
+        "is_review_of": []
+      },
+      "found_in": [
+        "crossref"
+      ],
+      "relevance_score": 4,
+      "is_survey": false
+    },
+    {
+      "title": "Framing, Judging, Steering: An Assessable Competency Model for Teach-ing Students to Reason With Generative AI",
+      "authors": [
+        "Apartsin, Alexander",
+        "Aperstein, Yehudit"
+      ],
+      "year": 2026,
+      "abstract": "Generative AI makes answers easy and understanding hard, and uncritical use invites cognitive offloading. Schools still measure unaided performance, yet the real task is to produce good work with AI: framing an ill-defined task, judging the output, and steering the model toward a better result. This ability is rarely assessed in its own right; where measured, it collapses into one \"prompting\" score that cannot diagnose why AI use succeeds or fails. We propose CoRe-3 (Co-Reasoning), a competency model factoring productive AI use into three assessable skills we abbreviate FJS: Framing (specifying an ill-defined task before invoking AI), Judging (evaluating output for errors and unstated assumptions), and Steering (iteratively redirecting the model). Its distinguishing claim is the separation of pre-generation Framing from post-generation Steering, with Judging as the gate between. We ground the skills in theory, state five testable propositions, and instantiate them in CoReasoningLab, an open platform that presents flawed AI output and scores them independently. Over simulated learners (generated and graded by different models), the skills dissociate: each tracks its own manipulated competence while staying flat in the others, and grades become correlated when one competence is shared across all three (convergent and discriminant validity), across grader backends from two providers. Human-rater agreement and outcomes are next; we release the instrument, data, and protocol.",
+      "url": "https://doi.org/10.48550/arxiv.2606.05983",
+      "venue": "arXiv",
+      "citation_count": 3,
+      "publication_date": "2026-06-04",
+      "source": "open_alex",
+      "doi": "10.48550/arxiv.2606.05983",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W7163671652",
+          "doi": "https://doi.org/10.48550/arxiv.2606.05983",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": true,
+          "oa_status": "green",
+          "authors": [
+            {
+              "raw_name": "Apartsin, Alexander",
+              "display_name": "Alexander Apartsin",
+              "id": "https://openalex.org/A5025291178",
+              "orcid": "https://orcid.org/0009-0000-7007-3529"
+            },
+            {
+              "raw_name": "Aperstein, Yehudit",
+              "display_name": "Yehudit Aperstein",
+              "id": "https://openalex.org/A5048487453",
+              "orcid": "https://orcid.org/0000-0001-6390-9463"
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://arxiv.org/abs/2606.05983",
+              "pdf_url": "https://arxiv.org/pdf/2606.05983",
+              "is_oa": true,
+              "license": "cc-by",
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S4306400194"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 4,
+      "is_survey": false
+    },
+    {
+      "title": "Generative AI for Smarter Workforce Planning and Enterprise Resource Decisions",
+      "authors": [
+        "Venkatraman Viswanathan"
+      ],
+      "year": null,
+      "abstract": "<jats:p>This paper introduces a novel generative-AI-driven framework designed to enhance workforce planning and enterprise resource optimization through adaptive, data-centric decision modeling. Building on advances in large language models and predictive analytics, the proposed approach integrates generative reasoning, contextual learning, and simulation-based forecasting to support dynamic staffing, skill matching, and resource allocation decisions. The research conceptualizes an AI-augmented decision intelligence loop that continuously refines recommendations from real-time organizational data, improving accuracy and responsiveness in complex enterprise environments. Comparative analysis demonstrates that the framework enables more proactive, transparent, and efficient resource decisions, advancing the evolution of decision intelligence systems beyond traditional analytics and rule-based paradigms.</jats:p>",
+      "url": "https://doi.org/10.2139/ssrn.6367978",
+      "venue": "",
+      "citation_count": 1,
+      "publication_date": null,
+      "source": "crossref",
+      "doi": "10.2139/ssrn.6367978",
+      "arxiv_id": null,
+      "crossref_metadata": {
+        "type": "posted-content",
+        "is_review_of": []
+      },
+      "found_in": [
+        "crossref"
+      ],
+      "relevance_score": 4,
+      "is_survey": false
+    },
+    {
+      "title": "Information systems competency framework",
+      "authors": [
+        "Pinheiro, Ana Isabel Lopes"
+      ],
+      "year": 2024,
+      "abstract": "A constante evolução tecnológica e a crescente complexidade dos Sistemas de Informação, impõem a necessidade de um levantamento sistemático e rigoroso das competências cruciais para os profissionais da área, de modo a garantir a sua eficácia e adaptabilidade às rápidas exigências tecnológicas do mundo contemporâneo. Deste modo, a presente dissertação propõe-se a conduzir uma investigação abrangente e rigorosa das competências no domínio dos Sistemas de Informação, a partir de uma análise exaustiva da literatura científica existente. Para atingir este propósito, realizou-se uma revisão sistemática das principais fontes bibliográficas e estudos empíricos que abordam as competências na área dos Sistemas de Informação. Assim, a metodologia adotada, de natureza qualitativa e exploratória, envolveu uma análise documental detalhada e um estudo de caso específico, centrado nos resultados de aprendizagem do programa de Mestrado em Engenharia e Gestão de Sistemas de Informação da Universidade do Minho. Os resultados desta investigação culminaram na criação de uma framework integradora, que proporciona uma visão unificada e coerente das competências necessárias para os Gestores de Sistemas de Informação. Esta framework visa ser adaptável a diferentes contextos organizacionais, oferecendo diretrizes claras e estruturadas para a formação e desenvolvimento profissional. Para tal, os relatórios CC2020, IS2020 e MSIS2016 foram utilizados como referências fundamentais na construção da framework, sendo a Taxonomia de Bloom incorporada com o intuito de categorizar as competências em diversos níveis de aprendizagem. Além disso, o estudo também inclui propostas de trabalho futuro, sugerindo linhas de investigação adicionais e aplicações práticas para aprimorar continuamente a formação e a prática profissional na área de Sistemas de Informação. Concluindo, a presente dissertação não só elucida a relevância das competências essenciais em sistemas de informação, como também desenvolve uma ferramenta prática e teórica para a sua avaliação e desenvolvimento. Como tal, este trabalho contribui de forma significativa para a melhoria contínua da prática profissional e para o avanço do conhecimento no domínio dos Sistemas de Informação.",
+      "url": "https://openalex.org/W7222381374",
+      "venue": "Portuguese National Funding Agency for Science, Research and Technology (RCAAP Project by FCT)",
+      "citation_count": 0,
+      "publication_date": "2024-10-24",
+      "source": "open_alex",
+      "doi": null,
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W7222381374",
+          "doi": null,
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": true,
+          "oa_status": "green",
+          "authors": [
+            {
+              "raw_name": "Pinheiro, Ana Isabel Lopes",
+              "display_name": "Ana Isabel Lopes Pinheiro",
+              "id": "https://openalex.org/A5158791581",
+              "orcid": null
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://repositorium.uminho.pt/handle/1822/103996",
+              "pdf_url": null,
+              "is_oa": true,
+              "license": "cc-by-nc-nd",
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S4306402433"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 4,
+      "is_survey": false
+    },
+    {
+      "title": "IS2025 Curriculum Matrix Framework Supplementary Materials",
+      "authors": [
+        "Buzila, Eduard",
+        "Smith-Nunes, Genevieve"
+      ],
+      "year": 2025,
+      "abstract": "Supplementary Material for: IS 2025 updating IS 2020 to Industry 4.0-5.0: A Competency Framework for Pedagogical Innovation through Human-AI Collaboration (Hybrid Intelligences) for Information Systems EducationAbstract: The information systems (IS) community has published IS curricula through its professional associations since the 1970s, yet the rapid advancement of generative artificial intelligence (GenAI) and artificial intelligence (AI) tools necessitates fundamental curriculum transformation beyond traditional revision cycles. In this paper, we seek to exemplify how the current IS curriculum could be updated and designed through the combination of hybrid intelligences (HI) through the assistance of GenAI and AI tools, developing the IS 2025 report as an extrapolated vision of future IS curricula. Keywords: curriculum design, competency framework for pedagogical innovation, industry 5.0, human-AI collaboration.",
+      "url": "https://doi.org/10.5281/zenodo.18018075",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "citation_count": 0,
+      "publication_date": "2025-10-19",
+      "source": "open_alex",
+      "doi": "10.5281/zenodo.18018075",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W7160537755",
+          "doi": "https://doi.org/10.5281/zenodo.18018075",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": true,
+          "oa_status": "green",
+          "authors": [
+            {
+              "raw_name": "Buzila, Eduard",
+              "display_name": "Eduard Buzila",
+              "id": "https://openalex.org/A5005685334",
+              "orcid": "https://orcid.org/0000-0002-5812-6832"
+            },
+            {
+              "raw_name": "Smith-Nunes, Genevieve",
+              "display_name": "Genevieve Smith-Nunes",
+              "id": "https://openalex.org/A5046765053",
+              "orcid": "https://orcid.org/0000-0001-9617-9575"
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://doi.org/10.5281/zenodo.18018075",
+              "pdf_url": null,
+              "is_oa": true,
+              "license": null,
+              "version": null,
+              "source_id": "https://openalex.org/S4306400562"
+            },
+            {
+              "landing_page_url": "https://doi.org/10.5281/zenodo.18018076",
+              "pdf_url": null,
+              "is_oa": true,
+              "license": null,
+              "version": null,
+              "source_id": "https://openalex.org/S4306400562"
+            },
+            {
+              "landing_page_url": "https://doi.org/10.5281/zenodo.20246420",
+              "pdf_url": null,
+              "is_oa": true,
+              "license": null,
+              "version": null,
+              "source_id": "https://openalex.org/S4306400562"
+            },
+            {
+              "landing_page_url": "https://doi.org/10.5281/zenodo.20246495",
+              "pdf_url": null,
+              "is_oa": true,
+              "license": null,
+              "version": null,
+              "source_id": "https://openalex.org/S4306400562"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 4,
+      "is_survey": false
+    },
+    {
+      "title": "Student Adoption Intention, Academic Integrity Risk, and Learning Outcome Perceptions Under the NEP 2020 Framework",
+      "authors": [
+        "Divya Krishnamurthy",
+        "Prasad Venkataraman",
+        "Sneha Balakrishnan"
+      ],
+      "year": 2026,
+      "abstract": "The emergence of generative artificial intelligence tools — most visibly ChatGPT, but including Google Gemini, Microsoft Copilot, and Anthropic’s Claude — has introduced what many educational scholars are describing as the most significant pedagogical disruption since the mass adoption of the internet. Unlike prior educational technologies, which augmented existing learning processes, generative AI can produce complete essays, laboratory reports, mathematical derivations, code, and examination answers indistinguishable from student-generated work, creating a fundamental challenge to assessment-based credentialing systems that have constituted the organisational core of higher education for over a century. In the Indian higher education context, this challenge arrives simultaneously with the implementation of the National Education Policy 2020, which mandates a shift toward competency-based, multidisciplinary, and experiential learning frameworks explicitly designed to move away from rote memorisation and examination performance as the primary educational currency. This creates a paradoxical institutional moment: NEP 2020’s ambition to reorient Indian education toward deeper learning and critical thinking is potentially aligned with the use of generative AI as a learning scaffold — if used to support exploration, research formulation, and iterative thinking — but is simultaneously undermined by AI’s capacity to circumvent precisely the assessment mechanisms through which NEP 2020’s competency gains are meant to be demonstrated and certified. The current study addresses this tension empirically through a Technology Acceptance Model extended with academic integrity risk and NEP 2020 policy alignment as theoretically motivated constructs, applied to survey data from 1,521 undergraduate and postgraduate students across nine Indian universities spanning Tamil Nadu, Andhra Pradesh, Maharashtra, Uttar Pradesh, and West Bengal. The study’s dual-outcome design — treating both learning outcome improvement and academic integrity violation risk as simultaneous consequences of generative AI adoption intention — reflects the field’s emerging consensus that these outcomes are not alternatives but co-occurring consequences of the same adoption behaviour, with their relative magnitude determined by pedagogical context, institutional policy clarity, and individual use orientation. The study’s Indian focus is motivated by three features of the Indian higher education context that are not captured in the predominantly Western empirical literature: the extreme heterogeneity of institutional policy responses, ranging from total prohibition in some state universities to active encouraged integration in IITs and private deemed universities; the language access dimension, where AI tools’ English language bias creates differential access by student linguistic background; and the high-stakes examination culture, where the pressure to perform in terminal written examinations creates a different risk calculus around AI-assisted academic dishonesty than exists in continuous assessment systems typical of European universities.",
+      "url": "https://doi.org/10.5281/zenodo.19351278",
+      "venue": "International Journal of Advanced Engineering Application",
+      "citation_count": 0,
+      "publication_date": "2026-03-14",
+      "source": "open_alex",
+      "doi": "10.5281/zenodo.19351278",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W7147247135",
+          "doi": "https://doi.org/10.5281/zenodo.19351278",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": true,
+          "oa_status": "green",
+          "authors": [
+            {
+              "raw_name": "Divya Krishnamurthy",
+              "display_name": "Divya Krishnamurthy",
+              "id": "https://openalex.org/A5132609528",
+              "orcid": null
+            },
+            {
+              "raw_name": "Prasad Venkataraman",
+              "display_name": "Prasad Venkataraman",
+              "id": "https://openalex.org/A5162182767",
+              "orcid": null
+            },
+            {
+              "raw_name": "Sneha Balakrishnan",
+              "display_name": "Sneha Balakrishnan",
+              "id": "https://openalex.org/A5103903538",
+              "orcid": null
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://doi.org/10.5281/zenodo.19351279",
+              "pdf_url": null,
+              "is_oa": true,
+              "license": "cc-by",
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S4306400562"
+            },
+            {
+              "landing_page_url": "https://doi.org/10.5281/zenodo.19351278",
+              "pdf_url": null,
+              "is_oa": true,
+              "license": "cc-by",
+              "version": null,
+              "source_id": "https://openalex.org/S7407155418"
+            },
+            {
+              "landing_page_url": "https://doi.org/10.5281/zenodo.19351279",
+              "pdf_url": null,
+              "is_oa": true,
+              "license": "cc-by",
+              "version": null,
+              "source_id": "https://openalex.org/S7407155418"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 4,
+      "is_survey": false
+    },
+    {
+      "title": "Foundations of GenIR",
+      "authors": [
+        "Qingyao Ai",
+        "Jingtao Zhan",
+        "Yiqun Liu"
+      ],
+      "year": 2025,
+      "abstract": "The chapter discusses the foundational impact of modern generative AI models on information access (IA) systems. In contrast to traditional AI, the large-scale training and superior data modeling of generative AI models enable them to produce high-quality, human-like responses, which brings brand new opportunities for the development of IA paradigms. In this chapter, we identify and introduce two of them in details, i.e., information generation and information synthesis. Information generation allows AI to create tailored content addressing user needs directly, enhancing user experience with immediate, relevant outputs. Information synthesis leverages the ability of generative AI to integrate and reorganize existing information, providing grounded responses and mitigating issues like model hallucination, which is particularly valuable in scenarios requiring precision and external knowledge. This chapter delves into the foundational aspects of generative models, including architecture, scaling, and training, and discusses their applications in multi-modal scenarios. Additionally, it examines the retrieval-augmented generation paradigm and other methods for corpus modeling and understanding, demonstrating how generative AI can enhance information access systems. It also summarizes potential challenges and fruitful directions for future studies.",
+      "url": "http://arxiv.org/abs/2501.02842v1",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2025-01-06",
+      "source": "arxiv",
+      "doi": null,
+      "arxiv_id": "2501.02842",
+      "found_in": [
+        "arxiv"
+      ],
+      "relevance_score": 4,
+      "is_survey": false
+    },
+    {
+      "title": "The Gen AI Workforce Shift: Mapping Generative AI Exposure Across HR Occupations",
+      "authors": [
+        "Arti Sharma"
+      ],
+      "year": null,
+      "abstract": "<jats:p>Generative Artificial Intelligence (Gen AI) is rapidly transforming the modern workplace, yet its specific impact on Human Resources functions remains underexplored. This study applies a skills-based analytical framework to assess the Gen AI task exposure of 8 HR occupations using task-level data from the O*NET 30.2 Database, comprising 180 HR-specific task statements across occupations ranging from HR Assistants to HR Managers. Each task was scored on a 1 to 5 AI exposure scale using a keyword-based rubric grounded in established automation research. Results indicate that HR Assistants show the highest task exposure score (3.95/5.0), with 58% of their O*NET documented task statements classified as high-exposure. Education Administrators demonstrate the lowest exposure score (3.00/5.0). Skills analysis reveals a bifurcation among top HR competencies: Active Listening and Social Perceptiveness are classified as AI-resistant, while Critical Thinking and Writing show higher AI exposure. These findings carry significant implications for HR workforce planning, reskilling strategies, and the future design of HR roles.</jats:p>",
+      "url": "https://doi.org/10.2139/ssrn.6661020",
+      "venue": "",
+      "citation_count": 0,
+      "publication_date": null,
+      "source": "crossref",
+      "doi": "10.2139/ssrn.6661020",
+      "arxiv_id": null,
+      "crossref_metadata": {
+        "type": "posted-content",
+        "is_review_of": []
+      },
+      "found_in": [
+        "crossref"
+      ],
+      "relevance_score": 4,
+      "is_survey": false
+    },
+    {
+      "title": "AI meets IA: A typology of GenAI-supported work through individual ambidexterity",
+      "authors": [
+        "Nikolina Dragičević Rogge",
+        "Amadeja Lamovšek",
+        "Saša Batistič"
+      ],
+      "year": 2025,
+      "abstract": "As generative artificial intelligence (GenAI) reshapes job roles and creates new challenges for workforce adaptation, managers require a clear framework to navigate this transformation. This study develops a typology of GenAI-supported work grounded in individual ambidexterity (IA), which highlights employees’ capacity to balance exploration and exploitation while navigating competing demands. Through a thorough review of the literature and empirical examples, we identify four GenAI-enabled work types: Design and Innovation, Data Analysis and Insight Evocation, Customer Service and Engagement, and Content Generation and Optimization. These types reflect the interplay of two critical IA tensions – specialization (generalist vs. specialist) and task routinization (routine vs. non-routine), offering insights into how employees can adapt their skills and roles. Our findings provide actionable recommendations for workforce development, including designing targeted skill-building programs, implementing ethical guidelines, and fostering empowering organizational environments. Additionally, we address the psychological and procedural challenges of integrating GenAI into workplaces and propose strategies to align workforce transformation with policy objectives. By bridging theoretical insights with practical recommendations, this study offers managers a structured roadmap for fostering an ambidextrous and resilient workforce in the age of GenAI.",
+      "url": "https://doi.org/10.1016/j.bushor.2025.06.006",
+      "venue": "Business Horizons",
+      "citation_count": 24,
+      "publication_date": "2025-07-02",
+      "source": "open_alex",
+      "doi": "10.1016/j.bushor.2025.06.006",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W4411917950",
+          "doi": "https://doi.org/10.1016/j.bushor.2025.06.006",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": true,
+          "oa_status": "hybrid",
+          "authors": [
+            {
+              "raw_name": "Nikolina Dragičević Rogge",
+              "display_name": "Nikolina Dragičević",
+              "id": "https://openalex.org/A5054823973",
+              "orcid": "https://orcid.org/0000-0003-4046-8487"
+            },
+            {
+              "raw_name": "Amadeja Lamovšek",
+              "display_name": "Amadeja Lamovšek",
+              "id": "https://openalex.org/A5013506080",
+              "orcid": "https://orcid.org/0000-0002-5257-5864"
+            },
+            {
+              "raw_name": "Saša Batistič",
+              "display_name": "Saša Batistič",
+              "id": "https://openalex.org/A5062843367",
+              "orcid": "https://orcid.org/0000-0001-5150-1065"
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://doi.org/10.1016/j.bushor.2025.06.006",
+              "pdf_url": null,
+              "is_oa": true,
+              "license": "cc-by",
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S113237667"
+            },
+            {
+              "landing_page_url": "https://repozitorij.uni-lj.si/IzpisGradiva.php?id=177789",
+              "pdf_url": "https://repozitorij.uni-lj.si/Dokument.php?id=247576&dn=",
+              "is_oa": true,
+              "license": "cc-by",
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S4377196268"
+            },
+            {
+              "landing_page_url": "https://research.tilburguniversity.edu/en/publications/447209d6-991c-4c79-9982-76a8e8553ea7",
+              "pdf_url": "https://repository.tilburguniversity.edu/bitstreams/afc14da9-197d-42ab-97d9-58f7581ca774/download",
+              "is_oa": true,
+              "license": "cc-by",
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S4306401490"
+            },
+            {
+              "landing_page_url": "https://www.croris.hr/crosbi/publikacija/resolve/croris/934585",
+              "pdf_url": null,
+              "is_oa": false,
+              "license": null,
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S7407155632"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 3,
+      "is_survey": false
+    },
+    {
+      "title": "How Generative AI Adoption Alters the Demand for Cognitive and Social Skills Within Roles: A Skill-Centric Analysis",
+      "authors": [
+        "Gulati, Piyush",
+        "Marchetti, Arianna",
+        "Sevcenko, Victoria",
+        "Puranam, Phanish"
+      ],
+      "year": 2025,
+      "abstract": "A common view holds that generative AI (GenAI) automates cognitive tasks, reshaping roles to emphasize social skills over cognitive ones. Drawing on the framework we develop in this paper, we argue that other outcomes are theoretically possible. We analyze seven million job postings from 595 U.S. public firms that adopted GenAI in 2022-2024, estimating difference-in-differences models comparing GenAI-adopting and non-adopting roles around ChatGPT's launch. We find no evidence of greater emphasis on social skills in GenAI-adopting roles; instead, their relative demand for social skills declined by 3.4%, while demand for cognitive skills held steady. This decline reflects the addition of functional administrative skills to roles outside those functions. Concentrated in non-managerial roles, this pattern points toward GenAI-enabled self-service rather than intensified cross-functional coordination.",
+      "url": "https://doi.org/10.48550/arxiv.2503.09212",
+      "venue": "arXiv",
+      "citation_count": 15,
+      "publication_date": "2025-03-12",
+      "source": "open_alex",
+      "doi": "10.48550/arxiv.2503.09212",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W4415101912",
+          "doi": "https://doi.org/10.48550/arxiv.2503.09212",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": true,
+          "oa_status": "green",
+          "authors": [
+            {
+              "raw_name": "Gulati, Piyush",
+              "display_name": "Piyush Gulati",
+              "id": "https://openalex.org/A5093019646",
+              "orcid": "https://orcid.org/0009-0008-5448-7797"
+            },
+            {
+              "raw_name": "Marchetti, Arianna",
+              "display_name": "Arianna Marchetti",
+              "id": "https://openalex.org/A5005557346",
+              "orcid": "https://orcid.org/0000-0002-7566-9898"
+            },
+            {
+              "raw_name": "Sevcenko, Victoria",
+              "display_name": "Victoria Sevcenko",
+              "id": "https://openalex.org/A5102839762",
+              "orcid": "https://orcid.org/0000-0002-6767-5294"
+            },
+            {
+              "raw_name": "Puranam, Phanish",
+              "display_name": "Phanish Puranam",
+              "id": "https://openalex.org/A5015167951",
+              "orcid": "https://orcid.org/0000-0002-0032-8538"
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://arxiv.org/abs/2503.09212",
+              "pdf_url": "https://arxiv.org/pdf/2503.09212",
+              "is_oa": true,
+              "license": "cc-by-sa",
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S4306400194"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 3,
+      "is_survey": false
+    },
+    {
+      "title": "THE IMPACT OF GENERATIVE AI ON WORKFORCE PRODUCTIVITY AND CREATIVE PROBLEM SOLVING",
+      "authors": [
+        "Anuj Arora"
+      ],
+      "year": null,
+      "abstract": "<jats:p>Generative Artificial Intelligence (AI) is revolutionizing industries by augmenting human capabilities in both routine tasks and creative processes. This paper explores the impact of generative AI on workforce productivity and creative problem solving. It examines how AI tools, such as Generative Adversarial Networks (GANs) and Transformer models, are being integrated into workplace environments to automate repetitive tasks, enhance decision-making, and foster innovation. The paper further investigates the role of AI in boosting creativity by enabling faster ideation, improving design processes, and offering new perspectives in problem-solving. Additionally, it addresses the challenges and limitations of implementing generative AI, particularly the need for a balanced approach between human creativity and AI assistance. The findings suggest that while generative AI offers significant potential to improve efficiency and innovation, its integration requires thoughtful consideration of ethical, social, and operational factors.</jats:p>",
+      "url": "https://doi.org/10.2139/ssrn.5268208",
+      "venue": "",
+      "citation_count": 3,
+      "publication_date": null,
+      "source": "crossref",
+      "doi": "10.2139/ssrn.5268208",
+      "arxiv_id": null,
+      "crossref_metadata": {
+        "type": "posted-content",
+        "is_review_of": []
+      },
+      "found_in": [
+        "crossref"
+      ],
+      "relevance_score": 3,
+      "is_survey": false
+    },
+    {
+      "title": "The Impact of Generative AI on Knowledge Workers’ Skills, Productivity and Career Development",
+      "authors": [
+        "Karimov, Akbar"
+      ],
+      "year": 2026,
+      "abstract": "Generative AI raises the productivity of knowledge workers, most for those with the least skill, and this compression ofperformance differences has been widely reported. Less attention has been paid to what happens to the underlying skills ofworkers who rely on the tools, and to the careers that depend on those skills. This paper develops a dynamic model in whichgenerative AI lifts output in proportion to the gap between a worker’s skill and the frontier, while its effect on skill developmentdepends on how the worker uses it: novices who substitute the tool for practice develop skill more slowly, experts who useit to extend their reach develop faster. A simulation over eight years for novice, intermediate and expert workers shows thatnovices gain 93% in productivity in year one but only 36% by year eight, and end with lower underlying skill (0.42) thannovices without the tool (0.50); intermediates gain 27% falling to 20% with slightly higher skill; experts gain 4% with slightlyhigher skill. Because career progression depends on skill rather than on tool-assisted output, novices face a career penaltymasked by their productivity. The paper draws implications for individual workers, for organisations designing roles anddevelopment, and for the structure of knowledge-work careers in which the apprenticeship stage is eroded.",
+      "url": "https://openalex.org/W7224112727",
+      "venue": "International Journal of Recent Advances in Science and Technology",
+      "citation_count": 0,
+      "publication_date": "2026-09-10",
+      "source": "open_alex",
+      "doi": null,
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W7224112727",
+          "doi": null,
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": true,
+          "oa_status": "bronze",
+          "authors": [
+            {
+              "raw_name": "Karimov, Akbar",
+              "display_name": "Akbar Karimov",
+              "id": "https://openalex.org/A5118202614",
+              "orcid": "https://orcid.org/0009-0006-6235-9985"
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://ijrast.in/index.php/ijrast/article/view/153",
+              "pdf_url": "https://ijrast.in/index.php/ijrast/article/download/153/146",
+              "is_oa": true,
+              "license": null,
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S4210223881"
+            },
+            {
+              "landing_page_url": "https://ijrast.in/index.php/ijrast/article/view/175",
+              "pdf_url": null,
+              "is_oa": false,
+              "license": null,
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S4210223881"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 3,
+      "is_survey": false
+    },
+    {
+      "title": "A GRAMMAR FOR INFORMATION SYSTEMS AND TECHNOLOGY COMPETENCIES",
+      "authors": [
+        "Fábio Longo De Moura and Filipe De Sá-Soares"
+      ],
+      "year": 2022,
+      "abstract": "The description of Information Systems and Technology professional competencies requires the articulation of variousconcepts in an integrated structure. The definitions for these concepts are not consensual and the instantiations of theconcepts",
+      "url": "https://doi.org/10.33965/is2022_202201l020",
+      "venue": "",
+      "citation_count": 0,
+      "publication_date": "2022-03-12",
+      "source": "open_alex",
+      "doi": "10.33965/is2022_202201l020",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W4286653223",
+          "doi": "https://doi.org/10.33965/is2022_202201l020",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": true,
+          "oa_status": "gold",
+          "authors": [
+            {
+              "raw_name": "Fábio Longo De Moura and Filipe De Sá-Soares",
+              "display_name": "Fábio Longo De Moura and Filipe De Sá-Soares",
+              "id": null,
+              "orcid": null
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://doi.org/10.33965/is2022_202201l020",
+              "pdf_url": "https://www.iadisportal.org/components/com_booklibrary/ebooks/202201L020.pdf",
+              "is_oa": true,
+              "license": null,
+              "version": "publishedVersion",
+              "source_id": null
+            },
+            {
+              "landing_page_url": "https://repositorium.uminho.pt/handle/1822/88744",
+              "pdf_url": null,
+              "is_oa": true,
+              "license": "cc-by-nc-nd",
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S4306402433"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 3,
+      "is_survey": false
+    },
+    {
+      "title": "Influential Article Review - What Are the Information System Competencies That Managers Must Have? Advancement of Public Administration Degree Program",
+      "authors": [
+        "Aleeza Townsend",
+        "Dolcie Callahan",
+        "Waqar Coffey"
+      ],
+      "year": 2021,
+      "abstract": "This paper examines information technology. We present insights from a highly influential paper. Here are the highlights from this paper: This paper analyzes the competences required by executives to manage information system, and consequently, the competences that must define the information system subjects in non-technical degrees, degrees, such as Public Administration or Business Management. This work reviews the literature about business managers’ competences on Information Technologies (IT) and compares the theory with the traditional body of knowledge about information systems taught at business schools. By analyzing the executives’ function, their role in the information system management, and, above, all the importance of their decisions in the effective integration of IT in business processes, this work proposes specific development in seven knowledge areas that facilitate the acquisition of these types of executive competences. For our overseas readers, we then present the insights from this paper in Spanish, French, Portuguese, and German.",
+      "url": "https://doi.org/10.33423/ajm.v21i6.4853",
+      "venue": "American Journal of Management",
+      "citation_count": 0,
+      "publication_date": "2021-12-28",
+      "source": "open_alex",
+      "doi": "10.33423/ajm.v21i6.4853",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W4200271683",
+          "doi": "https://doi.org/10.33423/ajm.v21i6.4853",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": true,
+          "oa_status": "bronze",
+          "authors": [
+            {
+              "raw_name": "Aleeza Townsend",
+              "display_name": "Aleeza Townsend",
+              "id": "https://openalex.org/A5108284481",
+              "orcid": null
+            },
+            {
+              "raw_name": "Dolcie Callahan",
+              "display_name": "Dolcie Callahan",
+              "id": "https://openalex.org/A5113689560",
+              "orcid": null
+            },
+            {
+              "raw_name": "Waqar Coffey",
+              "display_name": "Waqar Coffey",
+              "id": "https://openalex.org/A5104020415",
+              "orcid": null
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://doi.org/10.33423/ajm.v21i6.4853",
+              "pdf_url": "https://articlegateway.com/index.php/AJM/article/download/4853/4629",
+              "is_oa": true,
+              "license": null,
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S4210181230"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 3,
+      "is_survey": false
+    },
+    {
+      "title": "ІНФОРМАЦІЙНІ СИСТЕМИ УПРАВЛІННЯ КОМПЕТЕНТНОСТЯМИ ПЕРСОНАЛУ В IT-КОМПАНІЯХ",
+      "authors": [
+        "Вадим Горячкін",
+        "Іван Клименко"
+      ],
+      "year": 2026,
+      "abstract": "ІНФОРМАЦІЙНІ СИСТЕМИ УПРАВЛІННЯ КОМПЕТЕНТНОСТЯМИ ПЕРСОНАЛУ В IT-КОМПАНІЯХ Анотація.У статті проаналізовано сучасні інформаційні системи управління компетентностями персоналу в IT-компаніях як інтегровані цифрові платформи, що забезпечують оцінювання, розвиток, аналітичний супровід і стратегічне планування людського капіталу. Визначено, що в умовах цифрової трансформації та швидкого оновлення технологій традиційні HRпідходи поступово поступаються competency-та skills-based моделям, орієнтованим на управління професійними навичками, компетентнісними профілями та індивідуальними траєкторіями розвитку працівників. Розглянуто архітектуру Competency Management Systems, яка включає модулі управління каталогом компетентностей, оцінювання персоналу, аналізу компетентнісних розривів, інтеграції з LMS, HRIS, ATS та аналітичними сервісами. Охарактеризовано роль універсального каталогу компетентностей, профілів посад, моделей оцінювання, 360°-фідбеку, тестування, експертних оцінок і показників професійної результативності у формуванні об'єктивної бази для прийняття HR-рішень.З'ясовано, що сучасні CMS-рішення активно використовують алгоритми штучного інтелекту та машинного навчання для формування рекомендацій щодо навчання, кар'єрного розвитку, внутрішньої мобільності та командоутворення. Доведено, що ефективність таких систем залежить від якості даних, рівня інтеграції з корпоративною HR-екосистемою, можливостей аналітики в реальному часі, а також дотримання вимог захисту персональних даних, прозорості алгоритмів і принципу людського контролю в кадрових рішеннях. Разом із функціональним розвитком систем управління компетентностями актуалізуються питання захисту персональних даних,",
+      "url": "https://doi.org/10.52058/2786-6025-2026-5(59)-4095-4114",
+      "venue": "Наука і техніка сьогодні",
+      "citation_count": 0,
+      "publication_date": "2026-07-01",
+      "source": "open_alex",
+      "doi": "10.52058/2786-6025-2026-5(59)-4095-4114",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W7166856121",
+          "doi": "https://doi.org/10.52058/2786-6025-2026-5(59)-4095-4114",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": true,
+          "oa_status": "bronze",
+          "authors": [
+            {
+              "raw_name": "Вадим Горячкін",
+              "display_name": "Вадим Горячкін",
+              "id": "https://openalex.org/A5139846484",
+              "orcid": null
+            },
+            {
+              "raw_name": "Іван Клименко",
+              "display_name": "Іван Клименко",
+              "id": "https://openalex.org/A5137751395",
+              "orcid": null
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://doi.org/10.52058/2786-6025-2026-5(59)-4095-4114",
+              "pdf_url": "https://perspectives.pp.ua/index.php/nts/article/download/45859/45885",
+              "is_oa": true,
+              "license": null,
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S4220651744"
+            },
+            {
+              "landing_page_url": "https://crust.ust.edu.ua/handle/123456789/22813",
+              "pdf_url": null,
+              "is_oa": false,
+              "license": null,
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S4306402061"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 3,
+      "is_survey": false
+    },
+    {
+      "title": "Grounding Clinical AI Competency in Human Cognition Through the Clinical World Model and Skill-Mix Framework",
+      "authors": [
+        "Seyed Amir Ahmad Safavi-Naini",
+        "Elahe Meftah",
+        "Josh Mohess",
+        "Pooya Mohammadi Kazaj",
+        "Georgios Siontis",
+        "Zahra Atf",
+        "Peter R. Lewis",
+        "Mauricio Reyes",
+        "Girish Nadkarni",
+        "Roland Wiest",
+        "Stephan Windecker",
+        "Christoph Grani",
+        "Ali Soroush",
+        "Isaac Shiri"
+      ],
+      "year": 2026,
+      "abstract": "The competency of any intelligent agent is bounded by its formal account of the world in which it operates. Clinical AI lacks such an account. Existing frameworks address evaluation, regulation, or system design in isolation, without a shared model of the clinical world to connect them. We introduce the Clinical World Model, a framework that formalizes care as a tripartite interaction among Patient, Provider, and Ecosystem. To formalize how any agent, whether human or artificial, transforms information into clinical action, we develop parallel decision-making architectures for providers, patients, and AI agents, grounded in validated principles of clinical cognition.\n  The Clinical AI Skill-Mix operationalizes competency through eight dimensions. Five define the clinical competency space (condition, phase, care setting, provider role, and task) and three specify how AI engages human reasoning (assigned authority, agent facing, and anchoring layer). The combinatorial product of these dimensions yields a space of billions of distinct competency coordinates. A central structural implication is that validation within one coordinate provides minimal evidence for performance in another, rendering the competency space irreducible. The framework supplies a common grammar through which clinical AI can be specified, evaluated, and bounded across stakeholders. By making this structure explicit, the Clinical World Model reframes the field's central question from whether AI works to in which competency coordinates reliability has been demonstrated, and for whom.",
+      "url": "http://arxiv.org/abs/2604.08226v1",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2026-04-09",
+      "source": "arxiv",
+      "doi": null,
+      "arxiv_id": "2604.08226",
+      "found_in": [
+        "arxiv"
+      ],
+      "relevance_score": 3,
+      "is_survey": false
+    },
+    {
+      "title": "BERT4beam: Large AI Model Enabled Generalized Beamforming Optimization",
+      "authors": [
+        "Yuhang Li",
+        "Yang Lu",
+        "Wei Chen",
+        "Bo Ai",
+        "Zhiguo Ding"
+      ],
+      "year": 2025,
+      "abstract": "Artificial intelligence (AI) is anticipated to emerge as a pivotal enabler for the forthcoming sixth-generation (6G) wireless communication systems. However, current research efforts regarding large AI models for wireless communications primarily focus on fine-tuning pre-trained large language models (LLMs) for specific tasks. This paper investigates the large-scale AI model designed for beamforming optimization to adapt and generalize to diverse tasks defined by system utilities and scales. We propose a novel framework based on bidirectional encoder representations from transformers (BERT), termed BERT4beam. We aim to formulate the beamforming optimization problem as a token-level sequence learning task, perform tokenization of the channel state information, construct the BERT model, and conduct task-specific pre-training and fine-tuning strategies. Based on the framework, we propose two BERT-based approaches for single-task and multi-task beamforming optimization, respectively. Both approaches are generalizable for varying user scales. Moreover, the former can adapt to varying system utilities and antenna configurations by re-configuring the input and output module of the BERT model, while the latter, termed UBERT, can directly generalize to diverse tasks, due to a finer-grained tokenization strategy. Extensive simulation results demonstrate that the two proposed approaches can achieve near-optimal performance and outperform existing AI models across various beamforming optimization tasks, showcasing strong adaptability and generalizability.",
+      "url": "http://arxiv.org/abs/2509.11056v2",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2025-09-14",
+      "source": "arxiv",
+      "doi": null,
+      "arxiv_id": "2509.11056",
+      "found_in": [
+        "arxiv"
+      ],
+      "relevance_score": 3,
+      "is_survey": false
+    },
+    {
+      "title": "Generative AI and the SME Workforce",
+      "authors": [
+        ""
+      ],
+      "year": 2025,
+      "abstract": "",
+      "url": "https://doi.org/10.1787/2d08b99d-en",
+      "venue": "",
+      "citation_count": 26,
+      "publication_date": "2025-11-05",
+      "source": "crossref",
+      "doi": "10.1787/2d08b99d-en",
+      "arxiv_id": null,
+      "crossref_metadata": {
+        "type": "monograph",
+        "is_review_of": []
+      },
+      "found_in": [
+        "crossref"
+      ],
+      "relevance_score": 2,
+      "is_survey": false
+    },
+    {
+      "title": "Generative AI Adoption and Higher Order Skills",
+      "authors": [
+        "Piyush Gulati",
+        "Arianna Marchetti",
+        "Phanish Puranam",
+        "Victoria Sevcenko"
+      ],
+      "year": 2025,
+      "abstract": "",
+      "url": "https://doi.org/10.2139/ssrn.5175809",
+      "venue": "SSRN Electronic Journal",
+      "citation_count": 16,
+      "publication_date": "2025-01-01",
+      "source": "open_alex",
+      "doi": "10.2139/ssrn.5175809",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W4408373502",
+          "doi": "https://doi.org/10.2139/ssrn.5175809",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": true,
+          "oa_status": "green",
+          "authors": [
+            {
+              "raw_name": "Piyush Gulati",
+              "display_name": "Piyush Gulati",
+              "id": "https://openalex.org/A5093019646",
+              "orcid": "https://orcid.org/0009-0008-5448-7797"
+            },
+            {
+              "raw_name": "Arianna Marchetti",
+              "display_name": "Arianna Marchetti",
+              "id": "https://openalex.org/A5005557346",
+              "orcid": "https://orcid.org/0000-0002-7566-9898"
+            },
+            {
+              "raw_name": "Phanish Puranam",
+              "display_name": "Phanish Puranam",
+              "id": "https://openalex.org/A5015167951",
+              "orcid": "https://orcid.org/0000-0002-0032-8538"
+            },
+            {
+              "raw_name": "Victoria Sevcenko",
+              "display_name": "Victoria Sevcenko",
+              "id": "https://openalex.org/A5102839762",
+              "orcid": "https://orcid.org/0000-0002-6767-5294"
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://doi.org/10.2139/ssrn.5175809",
+              "pdf_url": null,
+              "is_oa": true,
+              "license": null,
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S4210172589"
+            },
+            {
+              "landing_page_url": "http://arxiv.org/pdf/2503.09212",
+              "pdf_url": "https://arxiv.org/pdf/2503.09212",
+              "is_oa": false,
+              "license": null,
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S4306401271"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 2,
+      "is_survey": false
+    },
+    {
+      "title": "T-shaped Capabilities of the next Generation: Prospecting for an Improved Model",
+      "authors": [
+        "Juha Saukkonen",
+        "Pia Kreus"
+      ],
+      "year": 2022,
+      "abstract": "Modern companies are in constant search of ways to improve the integration of the various departments and business processes into a coherent entity. Changes made to the organizational structure and deployment of common company-wide ICT solutions such as Enterprise Resource Planning (ERP) and cloud infrastructure are some means that enable better internal collaboration and transparency, compared to siloed structures and modes of operating. However, infrastructural or management system changes cannot foster a holistic view, and collaboration between different parts of the organization is not possible if the stakeholders in company processes do not possess capability profiles that match the need. Human Resource Management (HRM) and knowledge management (KM) research has introduced and elaborated on the concept of T-shaped capabilities as an answer to the needs of a modern knowledge-era employee. A T-shaped capability profile is highlighting the need of employees (and managers alike) to build broad combinatory capabilities (the horizontal line on the top of the letter T) between the firm´s processes in addition to their specific expertise in one area (the vertical line in the letter T - so-called I-shape capability). Our paper introduces a prospective evolutionary step to T-shaped capabilities that we call the T2 capability model. The model adds another horizontal layer to the model. This layer is made of generic i.e., not industry- or firm-specific capabilities, as imposed by megatrends and mindsets needed across all areas of economic activity. Examples of such generic capabilities are sustainability and ethics as well as financial and technical literacies. The second horizontal line consists of the firm´s business processes such as sales and marketing, supply chain, research, and development, etc. We will also introduce some practices on how T2-shaped capabilities could be fostered in education and the company- and industry-level actions.",
+      "url": "https://doi.org/10.34190/eckm.23.2.369",
+      "venue": "European Conference on Knowledge Management",
+      "citation_count": 10,
+      "publication_date": "2022-08-25",
+      "source": "open_alex",
+      "doi": "10.34190/eckm.23.2.369",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W4293253844",
+          "doi": "https://doi.org/10.34190/eckm.23.2.369",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": true,
+          "oa_status": "diamond",
+          "authors": [
+            {
+              "raw_name": "Juha Saukkonen",
+              "display_name": "Juha Saukkonen",
+              "id": "https://openalex.org/A5037230529",
+              "orcid": "https://orcid.org/0000-0001-6774-8513"
+            },
+            {
+              "raw_name": "Pia Kreus",
+              "display_name": "Pia Kreus",
+              "id": "https://openalex.org/A5030312047",
+              "orcid": null
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://doi.org/10.34190/eckm.23.2.369",
+              "pdf_url": "https://papers.academic-conferences.org/index.php/eckm/article/download/369/519",
+              "is_oa": true,
+              "license": "cc-by-nc-nd",
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S4387282814"
+            },
+            {
+              "landing_page_url": "https://www.theseus.fi/handle/11111/280680",
+              "pdf_url": "https://www.theseus.fi/bitstream/10024/790956/1/Article.pdf",
+              "is_oa": true,
+              "license": "cc-by-nc-nd",
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S4306400928"
+            },
+            {
+              "landing_page_url": "http://www.theseus.fi/handle/10024/790956",
+              "pdf_url": null,
+              "is_oa": true,
+              "license": "cc-by-nc-nd",
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S4306400928"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 2,
+      "is_survey": false
+    },
+    {
+      "title": "Implementing generative artificial intelligence technologies in language industry workflows – A competence perspective",
+      "authors": [
+        "Ralph Krüger"
+      ],
+      "year": 2025,
+      "abstract": "This article is concerned with the following question: Which competences are required by stakeholders who are tasked with implementing current generative artificial intelligence (AI) technologies (primarily in the form of uni- and multimodal large language models) in language industry workflows? To set the scene, the article first discusses briefly the ongoing AI saturation of the language industry. It then proceeds to discuss the concept of artificial intelligence literacy and shows how this concept has been operationalised for language industry contexts via a domain-specific AI literacy framework for translation, interpreting and specialised communication. In this context, the article also discusses potential AI literacy roles and competence levels that have been proposed in the literature and briefly sketches how these may be related to the domain-specific AI literacy framework. Then, the article zooms in on the implementation dimension of the framework. For each subdimension of this dimension, it proposes a draft competence descriptor and discusses in detail the relevant aspects of generative AI implementation subsumed under these subdimensions from a competence perspective. The article concludes with a brief outlook on how domain-specific AI literacy may help stakeholders navigate the further evolution of the language industry under the impact of high-performing AI technologies.",
+      "url": "https://doi.org/10.1515/les-2025-0016",
+      "venue": "Lebende Sprachen",
+      "citation_count": 7,
+      "publication_date": "2025-03-13",
+      "source": "open_alex",
+      "doi": "10.1515/les-2025-0016",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W4411046161",
+          "doi": "https://doi.org/10.1515/les-2025-0016",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": false,
+          "oa_status": "closed",
+          "authors": [
+            {
+              "raw_name": "Ralph Krüger",
+              "display_name": "Ralph Krüger",
+              "id": "https://openalex.org/A5080805670",
+              "orcid": "https://orcid.org/0000-0002-1009-3365"
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://doi.org/10.1515/les-2025-0016",
+              "pdf_url": null,
+              "is_oa": false,
+              "license": null,
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S46578180"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 2,
+      "is_survey": false
+    },
+    {
+      "title": "Generative AI and the Changing Nature of Work: Early Evidence for Impact on Structure, Skills, and Productivity",
+      "authors": [
+        "Timur Bektur",
+        "Ziyu Zhou",
+        "Yijia Lu",
+        "Yi Jin Khor",
+        "Kexin Xi",
+        "Sree Kumar Valath",
+        "Tanya Zlateva"
+      ],
+      "year": 2026,
+      "abstract": "",
+      "url": "https://doi.org/10.1007/978-3-031-98513-3_9",
+      "venue": "Palgrave studies of entrepreneurship and social challenges in developing economies",
+      "citation_count": 1,
+      "publication_date": "2026-01-13",
+      "source": "open_alex",
+      "doi": "10.1007/978-3-031-98513-3_9",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W7122449380",
+          "doi": "https://doi.org/10.1007/978-3-031-98513-3_9",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": false,
+          "oa_status": "closed",
+          "authors": [
+            {
+              "raw_name": "Timur Bektur",
+              "display_name": "Timur Bektur",
+              "id": "https://openalex.org/A5122766434",
+              "orcid": null
+            },
+            {
+              "raw_name": "Ziyu Zhou",
+              "display_name": "Ziyu Zhou",
+              "id": "https://openalex.org/A5122793484",
+              "orcid": null
+            },
+            {
+              "raw_name": "Yijia Lu",
+              "display_name": "Yijia Lu",
+              "id": "https://openalex.org/A5122823170",
+              "orcid": null
+            },
+            {
+              "raw_name": "Yi Jin Khor",
+              "display_name": "Yi Jin Khor",
+              "id": "https://openalex.org/A5122792450",
+              "orcid": null
+            },
+            {
+              "raw_name": "Kexin Xi",
+              "display_name": "Kexin Xi",
+              "id": "https://openalex.org/A5122753837",
+              "orcid": null
+            },
+            {
+              "raw_name": "Sree Kumar Valath",
+              "display_name": "Sree Kumar Valath",
+              "id": "https://openalex.org/A5115814917",
+              "orcid": null
+            },
+            {
+              "raw_name": "Tanya Zlateva",
+              "display_name": "Tanya Zlateva",
+              "id": "https://openalex.org/A5030186655",
+              "orcid": "https://orcid.org/0000-0003-0239-1845"
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://doi.org/10.1007/978-3-031-98513-3_9",
+              "pdf_url": null,
+              "is_oa": false,
+              "license": null,
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S4393919348"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 2,
+      "is_survey": false
+    },
+    {
+      "title": "Information systems project managers technical competences",
+      "authors": [
+        "Nilton Takagi",
+        "Jo�ão Varaj�ão"
+      ],
+      "year": 2021,
+      "abstract": "",
+      "url": "https://doi.org/10.1504/ijbis.2021.10039704",
+      "venue": "International Journal of Business Information Systems",
+      "citation_count": 1,
+      "publication_date": "2021-01-01",
+      "source": "open_alex",
+      "doi": "10.1504/ijbis.2021.10039704",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W3185329403",
+          "doi": "https://doi.org/10.1504/ijbis.2021.10039704",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": false,
+          "oa_status": "closed",
+          "authors": [
+            {
+              "raw_name": "Nilton Takagi",
+              "display_name": "Nilton Hideki Takagi",
+              "id": "https://openalex.org/A5070974798",
+              "orcid": "https://orcid.org/0000-0002-1672-421X"
+            },
+            {
+              "raw_name": "Jo�ão Varaj�ão",
+              "display_name": "João Eduardo Varajão",
+              "id": "https://openalex.org/A5084277785",
+              "orcid": "https://orcid.org/0000-0002-4303-3908"
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://doi.org/10.1504/ijbis.2021.10039704",
+              "pdf_url": null,
+              "is_oa": false,
+              "license": null,
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S146555279"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 2,
+      "is_survey": false
+    },
+    {
+      "title": "T-Shaped Competencies in Academic and IT Service Synergies",
+      "authors": [
+        "Zuzana Schwarzová",
+        "Leonard Walletzký",
+        "Patrik Procházka",
+        "Klára Kubíčková",
+        "Janka Marschalková"
+      ],
+      "year": 2025,
+      "abstract": "",
+      "url": "https://doi.org/10.5220/0013288400003932",
+      "venue": "Proceedings of the 17th International Conference on Computer Supported Education",
+      "citation_count": 1,
+      "publication_date": "2025",
+      "source": "crossref",
+      "doi": "10.5220/0013288400003932",
+      "arxiv_id": null,
+      "crossref_metadata": {
+        "type": "proceedings-article",
+        "is_review_of": []
+      },
+      "found_in": [
+        "crossref"
+      ],
+      "relevance_score": 2,
+      "is_survey": false
+    },
+    {
+      "title": "Employability Skills and Generative AI",
+      "authors": [
+        "Dwyer, Natasha",
+        "Wimhurst, Tonya",
+        "Nguyen, Tin Pham"
+      ],
+      "year": 2025,
+      "abstract": "",
+      "url": "https://doi.org/10.13140/rg.2.2.34396.04485",
+      "venue": "",
+      "citation_count": 0,
+      "publication_date": "2025-01-01",
+      "source": "open_alex",
+      "doi": "10.13140/rg.2.2.34396.04485",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W7106677234",
+          "doi": "https://doi.org/10.13140/rg.2.2.34396.04485",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": false,
+          "oa_status": "closed",
+          "authors": [
+            {
+              "raw_name": "Dwyer, Natasha",
+              "display_name": "Dwyer, Natasha",
+              "id": null,
+              "orcid": null
+            },
+            {
+              "raw_name": "Wimhurst, Tonya",
+              "display_name": "Wimhurst, Tonya",
+              "id": null,
+              "orcid": null
+            },
+            {
+              "raw_name": "Nguyen, Tin Pham",
+              "display_name": "Tin Pham Nguyen",
+              "id": "https://openalex.org/A5062509024",
+              "orcid": "https://orcid.org/0000-0001-5372-8327"
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://doi.org/10.13140/rg.2.2.34396.04485",
+              "pdf_url": null,
+              "is_oa": false,
+              "license": null,
+              "version": null,
+              "source_id": null
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 2,
+      "is_survey": false
+    },
+    {
+      "title": "Development and Validation of Artificial Intelligence (AI) and AI Language Model Competencies",
+      "authors": [
+        "Yaser Al-Worafi"
+      ],
+      "year": 2026,
+      "abstract": "",
+      "url": "https://doi.org/10.70514/978198300011-6",
+      "venue": "",
+      "citation_count": 0,
+      "publication_date": "2026-01-01",
+      "source": "open_alex",
+      "doi": "10.70514/978198300011-6",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W7130954477",
+          "doi": "https://doi.org/10.70514/978198300011-6",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": false,
+          "oa_status": "closed",
+          "authors": [
+            {
+              "raw_name": "Yaser Al-Worafi",
+              "display_name": "Yaser Al-Worafi",
+              "id": "https://openalex.org/A5126567315",
+              "orcid": "https://orcid.org/0000-0002-5752-2913"
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://doi.org/10.70514/978198300011-6",
+              "pdf_url": null,
+              "is_oa": false,
+              "license": null,
+              "version": "publishedVersion",
+              "source_id": null
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 2,
+      "is_survey": false
+    },
+    {
+      "title": "AI and the EU Digital Markets Act: Addressing the Risks of Bigness in Generative AI",
+      "authors": [
+        "Ayse Gizem Yasar",
+        "Andrew Chong",
+        "Evan Dong",
+        "Thomas Krendl Gilbert",
+        "Sarah Hladikova",
+        "Roland Maio",
+        "Carlos Mougan",
+        "Xudong Shen",
+        "Shubham Singh",
+        "Ana-Andreea Stoica",
+        "Savannah Thais",
+        "Miri Zilka"
+      ],
+      "year": 2023,
+      "abstract": "As AI technology advances rapidly, concerns over the risks of bigness in digital markets are also growing. The EU's Digital Markets Act (DMA) aims to address these risks. Still, the current framework may not adequately cover generative AI systems that could become gateways for AI-based services. This paper argues for integrating certain AI software as core platform services and classifying certain developers as gatekeepers under the DMA. We also propose an assessment of gatekeeper obligations to ensure they cover generative AI services. As the EU considers generative AI-specific rules and possible DMA amendments, this paper provides insights towards diversity and openness in generative AI services.",
+      "url": "http://arxiv.org/abs/2308.02033v1",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2023-07-07",
+      "source": "arxiv",
+      "doi": null,
+      "arxiv_id": "2308.02033",
+      "found_in": [
+        "arxiv"
+      ],
+      "relevance_score": 2,
+      "is_survey": false
+    },
+    {
+      "title": "Agentic Neurosymbolic AI in Industry: A NeSyOps Methodology for Safe AI Deployment",
+      "authors": [
+        "Luis C. Lamb"
+      ],
+      "year": 2026,
+      "abstract": "Neurosymbolic AI brings together sound formal reasoning and fast neural-based machine learning to provide a methodology for AI design, development and deployment. Key advantages of this methodology are the principled design and formal verification of AI systems that can be safely deployed in industry. Large Language Model-based agent models have made AI systems potentially deployable at an unprecedented scale in industry. This raises significant challenges for those who design, develop and, more importantly, deploy AI and Machine Learning systems and technologies in safety-critical domains. In this paper, I argue that neurosymbolic AI is a natural architecture for agentic AI systems that combines LLM agility and flexibility with provable guarantees offered by symbolic formal methods like automated reasoning. I illustrate the argument by a staged software engineering-grounded workflow (NeSyOps) and two examples: an airline refund policy and Dijkstra's Dining Philosophers problem. This shows how neurosymbolic verification helps align agentic AI systems with requirements, regulations, and industry standards and demands.",
+      "url": "http://arxiv.org/abs/2612.29823v1",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2026-12-18",
+      "source": "arxiv",
+      "doi": null,
+      "arxiv_id": "2612.29823",
+      "found_in": [
+        "arxiv"
+      ],
+      "relevance_score": 2,
+      "is_survey": false
+    },
+    {
+      "title": "Exploring utilization of generative AI for research and education in data-driven materials science",
+      "authors": [
+        "Takahiro Misawa",
+        "Ai Koizumi",
+        "Ryo Tamura",
+        "Kazuyoshi Yoshimi"
+      ],
+      "year": 2025,
+      "abstract": "Generative AI has recently had a profound impact on various fields, including daily life, research, and education. To explore its efficient utilization in data-driven materials science, we organized a hackathon -- AIMHack2024 -- in July 2024. In this hackathon, researchers from fields such as materials science, information science, bioinformatics, and condensed matter physics worked together to explore how generative AI can facilitate research and education. Based on the results of the hackathon, this paper presents topics related to (1) conducting AI-assisted software trials, (2) building AI tutors for software, and (3) developing GUI applications for software. While generative AI continues to evolve rapidly, this paper provides an early record of its application in data-driven materials science and highlights strategies for integrating AI into research and education.",
+      "url": "http://arxiv.org/abs/2504.08817v2",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2025-04-09",
+      "source": "arxiv",
+      "doi": "10.1080/27660400.2025.2535956",
+      "arxiv_id": "2504.08817",
+      "found_in": [
+        "arxiv"
+      ],
+      "relevance_score": 2,
+      "is_survey": false
+    },
+    {
+      "title": "Privacy and Copyright Protection in Generative AI: A Lifecycle Perspective",
+      "authors": [
+        "Dawen Zhang",
+        "Boming Xia",
+        "Yue Liu",
+        "Xiwei Xu",
+        "Thong Hoang",
+        "Zhenchang Xing",
+        "Mark Staples",
+        "Qinghua Lu",
+        "Liming Zhu"
+      ],
+      "year": 2023,
+      "abstract": "The advent of Generative AI has marked a significant milestone in artificial intelligence, demonstrating remarkable capabilities in generating realistic images, texts, and data patterns. However, these advancements come with heightened concerns over data privacy and copyright infringement, primarily due to the reliance on vast datasets for model training. Traditional approaches like differential privacy, machine unlearning, and data poisoning only offer fragmented solutions to these complex issues. Our paper delves into the multifaceted challenges of privacy and copyright protection within the data lifecycle. We advocate for integrated approaches that combines technical innovation with ethical foresight, holistically addressing these concerns by investigating and devising solutions that are informed by the lifecycle perspective. This work aims to catalyze a broader discussion and inspire concerted efforts towards data privacy and copyright integrity in Generative AI.",
+      "url": "http://arxiv.org/abs/2311.18252v3",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2023-11-30",
+      "source": "arxiv",
+      "doi": "10.1145/3644815.3644952",
+      "arxiv_id": "2311.18252",
+      "found_in": [
+        "arxiv"
+      ],
+      "relevance_score": 2,
+      "is_survey": false
+    },
+    {
+      "title": "The Ghost Workforce of Generative Ai: Reclaiming Ethical Visibility in Ai Labour",
+      "authors": [
+        "Achi Iseko"
+      ],
+      "year": null,
+      "abstract": "",
+      "url": "https://doi.org/10.2139/ssrn.5269843",
+      "venue": "",
+      "citation_count": 0,
+      "publication_date": null,
+      "source": "crossref",
+      "doi": "10.2139/ssrn.5269843",
+      "arxiv_id": null,
+      "crossref_metadata": {
+        "type": "posted-content",
+        "is_review_of": []
+      },
+      "found_in": [
+        "crossref"
+      ],
+      "relevance_score": 2,
+      "is_survey": false
+    },
+    {
+      "title": "The Role of Generative AI in Redefining Retail Workforce Dynamics: An Empirical Analysis",
+      "authors": [
+        "Preksha Yadav"
+      ],
+      "year": 2026,
+      "abstract": "<jats:p>This study investigates the role of generative AI in transforming workforce\ndynamics within the retail sector, focusing on its impact on productivity, employee\nroles, and customer interaction. Using a mixed-methods approach, including surveys,\ninterviews with retail employees and managers, and secondary data analysis, the\nresearch explores the effect of AI on workforce efficiency. Findings demonstrated that\ngenerative AI automates routine tasks, such as inventory management and customer\nservice, allowing employees to engage in more strategic, creative activities. AI\nintegration also redefines job roles, creating demand for AI specialists and\nnecessitating upskilling for existing workers. However, challenges, such as resistance\nto AI adoption and concerns over job displacement, remain significant. This chapter\nhighlights the need for a human-centered approach to AI integration in retail,\nadvocating for comprehensive workforce training and inclusive change management\nstrategies. By leveraging AI strategically, retail businesses can enhance employee\nproductivity and satisfaction and foster innovation within an increasingly automated\nenvironment.&amp;nbsp;</jats:p>",
+      "url": "https://doi.org/10.2174/9798898817565126010008",
+      "venue": "Generative AI for Retail Innovation",
+      "citation_count": 0,
+      "publication_date": "2026-08-27",
+      "source": "crossref",
+      "doi": "10.2174/9798898817565126010008",
+      "arxiv_id": null,
+      "crossref_metadata": {
+        "type": "book-chapter",
+        "is_review_of": []
+      },
+      "found_in": [
+        "crossref"
+      ],
+      "relevance_score": 2,
+      "is_survey": false
+    },
+    {
+      "title": "Workforce Exposure to Generative AI and Cross-Border Acquisitions",
+      "authors": [
+        "Azizjon Alimov"
+      ],
+      "year": null,
+      "abstract": "<jats:p>The benefits of acquiring a foreign business depend partly on what firms can accomplish without owning it. Generative artificial intelligence (GenAI) introduces competing possibilities: it may make certain capabilities easier to develop internally while increasing the value of complementary resources controlled abroad. We examine whether workforce GenAI exposure is associated with changes in foreign acquisition propensity following ChatGPT's release and whether this relationship differs for domestic acquisitions. Using a panel of more than 2,600 U.S. public firms from 2017 to 2025, we combine March 2022 occupational employment composition with March 2023 assessments of GenAI applicability to occupational tasks. With firm and acquirer-industryby-year fixed effects, a one-standard-deviation difference in total exposure is associated with a 1.28-percentage-point more negative post-release change in annual foreign acquisition probability, approximately 11% of the pre-release rate. The corresponding domestic association is positive, yielding a significant foreign-minus-domestic difference of-2.81 percentage points. The negative foreign acquisition association is especially evident for core-task exposure and more pronounced in industries where labor accounts for a larger share of output. These findings highlight the relevance of technological opportunities within firms' existing operations to foreign acquisition incentives and their differing relationships with domestic acquisitions.</jats:p>",
+      "url": "https://doi.org/10.2139/ssrn.7748378",
+      "venue": "",
+      "citation_count": 0,
+      "publication_date": null,
+      "source": "crossref",
+      "doi": "10.2139/ssrn.7748378",
+      "arxiv_id": null,
+      "crossref_metadata": {
+        "type": "posted-content",
+        "is_review_of": []
+      },
+      "found_in": [
+        "crossref"
+      ],
+      "relevance_score": 2,
+      "is_survey": false
+    },
+    {
+      "title": "Workforce Management in the Era of Generative AI: Insights and Research Agendas",
+      "authors": [],
+      "year": 2025,
+      "abstract": "",
+      "url": "https://doi.org/10.52783/eel.v15i1.2359",
+      "venue": "European Economic Letters",
+      "citation_count": 0,
+      "publication_date": "2025",
+      "source": "crossref",
+      "doi": "10.52783/eel.v15i1.2359",
+      "arxiv_id": null,
+      "crossref_metadata": {
+        "type": "journal-article",
+        "is_review_of": []
+      },
+      "found_in": [
+        "crossref"
+      ],
+      "relevance_score": 2,
+      "is_survey": false
+    },
+    {
+      "title": "The Impact of Generative AI on the Urban Transportation Workforce",
+      "authors": [
+        "Rui Li",
+        "Jieshu Wang"
+      ],
+      "year": null,
+      "abstract": "",
+      "url": "https://doi.org/10.2139/ssrn.5120920",
+      "venue": "",
+      "citation_count": 0,
+      "publication_date": null,
+      "source": "crossref",
+      "doi": "10.2139/ssrn.5120920",
+      "arxiv_id": null,
+      "crossref_metadata": {
+        "type": "posted-content",
+        "is_review_of": []
+      },
+      "found_in": [
+        "crossref"
+      ],
+      "relevance_score": 2,
+      "is_survey": false
+    },
+    {
+      "title": "DEVELOPING T-SHAPED COMPETENCIES AMONG ENGINEERS IN MOBILE DEVELOPMENT TEAMS",
+      "authors": [
+        "Dmitrii Makarov"
+      ],
+      "year": 2025,
+      "abstract": "",
+      "url": "https://doi.org/10.32743/unitech.2025.141.12.21538",
+      "venue": "Universum:Technical sciences",
+      "citation_count": 0,
+      "publication_date": "2025-12-28",
+      "source": "crossref",
+      "doi": "10.32743/unitech.2025.141.12.21538",
+      "arxiv_id": null,
+      "crossref_metadata": {
+        "type": "journal-article",
+        "is_review_of": []
+      },
+      "found_in": [
+        "crossref"
+      ],
+      "relevance_score": 2,
+      "is_survey": false
+    },
+    {
+      "title": "S-Shaped or Reverse S-Shaped Tectonic Systems",
+      "authors": [
+        "Yuzhu Kang",
+        "Shuwen Xing",
+        "Zongxiu Wang",
+        "Zhihong Kang",
+        "Yinsheng Ma",
+        "Zhijiang Kang",
+        "Zhihu Ling"
+      ],
+      "year": 2024,
+      "abstract": "",
+      "url": "https://doi.org/10.1142/9789811285561_0008",
+      "venue": "Introduction to Global Tectonic Systems",
+      "citation_count": 0,
+      "publication_date": "2024-03",
+      "source": "crossref",
+      "doi": "10.1142/9789811285561_0008",
+      "arxiv_id": null,
+      "crossref_metadata": {
+        "type": "book-chapter",
+        "is_review_of": []
+      },
+      "found_in": [
+        "crossref"
+      ],
+      "relevance_score": 2,
+      "is_survey": false
+    },
+    {
+      "title": "S‐shaped and V‐shaped binary African vulture optimization algorithm for feature selection",
+      "authors": [
+        "Kulandaivel Balakrishnan",
+        "Ramasamy Dhanalakshmi",
+        "Gopalakrishnan Seetharaman"
+      ],
+      "year": 2022,
+      "abstract": "<jats:title>Abstract</jats:title><jats:p>The African vulture optimization algorithm (AVOA) is a recently developed metaheuristic algorithm that imitates the eating and movement patterns of authentic African vultures. AVOA is developed to address the continuous optimization problem. However, AVOA is unable to solve the discrete search space, this inspires us to develop the binary AVOA for feature selection problems in classification tasks. The suggested BAVOA incorporates an eight‐transfer function (S‐shaped and V‐shaped) for transforming a continuous variable to a binary one. Using 14 benchmark data sets, the proposed technique is compared against 15 conventional binary metaheuristics algorithms in terms of classification accuracy, fitness function, number of selected features and converging ability. Furthermore, the results are statistically analysed using Wilcoxon test. The comparative findings of S‐Shaped and V‐shaped transfer functions indicate the superior performance of BAVOA methods, particularly S2‐BAVOA, in contrast to other transfer function. Based on results, it turns out that the suggested technique converges to the global minimum in several iterations based on the selection of optimal characteristics, fitness values and higher classification accuracy as compared to the classical binary metaheuristic algorithms.</jats:p>",
+      "url": "https://doi.org/10.1111/exsy.13079",
+      "venue": "Expert Systems",
+      "citation_count": 29,
+      "publication_date": "2022-12",
+      "source": "crossref",
+      "doi": "10.1111/exsy.13079",
+      "arxiv_id": null,
+      "crossref_metadata": {
+        "type": "journal-article",
+        "is_review_of": []
+      },
+      "found_in": [
+        "crossref"
+      ],
+      "relevance_score": 1,
+      "is_survey": false
+    },
+    {
+      "title": "Generative AI’s Impact on Individuals and Organizations: An Analysis Based on Human-AI Collaboration",
+      "authors": [
+        "Chloe Latto",
+        "Michael Leyer",
+        "Lilian Tai Do Khac",
+        "Marc Fabian Mezger",
+        "Mary Tate",
+        "Alexander Richter"
+      ],
+      "year": 2026,
+      "abstract": "Artificial intelligence has been rapidly increasing in sophistication and impact, reinforcing discussions of its extensive potential to disrupt individual practices and organizational designs. We consolidate data from the O*NET 2023 database on job roles to create a list of 85 corporate knowledge worker roles and associated skill levels. Next, together with five different genAI applications, we assess the 15 low skill level roles to identify which roles genAI will automate or augment (human with genAI) in the near future, comparing the genAI analysis with the analysis of a human team. Hence, we do not just study the impact of genAI, we also team up with it. Our analysis shows that the increasing use of genAI disrupts how organizations function, with changes occurring at the individual level (which we theorize via job crafting theory), and over time impacting the way organizations function.",
+      "url": "https://doi.org/10.1007/s10726-026-10007-y",
+      "venue": "Group Decision and Negotiation",
+      "citation_count": 9,
+      "publication_date": "2026-06-20",
+      "source": "open_alex",
+      "doi": "10.1007/s10726-026-10007-y",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W7165385152",
+          "doi": "https://doi.org/10.1007/s10726-026-10007-y",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": true,
+          "oa_status": "hybrid",
+          "authors": [
+            {
+              "raw_name": "Chloe Latto",
+              "display_name": "Chloe Latto",
+              "id": "https://openalex.org/A5116174710",
+              "orcid": null
+            },
+            {
+              "raw_name": "Michael Leyer",
+              "display_name": "Michael Leyer",
+              "id": "https://openalex.org/A5028606848",
+              "orcid": "https://orcid.org/0000-0001-9429-7770"
+            },
+            {
+              "raw_name": "Lilian Tai Do Khac",
+              "display_name": "Lilian Tai Do Khac",
+              "id": "https://openalex.org/A5116840996",
+              "orcid": null
+            },
+            {
+              "raw_name": "Marc Fabian Mezger",
+              "display_name": "Marc Fabian Mezger",
+              "id": "https://openalex.org/A5125358562",
+              "orcid": null
+            },
+            {
+              "raw_name": "Mary Tate",
+              "display_name": "Mary Tate",
+              "id": "https://openalex.org/A5011514360",
+              "orcid": "https://orcid.org/0000-0002-4284-7467"
+            },
+            {
+              "raw_name": "Alexander Richter",
+              "display_name": "Alexander Richter",
+              "id": "https://openalex.org/A5061717541",
+              "orcid": "https://orcid.org/0000-0002-3699-6466"
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://doi.org/10.1007/s10726-026-10007-y",
+              "pdf_url": "https://link.springer.com/content/pdf/10.1007/s10726-026-10007-y.pdf",
+              "is_oa": true,
+              "license": "cc-by",
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S149709236"
+            },
+            {
+              "landing_page_url": "https://doi.org/10.21203/rs.3.rs-6649663/v1",
+              "pdf_url": "https://www.researchsquare.com/article/rs-6649663/latest.pdf",
+              "is_oa": true,
+              "license": "cc-by",
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S4306525896"
+            },
+            {
+              "landing_page_url": "https://hdl.handle.net/10419/341866",
+              "pdf_url": null,
+              "is_oa": true,
+              "license": "cc-by",
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S4306401696"
+            },
+            {
+              "landing_page_url": "https://hdl.handle.net/10419/344546",
+              "pdf_url": null,
+              "is_oa": true,
+              "license": "cc-by",
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S4306401696"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 1,
+      "is_survey": false
+    },
+    {
+      "title": "Toward a human–AI task tensor: a taxonomy for organizing work in the age of generative AI",
+      "authors": [
+        "Anil R. Doshi",
+        "Alastair P. Moore"
+      ],
+      "year": 2026,
+      "abstract": "We introduce a framework for understanding the impact of generative AI on human work, which we call the human–AI task tensor. A tensor is a structured framework that organizes tasks along multiple interdependent dimensions. Our human–AI task tensor introduces a systematic approach to studying how humans and AI interact to perform tasks, and has eight dimensions: task definition, AI integration, interaction modality, audit requirement, output definition, decision-making authority, AI structure, and human persona. After describing the eight dimensions of the tensor, we provide illustrative frameworks (derived from projections of the tensor) and a human–AI task canvas that provide analytical tractability and practical insight for organizational decision-making. We demonstrate how the human–AI task tensor can be used to organize emerging and future research on generative AI. We propose that the human–AI task tensor offers a starting point for understanding how work will be performed with the emergence of generative AI.",
+      "url": "https://doi.org/10.4337/9781035345885.00014",
+      "venue": "Edward Elgar Publishing eBooks",
+      "citation_count": 9,
+      "publication_date": "2026-03-17",
+      "source": "open_alex",
+      "doi": "10.4337/9781035345885.00014",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W4416130606",
+          "doi": "https://doi.org/10.4337/9781035345885.00014",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": true,
+          "oa_status": "green",
+          "authors": [
+            {
+              "raw_name": "Anil R. Doshi",
+              "display_name": "Anil Rajnikant Doshi",
+              "id": "https://openalex.org/A5011170431",
+              "orcid": "https://orcid.org/0000-0002-8489-3373"
+            },
+            {
+              "raw_name": "Alastair P. Moore",
+              "display_name": "Alastair P. Moore",
+              "id": "https://openalex.org/A5015493447",
+              "orcid": "https://orcid.org/0000-0002-3726-6473"
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "http://arxiv.org/abs/2503.15490",
+              "pdf_url": "https://arxiv.org/pdf/2503.15490",
+              "is_oa": true,
+              "license": null,
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S4306400194"
+            },
+            {
+              "landing_page_url": "https://doi.org/10.4337/9781035345885.00014",
+              "pdf_url": null,
+              "is_oa": false,
+              "license": null,
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S4306463223"
+            },
+            {
+              "landing_page_url": "https://doi.org/10.2139/ssrn.5134721",
+              "pdf_url": null,
+              "is_oa": true,
+              "license": null,
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S4210172589"
+            },
+            {
+              "landing_page_url": "https://discovery.ucl.ac.uk/id/eprint/10209481/",
+              "pdf_url": null,
+              "is_oa": false,
+              "license": null,
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S4306400024"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 1,
+      "is_survey": false
+    },
+    {
+      "title": "Managerial AI Skill Stacking: A New Professional skillset for the AI-Driven Workplace",
+      "authors": [
+        "Nigel Daly"
+      ],
+      "year": 2025,
+      "abstract": "",
+      "url": "https://doi.org/10.2139/ssrn.5277762",
+      "venue": "SSRN Electronic Journal",
+      "citation_count": 2,
+      "publication_date": "2025-01-01",
+      "source": "open_alex",
+      "doi": "10.2139/ssrn.5277762",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W4410984989",
+          "doi": "https://doi.org/10.2139/ssrn.5277762",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": true,
+          "oa_status": "green",
+          "authors": [
+            {
+              "raw_name": "Nigel Daly",
+              "display_name": "Nigel Daly",
+              "id": null,
+              "orcid": null
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://doi.org/10.2139/ssrn.5277762",
+              "pdf_url": null,
+              "is_oa": true,
+              "license": null,
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S4210172589"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 1,
+      "is_survey": false
+    },
+    {
+      "title": "PROPOSTA DE UM MODELO PARA AVALIAÇÃO DA COMPETÊNCIA EM TECNOLOGIA DA INFORMAÇÃO: UM ENSAIO TEÓRICO",
+      "authors": [
+        "Gilberto Perez",
+        "Destinado Arthur Guite",
+        "Adilson Caldeira"
+      ],
+      "year": 2023,
+      "abstract": "A competência em Tecnologia da Informação (TI) é o uso efetivo da TI para atingir os fins organizacionais de maneira mais rápida e eficiente. O objetivo deste trabalho é propor um modelo de avaliação da Competência em TI, para a sua posterior utilização em futuros estudos, razão pela qual optou-se por um ensaio teórico como a técnica que facilita a discussão deste tema. Dos dois grupos considerados chaves para a Competência em TI e a sua relação com agilidade dentro da organização, optou-se por unir os seus subconstructos – infraestrutura da TI, abrangência dos negócios da TI e postura proativa da TI, de um lado, flexibilidade e integração da TI, do outro lado - formando cinco elementos em um único constructo que possa melhor avaliar a competência em TI.",
+      "url": "https://doi.org/10.5752/p.1984-6606.2022v22n63p4-23",
+      "venue": "Revista Economia & Gestão",
+      "citation_count": 0,
+      "publication_date": "2023-03-15",
+      "source": "open_alex",
+      "doi": "10.5752/p.1984-6606.2022v22n63p4-23",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W4383761317",
+          "doi": "https://doi.org/10.5752/p.1984-6606.2022v22n63p4-23",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": true,
+          "oa_status": "bronze",
+          "authors": [
+            {
+              "raw_name": "Gilberto Perez",
+              "display_name": "Gilberto Perez",
+              "id": "https://openalex.org/A5076912116",
+              "orcid": "https://orcid.org/0000-0002-6624-0643"
+            },
+            {
+              "raw_name": "Destinado Arthur Guite",
+              "display_name": "Destinado Artur Guite",
+              "id": "https://openalex.org/A5108260287",
+              "orcid": null
+            },
+            {
+              "raw_name": "Adilson Caldeira",
+              "display_name": "Adílson Caldeira",
+              "id": "https://openalex.org/A5059983072",
+              "orcid": "https://orcid.org/0000-0002-3285-7100"
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://doi.org/10.5752/p.1984-6606.2022v22n63p4-23",
+              "pdf_url": "https://periodicos.pucminas.br/index.php/economiaegestao/article/download/27351/20658",
+              "is_oa": true,
+              "license": null,
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S4210223077"
+            },
+            {
+              "landing_page_url": "https://periodicos.pucminas.br/economiaegestao/article/view/27351",
+              "pdf_url": "https://periodicos.pucminas.br/economiaegestao/article/download/27351/20658",
+              "is_oa": true,
+              "license": null,
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S4306402641"
+            },
+            {
+              "landing_page_url": "https://periodicos.pucminas.br/economiaegestao/article/view/27351",
+              "pdf_url": null,
+              "is_oa": false,
+              "license": null,
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S4210223077"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 1,
+      "is_survey": false
+    },
+    {
+      "title": "Evaluation des compétences de la fonction système d’information",
+      "authors": [
+        "yao, cedric"
+      ],
+      "year": 2021,
+      "abstract": "La notion de compétence comprend le savoir technique que le professionnel doit maîtriser pour exercer son métier mais également des savoirs comportementaux qui lui permettent de gérer au mieux la dimension relationnelle de son activité. À ces deux savoirs, nous préconisons des compétences pour un troisième savoir qualifié de « métier ». Cela consiste à maîtriser la stratégie et les métiers de l’entreprise. A partir de ces trois composantes de la notion de compétences de la fonction des systèmes d’information, nous allons établir un questionnaire visant à évaluer les compétences de la fonction des systèmes d’information.",
+      "url": "https://doi.org/10.6084/m9.figshare.16746538",
+      "venue": "HAL",
+      "citation_count": 0,
+      "publication_date": "2021-01-01",
+      "source": "open_alex",
+      "doi": "10.6084/m9.figshare.16746538",
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W4287029001",
+          "doi": "https://doi.org/10.6084/m9.figshare.16746538",
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": true,
+          "oa_status": "green",
+          "authors": [
+            {
+              "raw_name": "yao, cedric",
+              "display_name": "yao, cedric",
+              "id": null,
+              "orcid": null
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://hal.science/hal-03366981v1",
+              "pdf_url": "https://hal.archives-ouvertes.fr/hal-03366981/file/comp%C3%A9tence-si.pdf",
+              "is_oa": true,
+              "license": "cc-by",
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S4306402512"
+            },
+            {
+              "landing_page_url": "https://hal.science/hal-03366981/document",
+              "pdf_url": null,
+              "is_oa": false,
+              "license": null,
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S4306401271"
+            },
+            {
+              "landing_page_url": "https://figshare.com/articles/journal_contribution/Evaluation_des_comp_tences_de_la_fonction_syst_me_d_information/16746538",
+              "pdf_url": null,
+              "is_oa": true,
+              "license": "cc-by",
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S4377196282"
+            },
+            {
+              "landing_page_url": "https://doi.org/10.6084/m9.figshare.16746538",
+              "pdf_url": null,
+              "is_oa": true,
+              "license": "cc-by",
+              "version": null,
+              "source_id": "https://openalex.org/S4377196282"
+            },
+            {
+              "landing_page_url": "https://doi.org/10.6084/m9.figshare.16746538.v1",
+              "pdf_url": null,
+              "is_oa": true,
+              "license": "cc-by",
+              "version": null,
+              "source_id": "https://openalex.org/S4377196282"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 1,
+      "is_survey": false
+    },
+    {
+      "title": "Competing Visions of Ethical AI: A Case Study of OpenAI",
+      "authors": [
+        "Melissa Wilfley",
+        "Mengting Ai",
+        "Madelyn Rose Sanfilippo"
+      ],
+      "year": 2026,
+      "abstract": "Introduction. AI Ethics is framed distinctly across actors and stakeholder groups. We report results from a case study of OpenAI analysing ethical AI discourse. Method. Research addressed: How has OpenAI's public discourse leveraged 'ethics', 'safety', 'alignment' and adjacent related concepts over time, and what does discourse signal about framing in practice? A structured corpus, differentiating between communication for a general audience and communication with an academic audience, was assembled from public documentation. Analysis. Qualitative content analysis of ethical themes combined inductively derived and deductively applied codes. Quantitative analysis leveraged computational content analysis methods via NLP to model topics and quantify changes in rhetoric over time. Visualizations report aggregate results. For reproducible results, we have released our code at https://github.com/famous-blue-raincoat/AI_Ethics_Discourse. Results. Results indicate that safety and risk discourse dominate OpenAI's public communication and documentation, without applying academic and advocacy ethics frameworks or vocabularies. Conclusions. Implications for governance are presented, along with discussion of ethics-washing practices in industry.",
+      "url": "http://arxiv.org/abs/2601.16513v1",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2026-01-23",
+      "source": "arxiv",
+      "doi": "10.47989/ir31iConf64115",
+      "arxiv_id": "2601.16513",
+      "found_in": [
+        "arxiv"
+      ],
+      "relevance_score": 1,
+      "is_survey": false
+    },
+    {
+      "title": "Case Study of GAI for Generating Novel Images for Real-World Embroidery",
+      "authors": [
+        "Kate Glazko",
+        "Anika Arugunta",
+        "Janelle Chan",
+        "Nancy Jimenez-Garcia",
+        "Tashfia Sharmin",
+        "Jennifer Mankoff"
+      ],
+      "year": 2025,
+      "abstract": "In this paper, we present a case study exploring the potential use of Generative Artificial Intelligence (GAI) to address the real-world need of making the design of embroiderable art patterns more accessible. Through an auto-ethnographic case study by a disabled-led team, we examine the application of GAI as an assistive technology in generating embroidery patterns, addressing the complexity involved in designing culturally-relevant patterns as well as those that meet specific needs regarding detail and color. We detail the iterative process of prompt engineering custom GPTs tailored for producing specific visual outputs, emphasizing the nuances of achieving desirable results that align with real-world embroidery requirements. Our findings underscore the mixed outcomes of employing GAI for producing embroiderable images, from facilitating creativity and inclusion to navigating the unpredictability of AI-generated designs. Future work aims to refine GAI tools we explored for generating embroiderable images to make them more performant and accessible, with the goal of fostering more inclusion in the domains of creativity and making.",
+      "url": "http://arxiv.org/abs/2510.16223v1",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2025-10-17",
+      "source": "arxiv",
+      "doi": null,
+      "arxiv_id": "2510.16223",
+      "found_in": [
+        "arxiv"
+      ],
+      "relevance_score": 1,
+      "is_survey": false
+    },
+    {
+      "title": "Business (mis)Use Cases of Generative AI",
+      "authors": [
+        "Stephanie Houde",
+        "Vera Liao",
+        "Jacquelyn Martino",
+        "Michael Muller",
+        "David Piorkowski",
+        "John Richards",
+        "Justin Weisz",
+        "Yunfeng Zhang"
+      ],
+      "year": 2020,
+      "abstract": "Generative AI is a class of machine learning technology that learns to generate new data from training data. While deep fakes and media-and art-related generative AI breakthroughs have recently caught people's attention and imagination, the overall area is in its infancy for business use. Further, little is known about generative AI's potential for malicious misuse at large scale. Using co-creation design fictions with AI engineers, we explore the plausibility and severity of business misuse cases.",
+      "url": "http://arxiv.org/abs/2003.07679v1",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2020-03-02",
+      "source": "arxiv",
+      "doi": null,
+      "arxiv_id": "2003.07679",
+      "found_in": [
+        "arxiv"
+      ],
+      "relevance_score": 1,
+      "is_survey": false
+    },
+    {
+      "title": "AI Automation and the Workforce",
+      "authors": [
+        "Michael G. Kollo"
+      ],
+      "year": 2026,
+      "abstract": "",
+      "url": "https://doi.org/10.1201/9781003596530-3",
+      "venue": "Future-Ready with Generative AI",
+      "citation_count": 0,
+      "publication_date": "2026-01-14",
+      "source": "crossref",
+      "doi": "10.1201/9781003596530-3",
+      "arxiv_id": null,
+      "crossref_metadata": {
+        "type": "book-chapter",
+        "is_review_of": []
+      },
+      "found_in": [
+        "crossref"
+      ],
+      "relevance_score": 1,
+      "is_survey": false
+    },
+    {
+      "title": "A C-shaped Antenna with C-shaped Slots for Multiple Band Applications",
+      "authors": [
+        "Shaktijeet Mahapatra"
+      ],
+      "year": 2020,
+      "abstract": "",
+      "url": "https://doi.org/10.5373/jardcs/v12sp1/20201084",
+      "venue": "Journal of Advanced Research in Dynamical and Control Systems",
+      "citation_count": 0,
+      "publication_date": "2020-02-13",
+      "source": "crossref",
+      "doi": "10.5373/jardcs/v12sp1/20201084",
+      "arxiv_id": null,
+      "crossref_metadata": {
+        "type": "journal-article",
+        "is_review_of": []
+      },
+      "found_in": [
+        "crossref"
+      ],
+      "relevance_score": 1,
+      "is_survey": false
+    },
+    {
+      "title": "Applications of Shaped Duct Fittings",
+      "authors": [
+        "Arslan Ziganshin",
+        "Konstantin Logachev"
+      ],
+      "year": 2025,
+      "abstract": "",
+      "url": "https://doi.org/10.1201/9781003632559-9",
+      "venue": "Vortex Ventilation",
+      "citation_count": 0,
+      "publication_date": "2025-06-10",
+      "source": "crossref",
+      "doi": "10.1201/9781003632559-9",
+      "arxiv_id": null,
+      "crossref_metadata": {
+        "type": "book-chapter",
+        "is_review_of": []
+      },
+      "found_in": [
+        "crossref"
+      ],
+      "relevance_score": 1,
+      "is_survey": false
+    },
+    {
+      "title": "Mission-Shaped Church, Mission-Shaped Hospitality?",
+      "authors": [
+        "Susan Beverley Cross"
+      ],
+      "year": 2025,
+      "abstract": "",
+      "url": "https://doi.org/10.1163/9789004710856_008",
+      "venue": "From ‘Mission-Shaped’ to ‘Jesus-Shaped’ Church",
+      "citation_count": 0,
+      "publication_date": "2025-03-04",
+      "source": "crossref",
+      "doi": "10.1163/9789004710856_008",
+      "arxiv_id": null,
+      "crossref_metadata": {
+        "type": "book-chapter",
+        "is_review_of": []
+      },
+      "found_in": [
+        "crossref"
+      ],
+      "relevance_score": 1,
+      "is_survey": false
+    },
+    {
+      "title": "Love, Spirit‐Shaped Friendships, and Friendship‐Shaped Communities",
+      "authors": [],
+      "year": 2022,
+      "abstract": "",
+      "url": "https://doi.org/10.1002/9781394259908.ch8",
+      "venue": "Towards Friendship‐Shaped Communities",
+      "citation_count": 0,
+      "publication_date": "2022-03-29",
+      "source": "crossref",
+      "doi": "10.1002/9781394259908.ch8",
+      "arxiv_id": null,
+      "crossref_metadata": {
+        "type": "other",
+        "is_review_of": []
+      },
+      "found_in": [
+        "crossref"
+      ],
+      "relevance_score": 1,
+      "is_survey": false
+    },
+    {
+      "title": "The Pear-Shaped Nuclei",
+      "authors": [],
+      "year": 2020,
+      "abstract": "",
+      "url": "https://doi.org/10.1142/9789811217609_0001",
+      "venue": "Pear-Shaped Nuclei",
+      "citation_count": 0,
+      "publication_date": "2020-03",
+      "source": "crossref",
+      "doi": "10.1142/9789811217609_0001",
+      "arxiv_id": null,
+      "crossref_metadata": {
+        "type": "book-chapter",
+        "is_review_of": []
+      },
+      "found_in": [
+        "crossref"
+      ],
+      "relevance_score": 1,
+      "is_survey": false
+    },
+    {
+      "title": "Lion-Shaped and other Animal-Shaped Weights",
+      "authors": [
+        "R.J. Willis"
+      ],
+      "year": 2025,
+      "abstract": "",
+      "url": "https://doi.org/10.1163/9789004752719_010",
+      "venue": "The Weights of Mughal India",
+      "citation_count": 0,
+      "publication_date": "2025-11-01",
+      "source": "crossref",
+      "doi": "10.1163/9789004752719_010",
+      "arxiv_id": null,
+      "crossref_metadata": {
+        "type": "book-chapter",
+        "is_review_of": []
+      },
+      "found_in": [
+        "crossref"
+      ],
+      "relevance_score": 1,
+      "is_survey": false
+    },
+    {
+      "title": "Meal-Shaped Mission? The Alpha Course and Messy Church",
+      "authors": [
+        "Susan Beverley Cross"
+      ],
+      "year": 2025,
+      "abstract": "",
+      "url": "https://doi.org/10.1163/9789004710856_009",
+      "venue": "From ‘Mission-Shaped’ to ‘Jesus-Shaped’ Church",
+      "citation_count": 0,
+      "publication_date": "2025-03-04",
+      "source": "crossref",
+      "doi": "10.1163/9789004710856_009",
+      "arxiv_id": null,
+      "crossref_metadata": {
+        "type": "book-chapter",
+        "is_review_of": []
+      },
+      "found_in": [
+        "crossref"
+      ],
+      "relevance_score": 1,
+      "is_survey": false
+    },
+    {
+      "title": "As práticas informacionais e os estudos contemporâneos sobre competência em informação",
+      "authors": [
+        "Daniella Alves de Melo",
+        "Paullini Mariele da Silva Rocha",
+        "Edvaldo Carvalho Alves",
+        "Fellipe Sá Brasileiro"
+      ],
+      "year": 2021,
+      "abstract": "Discute e relaciona a perspectiva das práticas informacionais com os estudos contemporâneos que se voltam às competências em informação. Para tanto, apresenta uma revisão bibliográfica sobre os conceitos de práticas informacionais e competência em informação, com base nos paradigmas da Ciência da Informação e, posteriormente, destaca três pesquisasempíricas que contemplam em seu escopo o esforço em aliar esses dois temas. Trata-se de uma pesquisa correlacional, de natureza qualitativa, com base em materiais já existentes sobre a temática. Constata que os estudos contemporâneos relacionados com as competências em informação utilizam a abordagem das práticas informacionais como uma alternativa frente àsabordagens tradicionais que se restringem tanto à dimensão dos padrões comportamentais quanto à dimensão das estruturas construtivistas no processo de desenvolvimento de competências em informação. Conclui que a relação interdependente entre práticas informacionais e competência em informação se configura como uma perspectiva promissora para os estudos que se voltam às questões da autonomia informacional em contextos – sociais, culturais, políticos, econômicos – complexos.",
+      "url": "https://openalex.org/W3186323876",
+      "venue": "Revista ACB",
+      "citation_count": 11,
+      "publication_date": "2021-07-12",
+      "source": "open_alex",
+      "doi": null,
+      "arxiv_id": null,
+      "source_metadata": [
+        {
+          "source": "open_alex",
+          "id": "https://openalex.org/W3186323876",
+          "doi": null,
+          "pmid": null,
+          "pmcid": null,
+          "is_oa": true,
+          "oa_status": "diamond",
+          "authors": [
+            {
+              "raw_name": "Daniella Alves de Melo",
+              "display_name": "Daniella Alves de Melo",
+              "id": "https://openalex.org/A5009986485",
+              "orcid": "https://orcid.org/0000-0002-8413-4078"
+            },
+            {
+              "raw_name": "Paullini Mariele da Silva Rocha",
+              "display_name": "Paullini Mariele da Silva Rocha",
+              "id": "https://openalex.org/A5082648285",
+              "orcid": "https://orcid.org/0000-0002-8067-1941"
+            },
+            {
+              "raw_name": "Edvaldo Carvalho Alves",
+              "display_name": "Edvaldo Carvalho Alves",
+              "id": "https://openalex.org/A5052443908",
+              "orcid": "https://orcid.org/0000-0001-9484-2097"
+            },
+            {
+              "raw_name": "Fellipe Sá Brasileiro",
+              "display_name": "Fellipe Sá Brasileiro",
+              "id": "https://openalex.org/A5028668867",
+              "orcid": "https://orcid.org/0000-0002-1158-8909"
+            }
+          ],
+          "locations": [
+            {
+              "landing_page_url": "https://revistaacb.emnuvens.com.br/racb/article/view/1755",
+              "pdf_url": "https://revistaacb.emnuvens.com.br/racb/article/download/1755/pdf",
+              "is_oa": true,
+              "license": "cc-by-nc-nd",
+              "version": "publishedVersion",
+              "source_id": "https://openalex.org/S7407065982"
+            },
+            {
+              "landing_page_url": "https://dialnet.unirioja.es/servlet/oaiart?codigo=8001442",
+              "pdf_url": null,
+              "is_oa": false,
+              "license": null,
+              "version": "submittedVersion",
+              "source_id": "https://openalex.org/S4306401293"
+            },
+            {
+              "landing_page_url": "https://dialnet.unirioja.es/descarga/articulo/8001442.pdf",
+              "pdf_url": null,
+              "is_oa": false,
+              "license": null,
+              "version": null,
+              "source_id": "https://openalex.org/S4306526049"
+            }
+          ]
+        }
+      ],
+      "found_in": [
+        "open_alex"
+      ],
+      "relevance_score": 0,
+      "is_survey": false
+    },
+    {
+      "title": "Faith in AI can narrow the futures individuals consider",
+      "authors": [
+        "Aoi Naito",
+        "Hirokazu Shirado"
+      ],
+      "year": 2026,
+      "abstract": "Artificial intelligence (AI) predictions are increasingly used to inform human decisions. Here, using a behavioral implementation of the classic Newcomb's paradox in 1,305 participants, we show that AI predictions can also shape the reasoning people use to make a decision. In this paradigm, perceived predictive authority can alter how people reason about their future actions, leading them to forgo a guaranteed reward. Over 40% of participants treated AI as such a predictive authority about their own behavior, significantly increasing the odds of forgoing the guaranteed reward by a factor of 3.39 (95% CI: 2.45-4.70) and reducing earnings by 10.7-42.9%. The effect appeared across AI presentations and decision contexts and remained detectable even when predictions repeatedly failed. When people perceive AI as capable of predicting their personal behavior, the mere presence of AI predictions may shape their decision-making, narrowing the futures they consider.",
+      "url": "http://arxiv.org/abs/2603.28944v2",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2026-03-30",
+      "source": "arxiv",
+      "doi": null,
+      "arxiv_id": "2603.28944",
+      "found_in": [
+        "arxiv"
+      ],
+      "relevance_score": 0,
+      "is_survey": false
+    },
+    {
+      "title": "AI Exposure and the Changing Responsibilities in Job Postings",
+      "authors": [
+        "Dora Zhao",
+        "Lin Ai",
+        "Pranav Khadpe",
+        "Siddharth Suri",
+        "Scott Counts"
+      ],
+      "year": 2026,
+      "abstract": "The growing adoption of artificial intelligence (AI) in the workplace has raised questions about how employer demand for different work activities is changing. We examine how the prevalence and content of work activities in online job postings change in association with activity-level measures of AI exposure, derived from Copilot and Claude usage. To enable systematic comparisons, we develop a pipeline that extracts the responsibilities from job advertisements and maps them onto O*NET's standardized taxonomy of Intermediate Work Activities (IWAs). We then apply this approach to 50,000 job advertisements from 33 firms between 2023 and 2025. From this analysis, we first find that explicit mentions of AI increased by 66%, although much of this growth occurs outside descriptions of the actual work activities associated with a job. Looking specifically at the advertised job responsibilities, activities with greater AI exposure tend to decline in advertised prevalence, but only mildly as a share of the total number of responsibilities. At the same time, more AI-exposed work activities increasingly are associated with explicitly AI-related responsibilities, suggesting that employers are looking to hire people who can perform these responsibilities with AI.",
+      "url": "http://arxiv.org/abs/2611.09870v1",
+      "venue": "arXiv",
+      "citation_count": 0,
+      "publication_date": "2026-11-06",
+      "source": "arxiv",
+      "doi": null,
+      "arxiv_id": "2611.09870",
+      "found_in": [
+        "arxiv"
+      ],
+      "relevance_score": 0,
+      "is_survey": false
+    },
+    {
+      "title": "Figure 7 from: Gang Z, Liu B, Rohwer JG, Ferguson DK, Yang Y (2021) Leaf epidermal micromorphology defining the clades in Cinnamomum (Lauraceae). PhytoKeys 182: 125-148. https://doi.org/10.3897/phytokeys.182.67289",
+      "authors": [
+        "Zeng Gang",
+        "Bing Liu",
+        "Jens G. Rohwer",
+        "David Kay Ferguson",
+        "Yong Yang"
+      ],
+      "year": 2021,
+      "abstract": "",
+      "url": "https://doi.org/10.3897/phytokeys.182.67289.figure7",
+      "venue": "",
+      "citation_count": 0,
+      "publication_date": "2021-10-04",
+      "source": "crossref",
+      "doi": "10.3897/phytokeys.182.67289.figure7",
+      "arxiv_id": null,
+      "crossref_metadata": {
+        "type": "component",
+        "is_review_of": []
+      },
+      "found_in": [
+        "crossref"
+      ],
+      "relevance_score": 0,
+      "is_survey": false
+    }
+  ]
+}
