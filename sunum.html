@@ -488,75 +488,62 @@
 
 
 
-  /* Section Transition: AI on Trial Courtroom Slide */
+  /* Section Transition: AI on Trial Comic Slide */
   .slide.court-transition {
-    padding: 0;
-    background: #070b18;
-    position: relative;
+    padding: 24px 48px 20px;
+    background: #0a1024;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 16px;
+  }
+  .court-stage {
+    flex: 1;
+    min-height: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 18px;
     overflow: hidden;
+    border: 2px solid rgba(251,191,36,0.45);
+    box-shadow: 0 18px 48px rgba(0,0,0,0.65);
+    background: #0b1228;
   }
   .court-bg {
-    position: absolute; inset: 0;
     width: 100%; height: 100%;
-    object-fit: cover; object-position: center 42%;
-    filter: brightness(0.92) contrast(1.06);
-  }
-  .court-vignette {
-    position: absolute; inset: 0;
-    background:
-      linear-gradient(180deg, rgba(7,11,24,0.88) 0%, rgba(7,11,24,0.22) 26%, rgba(7,11,24,0.12) 64%, rgba(7,11,24,0.94) 100%);
-  }
-  .court-content {
-    position: relative; z-index: 2;
-    height: 100%; width: 100%;
-    display: flex; flex-direction: column; justify-content: space-between;
-    padding: 36px 56px 26px;
-  }
-  .court-top .kicker {
-    color: #fbbf24;
-    font-size: calc(16px * var(--font-scale));
-    letter-spacing: 0.16em;
-    font-weight: 800;
-    text-shadow: 0 2px 12px rgba(0,0,0,0.8);
-  }
-  .court-top h1 {
-    font-size: calc(52px * var(--font-scale));
-    line-height: 1.08;
-    margin-top: 6px;
-    color: #f8fafc;
-    text-shadow: 0 4px 24px rgba(0,0,0,0.9);
+    object-fit: contain;
+    display: block;
   }
   .court-bottom {
-    display: flex; flex-direction: column; gap: 14px;
+    display: flex; align-items: center; justify-content: space-between; gap: 20px;
+    padding: 4px 4px 0;
   }
   .court-quote {
-    font-size: calc(28px * var(--font-scale));
-    font-weight: 800;
+    font-size: calc(34px * var(--font-scale));
+    font-weight: 900;
     color: #fef3c7;
-    text-shadow: 0 2px 18px rgba(0,0,0,0.95);
+    line-height: 1.15;
   }
   .court-sub {
-    font-size: calc(20px * var(--font-scale));
+    font-size: calc(19px * var(--font-scale));
     color: #cbd5e1;
-    max-width: 900px;
-    text-shadow: 0 2px 12px rgba(0,0,0,0.95);
+    margin-top: 4px;
   }
   .court-pills {
-    display: flex; gap: 12px; flex-wrap: wrap; align-items: center;
+    display: flex; gap: 10px; flex-wrap: wrap; align-items: center; flex-shrink: 0;
   }
   .court-pill {
-    padding: 8px 18px; border-radius: 999px;
-    background: rgba(15,23,42,0.82);
+    padding: 8px 16px; border-radius: 999px;
+    background: rgba(15,23,42,0.9);
     border: 1.5px solid rgba(251,191,36,0.55);
     color: #f8fafc; font-weight: 800;
-    font-size: calc(16px * var(--font-scale));
-    backdrop-filter: blur(6px);
+    font-size: calc(15px * var(--font-scale));
   }
   .court-pill.cyan { border-color: rgba(34,211,238,0.65); color: #cffafe; }
   .court-foot {
     display: flex; justify-content: space-between; align-items: center;
     padding-top: 8px;
-    border-top: 1px solid rgba(148,163,184,0.25);
+    border-top: 1px solid rgba(148,163,184,0.22);
     font-size: calc(14px * var(--font-scale));
     color: #94a3b8;
   }
@@ -1032,27 +1019,23 @@
       </footer>
     </section>
 
-    <section class="slide court-transition" data-index="7" data-note="Geçiş (03:00–03:30) | 'Kendi masamda ve ETİYA'da işin nasıl dönüştüğünü canlı gördünüz. Peki bu sadece benim hikâyem mi, yoksa bütün sektör mü dönüşüyor? Şimdi yapay zekâyı sanık sandalyesine oturtalım: söylentileri değil, akademik ve resmi kanıtları dinleyelim.'">
-      <img class="court-bg" src="gorseller/yz-mahkeme.jpg" alt="Yapay Zekâ Sanık Sandalyesinde — Hâkim ve Robot" />
-      <div class="court-vignette"></div>
-      <div class="court-content">
-        <div class="court-top">
-          <div class="kicker">DURUŞMA BAŞLIYOR · DOSYA NO: 2026-YBS</div>
-          <h1>“Hâkim Bey, İşleri Ben Almadım!”</h1>
+    <section class="slide court-transition" data-index="7" data-note="Geçiş (03:00–03:30) | 'Kendi masamda ve ETİYA'da işin nasıl dönüştüğünü canlı gördünüz. Peki tüm sektörde durum ne? Robotu yargılayıp suçlamak kolay ama robotlar yargılanamaz — gelin söylentiyi bırakıp resmi ve akademik kanıtlara bakalım!'">
+      <div class="court-stage">
+        <img class="court-bg" src="gorseller/yz-mahkeme.jpg" alt="Robotlar Yargılanamaz — Karikatür Mahkeme" />
+      </div>
+      <div class="court-bottom">
+        <div>
+          <div class="court-quote">“Hâkim Bey, İşleri Ben Almadım!”</div>
+          <div class="court-sub">Suçlu aramak kolay… Şimdi söylentiyi bırakıp <strong>sektördeki gerçek kanıtlara</strong> bakalım.</div>
         </div>
-        <div class="court-bottom">
-          <div class="court-quote">“İddia büyük, dedikodu çok… Peki kanıtlar ne diyor?”</div>
-          <div class="court-sub">Kendi ofisimizdeki dönüşümü gördük — şimdi manşetleri bırakıp <strong>tanıkları ve resmi verileri</strong> dinleyelim.</div>
-          <div class="court-pills">
-            <span class="court-pill">⚖️ İddia vs. Kanıt</span>
-            <span class="court-pill cyan">📊 2025–2026 Küresel Veriler</span>
-            <span class="court-pill">🧭 2026–2031 YBS Etkisi</span>
-          </div>
-          <div class="court-foot">
-            <span>Bölüm Geçişi · Kanıta Dayalı Sektör Değerlendirmesi</span>
-            <span class="pg">7 / 23</span>
-          </div>
+        <div class="court-pills">
+          <span class="court-pill">⚖️ İddia vs. Kanıt</span>
+          <span class="court-pill cyan">📊 2025–2026 Verileri</span>
         </div>
+      </div>
+      <div class="court-foot">
+        <span>Sektörde Yapay Zekâ Etkisi · Kanıta Dayalı Bölüm Başlıyor</span>
+        <span class="pg">7 / 23</span>
       </div>
     </section>
 
