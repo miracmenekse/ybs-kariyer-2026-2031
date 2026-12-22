@@ -43,7 +43,8 @@ Saf yazılım yarışına girmek yerine **iş süreçleri + ERP + veri/teknoloji
 | **Vodafone** | *Discover Genç Yetenek* | Yeni mezun | Dijital Dönüşüm, Ürün, Analitik, Teknoloji | https://www.vodafone.com.tr/insan-kaynaklari/bizimle-calismak#discover-genc-yetenek-programi |
 | **ETİYA** | *Staj & Erken Kariyer İlanları* | 4. sınıf / Yeni mezun | Telekom BSS, İş Analizi, PO, YZ/Yazılım | https://www.etiya.com/tr/kariyer |
 | **Trendyol** | *Early Careers / Talent Program* | 3–4. sınıf / Yeni mezun | Ürün, Veri Analitiği, Teknoloji, Operasyon | https://careers.trendyol.com/early-careers |
-| **OBSS** | *Yeni Mezun Programı* | Yeni mezun (Şubat–Eylül) | **YBS listede yok:** bilgisayar, elektrik-elektronik ve yazılım mühendisliği yazıyor | https://obss.tech/tr/yeni-mezun/ |
+
+> **OBSS neden listede yok?** Yeni Mezun Programı yalnızca bilgisayar, elektrik-elektronik ve yazılım mühendisliği mezunlarını sayıyor (https://obss.tech/tr/yeni-mezun/).
 
 ---
 

@@ -253,11 +253,11 @@ Kıdemli Teknik Product Owner (ETİYA) · YBS Doktora Adayı (Gazi Üniversitesi
 
 ## Slayt 16: Nereye Başvuracaksınız? — YBS Son Sınıf & Yeni Mezun Aday Programları (Türkiye)
 
-*(Fotoğrafını çekmenize gerek yok — tüm 22 programın tıklanabilir linki `github.com/miracmenekse/ybs-kariyer-2026-2031` reposunda! Çoğu **Ocak–Mayıs** döneminde açılır!)*
+*(Fotoğrafını çekmenize gerek yok — tüm 21 programın tıklanabilir linki `github.com/miracmenekse/ybs-kariyer-2026-2031` reposunda! Çoğu **Ocak–Mayıs** döneminde açılır!)*
 
 - **Banka & Finans BT (En Güçlü Kapı):** Softtech (*Yetenek Kuşağı*), Garanti BBVA Teknoloji (*Tech Talent*), Akbank (*Gençlik Akademisi*), Yapı Kredi Teknoloji (*Future Squad / Digipro*), QNB (*Genç Yetenek*).
 - **Danışmanlık & ERP (YBS'nin Hibrit Kalesi):** NTT DATA (*one Talent* — SAP/ERP), Deloitte, EY, PwC (*Tech/Business Consulting Graduate*), KoçSistem (*NewChapter / Koç Genç Yetenek*).
-- **Telekom & Büyük Teknoloji:** Turkcell (*GNÇYTNK*), Türk Telekom (*START*), Vodafone (*Discover*), **ETİYA**, Trendyol (*Early Careers*), OBSS.
+- **Telekom & Büyük Teknoloji:** Turkcell (*GNÇYTNK*), Türk Telekom (*START*), Vodafone (*Discover*), **ETİYA**, Trendyol (*Early Careers*).
 - **Savunma & Ankara Ekosistemi:** HAVELSAN (*HİT/SUIT*), ASELSAN (*a-Yetenek 3–4*), TUSAŞ (*SKY*), STM (*StarTeaM*) *(ilanlarda bölüm listesini kontrol edin)*.
 - **Ulusal & Ar-Ge Kapıları:** **Ulusal Staj Programı** (`kariyerkapisi.gov.tr`) & **TÜBİTAK 2247-C STAR** (burslu Ar-Ge araştırmacı).
 
@@ -288,5 +288,5 @@ Kıdemli Teknik Product Owner (ETİYA) · YBS Doktora Adayı (Gazi Üniversitesi
 > *"Kod ucuzluyor; ama doğru problemi seçmek, mimariyi kurmak, yapay zekânın nerede yanıldığını yakalamak ve kararın sorumluluğunu üstlenmek her zamankinden daha değerli. YBS'nin geleceği tam olarak burası."*
 
 **Teşekkürler & Soru-Cevap**  
-**Tüm Rapor, Kaynakça & 22 Aday Programı:** `github.com/miracmenekse/ybs-kariyer-2026-2031` *(Büyük QR Kod)*  
+**Tüm Rapor, Kaynakça & 21 Aday Programı:** `github.com/miracmenekse/ybs-kariyer-2026-2031` *(Büyük QR Kod)*  
 `linkedin.com/in/miracmenekse` · `github.com/miracmenekse`
