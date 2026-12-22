@@ -69,6 +69,22 @@ Saf yazılım yarışına girmek yerine **iş süreçleri + ERP + veri/teknoloji
 
 ---
 
+## 5b. Deneyim İstemeyen, Şu An Açık İlanlar (kontrol: 22 Aralık 2026)
+
+| Kurum | Program | Kimler başvurabilir? | Son gün | İlan |
+|---|---|---|---|---|
+| **Turkcell** | GNÇYTNK Talent Camp · Cloud | Son sınıf / yeni mezun (en fazla 2 yıl deneyim) | 3 Ocak | https://anbeankampus.co/turkcell/turkcell-gncytnk-talent-camp/ |
+| **Dream Games** | Product & Marketing Career Days | 4. sınıf | 4 Ocak | https://coderspace.io/etkinlikler/product-marketing-career-days-2027/ |
+| **SEB (banka)** | Tech Trainee · AI Research Analyst | Son 2 yılda mezun ya da Eylül 2027’ye kadar mezun olacak | 10 Ocak | https://jobs.eu.lever.co/seb/6bb6f12e-d9ef-4a9b-9806-2cde4fee402d |
+| **Anadolu Efes** | Project Future · Staj & MT | 3–4. sınıf (staj) / yeni mezun (MT) | 18 Ocak | https://www.youthall.com/tr/AnadoluEfes/project-future-uzun-donem-staj-mt-programi_17/ |
+| **LSEG (Londra Borsası)** | Business Graduate · Business Analyst kolu | 2026 ya da 2027 mezunu, her bölüm | Sayfada yazmıyor | https://www.lseg.com/en/careers/graduate-internship-programmes/graduate-programmes |
+
+- **Turkcell Talent Camp** bölüm listesinde **Yönetim Bilişim Sistemleri** açıkça geçiyor; ayrıca 1999 ve sonrası doğumlu olma ve mezuniyet sonrası İstanbul'da yaşama şartı var.
+- **SEB ve LSEG** için çalışma izni şartını ilandan kontrol edin.
+- **Beklenenler:** Garanti BBVA Talent Week (2026 dönemi 27 Ocak'ta açılmıştı) ve Turkcell GNÇYTNK Full Time (Ocak–Mart).
+
+---
+
 ## 6. Son Sınıf YBS Öğrencisi İçin Başvuru Stratejisi `[Yorum]`
 
 1. **Zamanlama Kuralı:** Büyük genç yetenek programlarının çoğu (GNÇYTNK, START, Ulusal Staj, Big 4, Banka MT/Teknoloji) **Ocak–Mayıs** arasında açılır. Mezuniyeti (Haziran'ı) bekleyen öğrenci, ilk büyük dalgayı kaçırır.

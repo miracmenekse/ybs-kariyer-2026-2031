@@ -584,6 +584,48 @@
     flex: 1; width: 100%; border: 1px solid var(--border); border-radius: 12px; background: #0b0e18;
   }
 
+  /* İlan tablosu, sesler, sade liste, ajan demosu */
+  .slide:has(.ilan-tablo) h1 { font-size: calc(clamp(40px, 3.6vw, 56px) * var(--font-scale)); }
+  .ilan-tablo { font-size: calc(17px * var(--font-scale)); }
+  .ilan-tablo td { padding: 4px 12px; line-height: 1.24; }
+  .ilan-tablo th { padding: 6px 12px; }
+  .ilan-tablo td:nth-child(2), .ilan-yil { white-space: nowrap; }
+  .ilan-rol { font-size: 0.88em; color: #cbd5e1; white-space: nowrap; }
+  .ilan-yil { font-weight: 800; color: var(--amber); }
+  .ilan-ozet { padding: 10px 18px; font-size: calc(20px * var(--font-scale)); }
+  .ilk-is td { padding: 8px 12px; }
+  .ilk-is td:nth-child(2) { white-space: normal; }
+  .ilk-is a { color: inherit; text-decoration: underline; text-decoration-color: var(--cyan); text-underline-offset: 3px; }
+  .ses-yigin { gap: 10px; }
+  .ses-yigin .q-card { padding: 11px 18px; }
+  .ses-yigin .q-card p { margin-top: 3px; }
+  .demo-poster {
+    position: relative; flex: 1; min-height: 0; padding: 0; cursor: pointer; overflow: hidden;
+    border: 2px solid rgba(56,189,248,0.6); border-radius: 16px; background: #0b1326;
+  }
+  .s-body:has(.demo-poster) { min-height: 0; }
+  .demo-poster img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; opacity: 0.6; }
+  .demo-poster-play {
+    position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+    background: linear-gradient(90deg, #ffb454, #f59e0b); color: #061326; white-space: nowrap;
+    font-size: calc(32px * var(--font-scale)); font-weight: 900; padding: 20px 38px; border-radius: 16px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.6);
+  }
+  .demo-poster:hover img { opacity: 0.8; }
+  .demo-ipucu { font-size: calc(22px * var(--font-scale)); text-align: center; }
+  @media screen and (min-height: 900px) {
+    .ilan-tablo { font-size: calc(23px * var(--font-scale)); }
+    .ilan-tablo td { padding: 9px 16px; }
+    .ilan-tablo th { font-size: calc(18px * var(--font-scale)); padding: 10px 16px; }
+    .ilan-ozet { font-size: calc(25px * var(--font-scale)); padding: 14px 20px; }
+    .sade-liste li { font-size: calc(27px * var(--font-scale)); }
+    .sade-liste { gap: 18px; }
+    .ses-yigin { gap: 16px; }
+    .ses-yigin .q-card { padding: 18px 24px; }
+    .ses-yigin .q-card p { font-size: calc(30px * var(--font-scale)); }
+    .ses-yigin + .two-col .card p, .ses-yigin + .two-col li { font-size: calc(27px * var(--font-scale)); }
+  }
+
 </style>
 </head>
 <body>
@@ -1234,185 +1276,142 @@
       </footer>
     </section>
 
-    <section class="slide" data-index="13" data-note="20:30–23:00 | Sorumluluk insan dışındaki bir aktöre devredilemediği için insan denetimi ve yönetişim rolü kalıcıdır.">
+    <section class="slide" data-index="13" data-note="23:00–25:00 | 'Bunlar 2030 hayali değil; 16 Aralık'ta LinkedIn'de baktığım gerçek ilanlar. Dürüst olayım: bunlar deneyimli ilanları, yarın başvuracağınız işler değil. Ama 3–5 yıl sonra masanın hangi tarafında olmak istediğinizi gösteriyor. Üç şey tekrar ediyor: YZ'yi her gün kullanmak, sonucunu ölçmek, insanları ikna edip işi plana dökmek.'">
       <header class="s-head">
-        <div class="kicker">DERİN BAKIŞ: SORUMLULUK &amp; ÜRÜN YÖNETİMİ</div>
-        <h1>Hesap Verebilirlik &amp; Olasılıksal Ürün Yönetimi</h1>
-        
+        <div class="kicker">CANLI PİYASA KANITI (ARALIK 2026)</div>
+        <h1>Bugün Türkiye &amp; Avrupa'da Gerçek İlanlar Ne İstiyor?</h1>
       </header>
       <main class="s-body">
-        <div class="card">
-          <div class="card-tag">PM &amp; ÜRÜN YÖNETİMİ</div>
-          <ul class="clean-list">
-            <li><strong>ICSE 2026 Altın Kuralı [D1-02]:</strong> <em>“Accountability must not be delegated to non-human actors.”</em></li>
-            <li><strong>Olasılıksal Ürün [D4-02]:</strong> YZ çıktısı her seferinde aynı değildir → “Bitti” tanımı, UX ve hata yedek planı (<em>fallback</em>) değişir.</li>
-            <li><strong>Etik Sınırlar [D1-03]:</strong> PM'ler artık <em>guardrails</em> (koruyucu sınır) mimarı.</li>
-          </ul>
+        <table class="data-table ilan-tablo">
+          <thead>
+            <tr><th>Şirket &amp; Rol</th><th>Yer</th><th>Deneyim</th><th>Nasıl birini arıyor?</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Yıldız Tech</strong><br><span class="ilan-rol">Senior Product Owner</span></td><td>İstanbul · hibrit</td><td class="ilan-yil">4–5 yıl</td><td>Claude ve YZ ajanlarıyla çalışan, fikri hızla <strong>çalışan örneğe</strong> çeviren biri. <span class="green-txt"><strong>İstatistik ve YBS ilanda adıyla geçiyor!</strong></span></td></tr>
+            <tr><td><strong>iSoftStone</strong><br><span class="ilan-rol">AI Product Owner</span></td><td>İstanbul · hibrit</td><td class="ilan-yil">5+ yıl</td><td>En az 2 yıl üretken YZ projesi; şirket belgelerinden cevap veren YZ (RAG) ve <strong>cevabın doğruluğunu ölçme</strong></td></tr>
+            <tr><td><strong>Mavi</strong><br><span class="ilan-rol">AI-First Strategy Dev. Manager</span></td><td>İstanbul · hibrit</td><td class="ilan-yil">6+ yıl</td><td>Dönüşüm projeleri yönetmiş ve <strong>YZ'yi her gün kullanan</strong> biri</td></tr>
+            <tr><td><strong>PMI Türkiye</strong><br><span class="ilan-rol">AI Transformation Manager</span></td><td>İstanbul</td><td class="ilan-yil">—</td><td>YZ fırsatını bulan, plana döken, yaygınlaştıran ve <strong>etkisini ölçen</strong>; amiri olmadığı ekipleri ikna edebilen</td></tr>
+            <tr><td><strong>EY Türkiye</strong><br><span class="ilan-rol">Business Consulting Senior</span></td><td>Ankara · hibrit</td><td class="ilan-yil">3+ yıl</td><td>Tercihen danışmanlık deneyimi. <span class="green-txt"><strong>İstatistik ilanda adıyla geçiyor</strong></span></td></tr>
+            <tr><td><strong>EPAM</strong><br><span class="ilan-rol">Solution Architect, AI SDLC</span></td><td>Türkiye · uzaktan</td><td class="ilan-yil">—</td><td>Yazılım ekipleri için <strong>YZ ajanları ve tekrar kullanılabilir talimatlar</strong> hazırlayan; ileri GitHub bilgisi</td></tr>
+            <tr><td><strong>Deutsche Bank</strong><br><span class="ilan-rol">AI Acceleration Lead TPO</span></td><td>Bükreş</td><td class="ilan-yil">7+ yıl</td><td>Fikri denemeden canlıya taşıyan, kullanımı ölçen; <strong>YZ'ye sınır koyan ve insan onayını</strong> kuran</td></tr>
+            <tr><td><strong>Allianz Tech</strong><br><span class="ilan-rol">AI Platform Product Owner</span></td><td>Barselona</td><td class="ilan-yil">—</td><td>Şirketin ortak YZ altyapısı: araç bağlantıları (MCP), kurallar ve <strong>maliyet takibi</strong></td></tr>
+          </tbody>
+        </table>
+        <div class="quote-banner ilan-ozet">
+          <strong>Tekrar eden 3 istek:</strong> YZ'yi her gün kullan · sonucunu ölç · insanları ikna edip işi plana dök. <strong>Bunlar 3–5 yıl sonraki hedefin; ilk iş için sıradaki slayt →</strong>
         </div>
-        </main>
+      </main>
       <footer class="s-foot">
-        <span class="src">[D1-02] Ulloa vd. (2026) · [D1-03] Smith vd. (2026) · [D4-02]</span>
+        <span class="src">Miraç Menekşe · LinkedIn ilan taraması, 16 Aralık 2026 (D4 piyasa gözlemi) · “—”: taramada yıl not edilmedi</span>
         <span class="pg">13 / 23</span>
       </footer>
     </section>
 
-    <section class="slide" data-index="14" data-note="23:00–25:00 | 'Bunlar 2030 hayali değil — bu hafta Türkiye ve Avrupa'da açık olan gerçek ilanlar! YBS ve İstatistik adını doğrudan yazıp RAG, MCP, ajan, yönetişim, etki ölçümü istiyorlar.'">
+    <section class="slide" data-index="14" data-note="İlk iş ilanları (~1,5 dk) | 'Az önceki ilanlar gözünüzü korkutmasın; bunlar deneyim istemeyenler ve bugün başvurusu açık.' Turkcell'i vurgulayın: bölüm listesinde Yönetim Bilişim Sistemleri açıkça yazıyor, son gün 3 Ocak. 'Bu akşam yapacağınız tek şey bu başvuru olsun.' Banka programları Ocak–Mart'ta açılır; Garanti BBVA 2026'da 27 Ocak'ta başlamıştı.">
       <header class="s-head">
-        <div class="kicker">CANLI PİYASA KANITI (ARALIK 2026)</div>
-        <h1>Bugün Türkiye & Avrupa'da Gerçek İlanlar Ne İstiyor?</h1>
-        
+        <div class="kicker">DENEYİM İSTEMEYEN İLANLAR (22 ARALIK 2026)</div>
+        <h1>Peki Hiç Deneyimim Yoksa? Şu An Açık Kapılar</h1>
       </header>
       <main class="s-body">
-        <table class="data-table">
+        <table class="data-table ilan-tablo ilk-is">
           <thead>
-            <tr>
-              <th>Şirket &amp; Rol</th>
-              <th>Lokasyon</th>
-              <th>İlanda Öne Çıkan Gerçek Şartlar</th>
-            </tr>
+            <tr><th>Şirket &amp; Program</th><th>Yer</th><th>Kimler başvurabilir?</th><th>Ne sunuyor, ne arıyor?</th><th>Son gün</th></tr>
           </thead>
           <tbody>
-            <tr>
-              <td><strong>Yıldız Tech</strong> · Senior PO</td>
-              <td>İstanbul (Hibrit)</td>
-              <td><strong>Claude / ajan / prototip</strong>; <span class="green-txt">İstatistik &amp; YBS özellikle sayılmış!</span></td>
-            </tr>
-            <tr>
-              <td><strong>Mavi</strong> · AI-First Strategy Dev. Mgr</td>
-              <td>İstanbul (Hibrit)</td>
-              <td>Günlük GenAI kullanımı + dönüşüm / PMO</td>
-            </tr>
-            <tr>
-              <td><strong>PMI Türkiye</strong> · AI Transformation Mgr</td>
-              <td>İstanbul</td>
-              <td>Fırsat → yol haritası → ölçek → <strong>etki ölçümü</strong></td>
-            </tr>
-            <tr>
-              <td><strong>EPAM</strong> · Solution Architect, AI SDLC</td>
-              <td>Türkiye (Uzaktan)</td>
-              <td><strong>Ajan, skill, talimat ve yeniden kullanılabilir YZ varlıkları</strong></td>
-            </tr>
-            <tr>
-              <td><strong>Allianz Tech</strong> · AI Platform PO</td>
-              <td>Barselona</td>
-              <td><strong>LLM, RAG, MCP, yönetişim, FinOps</strong></td>
-            </tr>
-            <tr>
-              <td><strong>Deutsche Bank</strong> · AI Acceleration TPO</td>
-              <td>Bükreş</td>
-              <td>Keşif → pilot → canlı → benimseme ölçümü; <strong>RAG, guardrails, HITL</strong></td>
-            </tr>
+            <tr><td><a href="https://anbeankampus.co/turkcell/turkcell-gncytnk-talent-camp/" target="_blank" rel="noopener"><strong>Turkcell</strong></a><br><span class="ilan-rol">GNÇYTNK Talent Camp · Cloud</span></td><td>İstanbul</td><td>Son sınıf / yeni mezun (en fazla 2 yıl deneyim)</td><td>3 ay eğitim, başarana tam zamanlı iş fırsatı. <span class="green-txt"><strong>YBS ilanda adıyla geçiyor!</strong></span></td><td class="ilan-yil">3 Ocak</td></tr>
+            <tr><td><a href="https://coderspace.io/etkinlikler/product-marketing-career-days-2027/" target="_blank" rel="noopener"><strong>Dream Games</strong></a><br><span class="ilan-rol">Product &amp; Marketing Career Days</span></td><td>İstanbul</td><td>4. sınıf</td><td>Ürün ekibiyle bir günlük uygulama; yeni mezun pozisyonlarını tanıma</td><td class="ilan-yil">4 Ocak</td></tr>
+            <tr><td><a href="https://jobs.eu.lever.co/seb/6bb6f12e-d9ef-4a9b-9806-2cde4fee402d" target="_blank" rel="noopener"><strong>SEB (banka)</strong></a><br><span class="ilan-rol">Tech Trainee · AI Research Analyst</span></td><td>Stockholm</td><td>Son 2 yılda mezun ya da Eylül 2027’ye kadar mezun olacak</td><td><strong>YZ ajanlarının</strong> yazılım işini nasıl değiştireceğini araştırma; bilişim temeli</td><td class="ilan-yil">10 Ocak</td></tr>
+            <tr><td><a href="https://www.youthall.com/tr/AnadoluEfes/project-future-uzun-donem-staj-mt-programi_17/" target="_blank" rel="noopener"><strong>Anadolu Efes</strong></a><br><span class="ilan-rol">Project Future · Staj &amp; MT</span></td><td>Hibrit</td><td>3–4. sınıf (staj) / yeni mezun (MT)</td><td>Gerçek projede sorumluluk: 5,5 ay staj ya da 11 ay MT</td><td class="ilan-yil">18 Ocak</td></tr>
+            <tr><td><a href="https://www.lseg.com/en/careers/graduate-internship-programmes/graduate-programmes" target="_blank" rel="noopener"><strong>LSEG (Londra Borsası)</strong></a><br><span class="ilan-rol">Business Graduate · Business Analyst kolu</span></td><td>Bükreş, Londra</td><td>2026 ya da 2027 mezunu, <strong>her bölüm</strong></td><td>Veri analizi ve iş problemi çözme; 12 aylık program</td><td class="ilan-yil">—</td></tr>
           </tbody>
         </table>
-        </main>
+        <div class="quote-banner ilan-ozet">
+          <strong>Sırada (Ocak–Mart):</strong> Garanti BBVA Talent Week (2026’da 27 Ocak’ta açıldı) · Turkcell GNÇYTNK Full Time. <strong>Takvimine şimdi yaz.</strong>
+        </div>
+      </main>
       <footer class="s-foot">
-        <span class="src">Miraç Menekşe · Aralık 2026 Canlı LinkedIn İlan Taraması (D4 Piyasa Gözlemi)</span>
+        <span class="src">Şirketlerin ve kariyer sitelerinin ilan sayfaları, 22 Aralık 2026 (D4) · “—”: son gün yazmıyor · Bağlantılar QR’daki rehberde</span>
         <span class="pg">14 / 23</span>
       </footer>
     </section>
 
-    <section class="slide" data-index="15" data-note="25:00–27:00 | 'İstatistikler soğuktur; gelin bugün sektörde çalışan gerçek insanların ne konuştuğunu duyalım.'">
+    <section class="slide" data-index="15" data-note="25:00–28:00 | 'İstatistikler soğuktur; gelin sektörde çalışan gerçek insanların ne konuştuğunu duyalım.' Uzaktan çalışma uyarısını YBS'ye bağlayın: 'YBS'cinin gücü finans, satış ve BT arasındaki dili anlamaktır. İlk işinizde iş birimleriyle yüz yüze temastan kaçmayın!'">
       <header class="s-head">
-        <div class="kicker">İNSANLAR NE DİYOR? (1/2 · HACKER NEWS 2025–2026)</div>
+        <div class="kicker">İNSANLAR NE DİYOR? (HACKER NEWS &amp; TÜRKİYE YBS TOPLULUĞU)</div>
         <h1>Masanın İki Tarafından Gerçek Sesler</h1>
-        
       </header>
       <main class="s-body">
-        <div class="quote-stack">
+        <div class="quote-stack ses-yigin">
           <div class="q-card red-border">
-            <div class="q-meta">İŞE ALIMCININ ACIMASIZ ROI HESABI · <code>comrade1234</code> (HN, 2025)</div>
-            <p>“Junior almak artık 2 yıl boyunca kıdemlilerin zamanını bağlayan bir lüks... Tam verim almaya başladığınızda daha kıdemli bir pozisyon için ayrılıyorlar.”</p>
+            <div class="q-meta">İŞE ALAN · <code>comrade1234</code> (2025)</div>
+            <p>“Junior almak artık 2 yıl boyunca kıdemlilerin zamanını bağlayan bir lüks...”</p>
           </div>
           <div class="q-card amber-border">
-            <div class="q-meta">KIDEMLİNİN ABARTIYA İTİRAZI · <code>exabrial</code> (HN, 2026)</div>
-            <p>“‘YZ yüzünden eskisi kadar personele ihtiyacımız yok’ demek, işten çıkarmalar için kulağa makul gelen harika bir bahane.”</p>
+            <div class="q-meta">KIDEMLİ ÇALIŞAN · <code>exabrial</code> (2026)</div>
+            <p>“‘YZ yüzünden eskisi kadar personele ihtiyacımız yok’ demek, işten çıkarmalar için … harika bir bahane.”</p>
           </div>
           <div class="q-card cyan-border">
-            <div class="q-meta">YZ vs. İNSAN JUNIOR · <code>codr7</code> (HN, 2025)</div>
-            <p>“İnsan junior da saçmalayabilir ama <strong>öğrenir</strong>; o süslü YZ junior'ınız aynı saçmalığı tekrar tekrar yapar, <strong>hiçbir şey öğrenmez.</strong>”</p>
+            <div class="q-meta">YZ Mİ, YENİ MEZUN MU? · <code>codr7</code> (2025)</div>
+            <p>“İnsan junior da saçmalayabilir ama <strong>öğrenir</strong>; YZ junior'ınız … <strong>hiçbir şey öğrenmez.</strong>”</p>
           </div>
         </div>
-        </main>
+        <div class="two-col">
+          <div class="card">
+            <div class="card-tag">UZAKTAN ÇALIŞMANIN KÖR NOKTASI · <code>uxhacker</code> (2026)</div>
+            <p>“Ofiste muhasebe veya satış ekibiyle öğle yemeğinde <strong>işin mantığını kaparsın</strong>; tamamen uzaktan başlayan junior bunu kaçırıyor.”</p>
+          </div>
+          <div class="card good">
+            <div class="card-tag">TÜRKİYE'DE YBS ÖĞRENCİLERİ NE DİYOR?</div>
+            <ul class="clean-list">
+              <li>İlanlara binlerce başvuru var; <strong>diploma tek başına yetmiyor.</strong></li>
+              <li>YBS'linin avantajı: <strong>iş analizi, raporlama, ERP, ürün yönetimi.</strong></li>
+            </ul>
+          </div>
+        </div>
+      </main>
       <footer class="s-foot">
-        <span class="src">[D4-06] Hacker News 2025–2026 (510+ yorumluk canlı başlıklar — D4 Saha/Topluluk Sesi)</span>
+        <span class="src">[D4-06] Hacker News 2025–2026 · [D4-07] Türkiye YBS YouTube &amp; topluluk nabzı (D4: saha sesi, istatistik değil)</span>
         <span class="pg">15 / 23</span>
       </footer>
     </section>
 
-    <section class="slide" data-index="16" data-note="27:00–29:00 | Uzaktan çalışma uyarısını YBS'ye bağlayın: 'YBS'cinin gücü finans, satış ve BT arasındaki görünmez dili anlamaktır. İlk işinizde iş birimleriyle yüz yüze temas kurmaktan kaçmayın!'">
+    <section class="slide" data-index="16" data-note="29:00–30:30 | 'Neyi bilmediğimizi bilmek, kariyer planında en az bildiklerimiz kadar değerli.' BİRİ SORARSA → Kanıt ne? Sol sütun: Stanford bordro verisi, WEF ve Stack Overflow anketleri. AGI ne? İnsanın yapabildiği her zihinsel işi yapabilen YZ; bugün yok, tarihinde uzmanlar anlaşamıyor. Robot vergisi ne? İnsan yerine makine kullanan şirketten vergi alma fikri. Cevabı bilmiyorsanız: 'Bunu kesin bilen yok, slaytın sağ sütununda olmasının sebebi de bu.'">
       <header class="s-head">
-        <div class="kicker">İNSANLAR NE DİYOR? (2/2 · GİZLİ TUZAK & TÜRKİYE NABZI)</div>
-        <h1>Uzaktan Çalışma Kör Noktası, Umut & Türkiye YBS</h1>
-        
-      </header>
-      <main class="s-body">
-        <div class="two-col">
-          <div class="card">
-            <div class="card-tag">GLOBAL UYGULAYICI SESLERİ [D4-06]</div>
-            <div class="mini-q">
-              <strong>Uzaktan Çalışma Kör Noktası (<code>uxhacker</code>, 2026):</strong><br>
-              “Ofiste muhasebe veya satış ekibiyle öğle yemeğinde işin mantığını kaparsın; tamamen uzaktan başlayan junior bunu kaçırıyor.”
-            </div>
-            <div class="mini-q good-tint">
-              <strong>Motive Genç İçin Fırsat (<code>jonathanrmumm</code> &amp; <code>mattbrewsbytes</code>):</strong><br>
-              “Az kaynakla çok iş yapmanın tarihteki en verimli dönemindeyiz... Ama temeli bilmeden YZ'ye çıktı bastırmak uzun vadede patlar.”
-            </div>
-          </div>
-          <div class="card">
-            <div class="card-tag">TÜRKİYE YBS ÖĞRENCİ &amp; MEZUN NABZI [D4-07]</div>
-            <ul class="clean-list">
-              <li><strong>“Junior Enflasyonu”:</strong> İlanlara binlerce başvuru geliyor; diploma tek başına yetmiyor.</li>
-              <li><strong>“Kendini Geliştir” Yorgunluğu:</strong> Öğrenciler soyut klişe değil, somut rol ve portföy haritası istiyor.</li>
-              <li><strong>YBS'nin Hibrit Kalesi:</strong> Saf yazılım yarışına girmek yerine <strong>İş Analizi, BI, ERP ve Ürün Yönetimi</strong> belirgin avantaj sağlıyor.</li>
-              <li><strong>Zorunlu Staj Eksikliği:</strong> Gönüllü staj kovalamayanlar mezuniyette daha sert duvarla karşılaşıyor.</li>
-            </ul>
-          </div>
-        </div>
-        </main>
-      <footer class="s-foot">
-        <span class="src">[D4-06] Hacker News (2025–2026) · [D4-07] Türkiye YBS YouTube & Topluluk Nabzı</span>
-        <span class="pg">16 / 23</span>
-      </footer>
-    </section>
-
-    <section class="slide" data-index="17" data-note="29:00–30:30 | Dürüstlük notu: 'Neyi bilmediğimizi bilmek, kariyer planında en az neyi bildiğimiz kadar değerlidir.'">
-      <header class="s-head">
-        <div class="kicker">ÖNGÖRÜLEBİLİRLİK MATRİSİ (2026–2031)</div>
-        <h1>Neyi Yüksek Güvenle Biliyoruz, Neyi Bilmiyoruz?</h1>
-        
+        <div class="kicker">ÖNÜMÜZDEKİ 5 YIL (2026–2031)</div>
+        <h1>Neyi Biliyoruz, Neyi Henüz Kimse Bilmiyor?</h1>
       </header>
       <main class="s-body">
         <div class="two-col">
           <div class="card good">
-            <div class="card-tag">YÜKSEK GÜVENLE BİLDİKLERİMİZ (YAPISAL TREND)</div>
-            <ul class="clean-list">
-              <li>Giriş seviyesi rutin işlerde daralma ve yükselen çıta [D3-01].</li>
-              <li>ERP, CRM ve iç araçlara gömülü RAG &amp; ajan akışları [D1-04][D4-04].</li>
-              <li>İnsan doğrulaması, <em>evals</em> ve hesap verebilirlik kalıcı [D1-02][D2-03].</li>
-              <li>Becerilerin ~%39'u dönüşecek; öğrenme sürekli olacak [D2-01][D2-07].</li>
+            <div class="card-tag">BUNLARDAN OLDUKÇA EMİNİZ</div>
+            <ul class="clean-list sade-liste">
+              <li><strong>İlk işe girmek zorlaşıyor.</strong><br>ABD'de YZ'nin çok kullanıldığı mesleklerde genç işe alımı azaldı. [D3-01]</li>
+              <li><strong>YZ, şirket programlarının içine giriyor.</strong><br>Muhasebe, stok ve müşteri programları soruya cevap verip iş yapmaya başlıyor. [D1-04]</li>
+              <li><strong>Son kontrol insanda kalıyor.</strong><br>YZ yanılabiliyor; kontrol eden ve sorumluluğu alan biri gerekiyor. [D1-02][D2-03]</li>
+              <li><strong>İş becerilerinin %39'u 2030'a kadar değişecek.</strong><br>Bu, işverenlerin tahmini; öğrenmek okulla bitmiyor. [D2-01]</li>
             </ul>
           </div>
           <div class="card warn">
-            <div class="card-tag">BELİRSİZ / SPEKÜLATİF ALANLAR</div>
-            <ul class="clean-list">
-              <li>2028–2031 arasında orta kademe yönetici kadroları ne kadar değişecek?</li>
-              <li>Tam otonom ajanlar kritik finans/ERP süreçlerinde ne zaman güvenilir olacak?</li>
-              <li>AGI takvimi ve yeni unvanların (<em>AI PM</em> vb.) ayrı meslek olarak kalıcılığı.</li>
-              <li>Otomasyon vergisi veya zorunlu insan-döngüsü yasalarının kesin biçimi.</li>
+            <div class="card-tag">BUNLARI HENÜZ KİMSE BİLMİYOR</div>
+            <ul class="clean-list sade-liste">
+              <li><strong>Müdürlere ne olacak?</strong><br>Takip ve raporu YZ yaparsa kaç yöneticiye ihtiyaç kalır?</li>
+              <li><strong>YZ'ye parayı ne zaman emanet ederiz?</strong><br>Örneğin kimse onaylamadan fatura ödemesi.</li>
+              <li><strong>İnsan kadar her işi yapan YZ gelecek mi?</strong><br>Gelirse ne zaman? “AI PM” gibi yeni unvanlar kalıcı mı?</li>
+              <li><strong>Devletler hangi kuralı koyacak?</strong><br>Robot vergisi mi, “son kararı insan verir” zorunluluğu mu?</li>
             </ul>
           </div>
         </div>
         <div class="quote-banner">
-          <strong>Strateji [Yorum]:</strong> Spekülatif olan tek tek popüler uygulamalara değil, <strong>sol sütundaki kalıcı temellere</strong> yatırım yapın.
+          <strong>Ne yapmalı? [Yorum]</strong> Sağdakileri tahmin etmeye çalışma; <strong>soldakilere hazırlan.</strong>
         </div>
-        </main>
+      </main>
       <footer class="s-foot">
-        <span class="src">[D1-02] · [D1-04] · [D2-01] · [D2-03] · [D2-07] · [D3-01] · [D4-04]</span>
-        <span class="pg">17 / 23</span>
+        <span class="src">[D1-02] · [D1-04] · [D2-01] WEF · [D2-03] Stack Overflow · [D3-01] Stanford (ön baskı)</span>
+        <span class="pg">16 / 23</span>
       </footer>
     </section>
 
-    <section class="slide" data-index="18" data-note="30:00–32:00 | Tuzak: 'Her şeyden biraz biliyorum' diyen sığ çizgi profili! Hedef: Mezuniyette Pi-tipi (1 alan bacağı + 1 veri/YZ bacağı), ilk 2 iş yılında A-tipi (iki bacağı orkestrasyon ve doğrulama köprüsüyle birleştiren YBS profesyoneli).">
+    <section class="slide" data-index="17" data-note="30:00–32:00 | Tuzak: 'Her şeyden biraz biliyorum' diyen sığ çizgi profili! Hedef: Mezuniyette Pi-tipi (1 alan bacağı + 1 veri/YZ bacağı), ilk 2 iş yılında A-tipi (iki bacağı orkestrasyon ve doğrulama köprüsüyle birleştiren YBS profesyoneli).">
       <header class="s-head">
         <div class="kicker">YETKİNLİK PROFİLLERİNİN EVRİMİ</div>
         <h1>Geçmiş (<span class="muted" style="font-size:inherit">I → T</span>) → Bugün (<span class="cyan-txt">π / M</span>) → Yarın (<span class="grad">A-Tipi</span>)</h1>
@@ -1444,11 +1443,11 @@
       </main>
       <footer class="s-foot">
         <span class="src">[D1-19] Annapureddy vd. (2025) · [D1-20] Bluemelhuber &amp; Langer (2026) · [D1-21] Ucucu, Gök &amp; Gökçen (2025) · [D1-24] IS2020 · [D4-08]</span>
-        <span class="pg">18 / 23</span>
+        <span class="pg">17 / 23</span>
       </footer>
     </section>
 
-    <section class="slide" data-index="19" data-note="30:30–32:00 | 'ETİYA Hackathon'da 40 takım arasında 1.liği getiren şey sertifika değildi; net problem tanımı, ROI hesabı ve çalışan canlı demoydu.'">
+    <section class="slide" data-index="18" data-note="30:30–32:00 | 'ETİYA Hackathon'da 40 takım arasında 1.liği getiren şey sertifika değildi; net problem tanımı, ROI hesabı ve çalışan canlı demoydu.'">
       <header class="s-head">
         <div class="kicker">EN YAYGIN ÖĞRENCİ TUZAĞI</div>
         <h1>Tuzak Uyarısı: “Sertifika Koleksiyonculuğu”</h1>
@@ -1480,11 +1479,11 @@
         </main>
       <footer class="s-foot">
         <span class="src">[D4-02] Srinivasan (2026) · ETİYA AI Hackathon 1.lik Deneyimi (40 takım, Kasım 2024)</span>
-        <span class="pg">19 / 23</span>
+        <span class="pg">18 / 23</span>
       </footer>
     </section>
 
-    <section class="slide" data-index="20" data-note="32:00–33:30 | Öğrencilere somut hedef verin: 'Mezun olana kadar 2 çalışan proje + 1 ürün parçalama dokümanı = rakiplerin %90'ının önündesiniz.'">
+    <section class="slide" data-index="19" data-note="32:00–33:30 | Öğrencilere somut hedef verin: 'Mezun olana kadar 2 çalışan proje + 1 ürün parçalama dokümanı = rakiplerin %90'ının önündesiniz.'">
       <header class="s-head">
         <div class="kicker">SON SINIF EYLEM PLANI</div>
         <h1>Mezuniyete Kadar (0–6 Ay): Eşiği Geçme Paketi</h1>
@@ -1516,11 +1515,11 @@
         </main>
       <footer class="s-foot">
         <span class="src">[D1-16] France (2024) · [D1-17] Issues in IS (2025/2026) · [D2-01] WEF (2025) · [D2-03] · [D4-04]</span>
-        <span class="pg">20 / 23</span>
+        <span class="pg">19 / 23</span>
       </footer>
     </section>
 
-    <section class="slide" data-index="21" data-note="33:30–35:00 | 'Fotoğraf çekmenize gerek yok, 22 programın tamamı tıklanabilir linkleriyle GitHub repomda! En az 3 sepete (Banka BT + Danışmanlık/ERP + Telekom/Ulusal) başvurun.'">
+    <section class="slide" data-index="20" data-note="33:30–35:00 | 'Fotoğraf çekmenize gerek yok, 22 programın tamamı tıklanabilir linkleriyle GitHub repomda! En az 3 sepete (Banka BT + Danışmanlık/ERP + Telekom/Ulusal) başvurun.'">
       <header class="s-head">
         <div class="kicker">BAŞVURU HARİTASI (TÜRKİYE · 2026–2027)</div>
         <h1>Nereye Başvuracaksınız? — 22 Aday Programı</h1>
@@ -1552,11 +1551,11 @@
         </main>
       <footer class="s-foot">
         <span class="src">Resmi Kurumsal Kariyer Portalları & Kariyer Kapısı / TÜBİTAK (D4 · Aralık 2026 derlemesi)</span>
-        <span class="pg">21 / 23</span>
+        <span class="pg">20 / 23</span>
       </footer>
     </section>
 
-    <section class="slide" data-index="22" data-note="35:00–37:00 | 1–2 öğrenciden gerçek bir problem fikri (kulüp/staj/KOBİ süreci) alıp kısa geri bildirim vererek konuşmayı aksiyona bağlayın.">
+    <section class="slide" data-index="21" data-note="35:00–37:00 | 1–2 öğrenciden gerçek bir problem fikri (kulüp/staj/KOBİ süreci) alıp kısa geri bildirim vererek konuşmayı aksiyona bağlayın.">
       <header class="s-head">
         <div class="kicker">İLK 2 İŞ YILI (0–24 AY)</div>
         <h1>Çıraklıktan Mimari Sahipliğe</h1>
@@ -1586,6 +1585,28 @@
         </main>
       <footer class="s-foot">
         <span class="src">[D1-01] Mayer vd. (2025, BISE) · [D1-02] · [D4-03] Fu TEDx · [D4-06] HN (2026)</span>
+        <span class="pg">21 / 23</span>
+      </footer>
+    </section>
+
+    <section class="slide" data-index="22" data-note="Demo (~1,5 dk) | Düğmeye basın, demo kendi oynar. 'Müşteri yalnızca temsilciyle konuşuyor; arkada beş YZ ajanı çalışıyor.' Boşluk: durdur/devam. ←/→: aşama değiştir. Bir karaktere tıklayınca görevi görünür. Esc: slayta dön. Senaryo ve rakamlar kurgudur.">
+      <header class="s-head">
+        <div class="kicker">CANLI DEMO · 1,5 DAKİKA</div>
+        <h1>Bugün Ajan Tabanlı Bir Yazılım Nasıl Çalışıyor?</h1>
+      </header>
+      <main class="s-body">
+        <button class="demo-poster" onclick="openAgentDemo()" aria-label="Demoyu başlat">
+          <img src="gorseller/demo-ajan-yazilim.jpg" alt="Demo görüntüsü: altta mağaza, üstte YZ ajanlarının çalıştığı operasyon merkezi">
+          <span class="demo-poster-play">▶ Demoyu Başlat</span>
+        </button>
+        <div class="three-col demo-ipucu">
+          <div><strong class="amber">Altta:</strong> müşteri ve temsilci konuşuyor</div>
+          <div><strong class="cyan">Üstte:</strong> YZ ajanları arka planda çalışıyor</div>
+          <div><strong class="green">Dikkat et:</strong> son onay hep insanda</div>
+        </div>
+      </main>
+      <footer class="s-foot">
+        <span class="src">Kurgusal telekom senaryosu · Talep → Analiz → Teklif → Sunum → Onay → Sözleşme → İmza → Satış</span>
         <span class="pg">22 / 23</span>
       </footer>
     </section>
@@ -1637,7 +1658,7 @@
 
 <div class="demo-modal" id="demoModal">
   <div class="demo-modal-bar">
-    <span>ETİYA — Ürün Ofisi Demosu (ESKİDEN vs. ŞİMDİ)</span>
+    <span id="demoTitle"></span>
     <button class="demo-close" onclick="closeOfficeDemo()">× Kapat (Esc)</button>
   </div>
   <iframe id="demoFrame" src=""></iframe>
@@ -1682,9 +1703,17 @@
     else if (e.key === '-') scaleFont(-0.08);
     else if (e.key === 'Escape') closeOfficeDemo();
   });
-  function openOfficeDemo(mode) {
+  function openOfficeDemo(mode) { openDemo('ofis-demo-v2.html#mod=' + (mode || '1'), 'ETİYA — Ürün Ofisi Demosu (ESKİDEN vs. ŞİMDİ)'); }
+  function openAgentDemo() { openDemo('yazilim-nasil-calisiyor-demo.html', 'Bugün Ajan Tabanlı Bir Yazılım Nasıl Çalışıyor?'); }
+  // Odak demodayken Esc sunuma ulaşmaz; demo bu mesajla kapanmayı ister.
+  addEventListener('message', (e) => {
+    if (e.data === 'demo-kapat' && e.source === document.getElementById('demoFrame').contentWindow) { closeOfficeDemo(); window.focus(); }
+  });
+  function openDemo(src, title) {
     const frame = document.getElementById('demoFrame');
-    frame.src = 'ofis-demo-v2.html#mod=' + (mode || '1');
+    document.getElementById('demoTitle').textContent = title;
+    if (document.activeElement) document.activeElement.blur();
+    frame.src = src;
     document.getElementById('demoModal').classList.add('open');
     setTimeout(() => { try { frame.contentWindow.focus(); } catch {} }, 120);
   }
