@@ -20,6 +20,7 @@ Bu depo, **Yönetim Bilişim Sistemleri (YBS / MIS) son sınıf öğrencileri** 
 | **4. Kapsamlı Detaylı Rapor (Tam Analiz ve Metodoloji)** | [detayli-rapor.md](detayli-rapor.md) |
 | **5. Doğrulanmış Tam Kaynakça (D1–D4: 37 Kaynak Grubu, DOI & Birincil URL)** | [kaynakca.md](kaynakca.md) |
 | **6. Konuşma Akışı & 5 Etkileşim Sorusu** | [konusma-akisi.md](konusma-akisi.md) |
+| **6B. Sunumdaki Terimler: Tek Cümlelik Cevaplar** | [sorulursa.md](sorulursa.md) |
 | **7. Kendi NotebookLM Defterini Kurmak İsteyenler İçin Kaynak Paketleri** | [notebooklm/](notebooklm/) |
 
 ---

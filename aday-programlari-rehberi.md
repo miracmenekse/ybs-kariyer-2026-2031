@@ -12,7 +12,7 @@ Finans ve teknoloji, Pew Research 2025 anketinde YZ'nin daha fazla iş fırsatı
 
 | Kurum | Program Adı | Hedef Kitle | Öne Çıkan YBS Rolleri | Resmi Başvuru / Bilgi URL |
 |---|---|---|---|---|
-| **Softtech (İş Bankası)** | *Yetenek Kuşağı* | 4. sınıf / Yeni mezun | İş Analizi, Yazılım, Veri, Ürün | https://softtech.com.tr/yetenekkusagi/ |
+| **Softtech (İş Bankası)** | *Yetenek Kuşağı* | 4. sınıf / Yeni mezun | **Yazılım odaklı**; sayfada "Mühendislik vb. bölümler" yazıyor, YBS için önce sorun. 2026 alımı kapandı, 2027 bekleniyor | https://softtech.com.tr/yetenekkusagi/ |
 | **Garanti BBVA Teknoloji** | *Tech Talent / Talent Week / GYP* | 3–4. sınıf / Yeni mezun | Teknoloji, Veri, İş Analizi, Ürün | https://www.garantibbvateknoloji.com.tr |
 | **Akbank** | *Akbank Gençlik Akademisi / Fellowship* | 3–4. sınıf / Yeni mezun | Dijital Bankacılık, Veri, Ürün, BT | https://www.akbankgenclikakademisi.com · https://kariyer.akbank.com |
 | **Yapı Kredi Teknoloji** | *Future Squad / Digipro* | Uzun dönem staj / Yeni mezun | Veri, Analiz, Sistem & Ürün | https://www.ykteknoloji.com.tr · https://www.kockariyerim.com |
@@ -27,7 +27,7 @@ Saf yazılım yarışına girmek yerine **iş süreçleri + ERP + veri/teknoloji
 | Kurum | Program Adı | Hedef Kitle | Öne Çıkan YBS Rolleri | Resmi Başvuru / Bilgi URL |
 |---|---|---|---|---|
 | **NTT DATA Business Solutions** | *one Talent* | Yeni mezun / Son sınıf | **SAP / ERP Danışmanlığı**, Bulut, Teknoloji | https://nttdata-solutions.com/tr/kariyer/ |
-| **Deloitte Türkiye** | *Consulting New Graduate Hire* | Yeni mezun | Teknoloji & Dönüşüm, BT Risk, Veri Analitiği | https://www2.deloitte.com/tr/tr/pages/careers/careers.html |
+| **Deloitte Türkiye** | *Consulting New Graduate Hire* | Yeni mezun | Teknoloji & Dönüşüm, BT Risk, Veri Analitiği | https://www.deloitte.com/tr/tr/careers.html |
 | **EY Türkiye** | *EY Graduate / Technology & Business Consulting* | Yeni mezun | BT Denetimi, Teknoloji Riski, İş Danışmanlığı | https://www.ey.com/tr_tr/careers |
 | **PwC Türkiye** | *Graduate / Young Talent* | Yeni mezun | Teknoloji Danışmanlığı, ERP, Siber, Veri | https://www.pwc.com.tr/tr/kariyer.html |
 | **KoçSistem** | *NewChapter / Level Up* & *Koç Genç Yetenek* | Uzun dönem staj / Yeni mezun | Sistem Entegrasyonu, Kurumsal BT, YZ | https://www.kocsistem.com.tr/tr/kariyer · https://www.kocgencyetenek.com/ |
@@ -38,12 +38,12 @@ Saf yazılım yarışına girmek yerine **iş süreçleri + ERP + veri/teknoloji
 
 | Kurum | Program Adı | Hedef Kitle | Öne Çıkan YBS Rolleri | Resmi Başvuru / Bilgi URL |
 |---|---|---|---|---|
-| **Turkcell** | *GNÇYTNK* | 4. sınıf / Yeni mezun (0–2 yıl) | Dijital Ürün, Veri, İş Analizi, Teknoloji | https://kariyerim.turkcell.com.tr/genc-yetenek |
+| **Turkcell** | *GNÇYTNK* | 4. sınıf / Yeni mezun (0–2 yıl) | Dijital Ürün, Veri, İş Analizi, Teknoloji | https://www.turkcell.com.tr/hakkimizda/insankaynaklari/turkcell-gncytnk-programi/detay |
 | **Türk Telekom** | *START* | 3–4. sınıf / Yeni mezun | Staj & Genç Yetenek (BT, Ürün, Süreç) | https://turktelekomkariyer.com.tr/start |
 | **Vodafone** | *Discover Genç Yetenek* | Yeni mezun | Dijital Dönüşüm, Ürün, Analitik, Teknoloji | https://www.vodafone.com.tr/insan-kaynaklari/bizimle-calismak#discover-genc-yetenek-programi |
 | **ETİYA** | *Staj & Erken Kariyer İlanları* | 4. sınıf / Yeni mezun | Telekom BSS, İş Analizi, PO, YZ/Yazılım | https://www.etiya.com/tr/kariyer |
 | **Trendyol** | *Early Careers / Talent Program* | 3–4. sınıf / Yeni mezun | Ürün, Veri Analitiği, Teknoloji, Operasyon | https://careers.trendyol.com/early-careers |
-| **OBSS** | *Yetenek Programları* | 4. sınıf / Yeni mezun | Yazılım, Analiz, Kurumsal Çözümler | https://obss.tech/tr/yetenek-programlari/ |
+| **OBSS** | *Yeni Mezun Programı* | Yeni mezun (Şubat–Eylül) | **YBS listede yok:** bilgisayar, elektrik-elektronik ve yazılım mühendisliği yazıyor | https://obss.tech/tr/yeni-mezun/ |
 
 ---
 
@@ -53,10 +53,10 @@ Saf yazılım yarışına girmek yerine **iş süreçleri + ERP + veri/teknoloji
 
 | Kurum | Program Adı | Hedef Kitle | Resmi Başvuru / Bilgi URL |
 |---|---|---|---|
-| **HAVELSAN** | *HİT Yaz Stajı / SUIT / Aday Mühendislik & Yetenek* | 3–4. sınıf | https://www.havelsan.com.tr/kariyer · https://www.havelsan.com.tr/kariyer/aday-muhendislik |
+| **HAVELSAN** | *HİT Yaz Stajı / SUIT / Aday Mühendislik & Yetenek* | 3–4. sınıf | https://www.havelsan.com/tr/hit-staj-programi · https://kariyer.havelsan.com.tr/ |
 | **ASELSAN** | *a-Yetenek 3 & a-Yetenek 4* | 3. ve 4. sınıf | https://www.aselsan.com/tr/kariyer/a-yetenek-3 · https://www.aselsan.com/tr/kariyer/a-yetenek-4 |
 | **TUSAŞ (TAI)** | *SKY / Geleceğin Yetenekleri* | 3–4. sınıf / Yeni mezun | https://kariyer.tusas.com/ |
-| **STM** | *StarTeaM Stajyer ve Aday Çalışan Programı* | 3–4. sınıf | https://www.stm.com.tr/tr/kariyer/starteam-stajyer-ve-aday-calisan-programi |
+| **STM** | *StarTeaM Stajyer ve Aday Çalışan Programı* | 3–4. sınıf | https://www.stm.com.tr/tr/starteam-staj-ve-aday-calisan-programi |
 
 ---
 
@@ -81,6 +81,7 @@ Saf yazılım yarışına girmek yerine **iş süreçleri + ERP + veri/teknoloji
 
 - **Turkcell Talent Camp** bölüm listesinde **Yönetim Bilişim Sistemleri** açıkça geçiyor; ayrıca 1999 ve sonrası doğumlu olma ve mezuniyet sonrası İstanbul'da yaşama şartı var.
 - **SEB ve LSEG** için çalışma izni şartını ilandan kontrol edin.
+- **STM StarTeaM Aday Çalışan** (3–4. sınıf, yarı zamanlı): son başvuru **31 Aralık 2026**; YBS'ye açık alanları ilandan kontrol edin — https://kampusum.co/is-ilani/starteam-aday-calisan-programi-seni-bekliyor-4482-202612011800
 - **Beklenenler:** Garanti BBVA Talent Week (2026 dönemi 27 Ocak'ta açılmıştı) ve Turkcell GNÇYTNK Full Time (Ocak–Mart).
 
 ---
